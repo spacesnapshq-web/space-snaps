@@ -28,7 +28,7 @@ Deep inside the planet, crushing pressure could squeeze carbon from methane into
 Follow Space Snaps for a new space fact every day!
 
 Credits:
-Footage: [fill in once the clips are chosen, e.g. "ESA/Webb, NASA & CSA (CC BY 4.0)" / "ESO (CC BY 4.0)"]
+Footage (CC BY 4.0): NASA, ESA, CSA, STScI, N. Bartmann (ESA/Webb) · NASA, ESA, A. Simon (GSFC), M.H. Wong (UC Berkeley) & the OPAL team · ESA/Hubble, L. Calçada · ESO/P. Irwin et al./L. Calçada
 Voice: ElevenLabs
 Music & animation: Space Snaps
 
@@ -40,7 +40,7 @@ Thousands of miles below its blue clouds, the pressure is so extreme that carbon
 
 Follow @spacesnaps for a new space fact every day 🚀
 
-Credits: [footage credits, see YouTube description] · Voice: ElevenLabs · Music & animation: Space Snaps
+Credits: ESA/Webb, ESA/Hubble, NASA, CSA, STScI, ESO (CC BY 4.0) · Voice: ElevenLabs · Music & animation: Space Snaps
 
 #space #neptune #diamonds #astronomy #science #universe #spacefacts
 
@@ -50,3 +50,11 @@ Credits: [footage credits, see YouTube description] · Voice: ElevenLabs · Musi
 - Diamond rain is a theory (models since the 1980s); 2017 SLAC experiment (Kraus et al., Nature Astronomy):
   polystyrene + laser shock → nanodiamonds. Hence "could" / "might".
 - Pressure at that depth: >100 GPa ≈ more than a million times Earth's air pressure.
+
+## Footage (4K, direct download, checked 2026-12-01)
+1. Webb's first views of Neptune (30 s, 75 MB): https://cdn.esawebb.org/archives/videos/ultra_hd/weic2214b.mp4
+2. Hubble's Neptune pans (60 s, 103 MB): https://cdn.esahubble.org/archives/videos/ultra_hd/heic2113b.mp4
+3. ESO MUSE: Neptune in different colours (38 s, 80 MB): https://cdn.eso.org/videos/ultra_hd/eso2314b.mp4
+4. Why Uranus and Neptune are different colours, with atmosphere animation (95 s, 169 MB): https://cdn.esahubble.org/archives/videos/ultra_hd/heic2209a.mp4
+5. Animation of Neptune's moon Hippocamp, with Neptune in view (40 s, 168 MB): https://cdn.esahubble.org/archives/videos/ultra_hd/heic1904a.mp4
+Diamond rain inside the planet: rendered by Claude with diamond-planet-animations (no footage exists).
