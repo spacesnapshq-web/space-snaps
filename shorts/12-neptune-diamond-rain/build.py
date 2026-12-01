@@ -6,7 +6,8 @@ K = f"{W}/../kit/space-snaps-kit"
 C = f"{W}/clips"
 MP3 = sys.argv[1] if len(sys.argv) > 1 else None
 PREVIEW = MP3 is None
-SRC = {"webb": f"{C}/weic2214b.mp4", "hub": f"{C}/heic2113b.mp4", "muse": f"{C}/eso2314b.mp4", "hippo": f"{C}/heic1904a.mp4"}
+SRC = {"webb": f"{C}/weic2214b.mp4", "hub": f"{C}/heic2113b.mp4", "muse": f"{C}/eso2314b.mp4", "hippo": f"{C}/heic1904a.mp4",
+       "nasa": f"{W}/clips2/NEPTUNE_VERTIVAL_FINAL.mp4"}
 FPS = 60; LEAD = 0.7; X = 0.5
 ENC = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-pix_fmt", "yuv420p", "-an"]
 GRADE = "eq=contrast=1.06:saturation=1.08,vignette=angle=PI/5"
@@ -17,17 +18,17 @@ def run(cmd):
     if r.returncode: print(r.stderr[-2000:]); sys.exit(1)
 
 # shot = (first seg index, src, start, source seconds, mode, cx0, cx1, z0, z1, extra)
-SHOTS = [
-    (0,  "anim:hook", 0, 0, "", 0, 0, 0, 0, ""),                 # hook: it rains diamonds
-    (1,  "anim:close", 0, 0, "", 0, 0, 0, 0, ""),                # not water, not ice, real diamonds
-    (4,  "webb", 17.0, 4.0, "fit", .5, .5, 0.80, 0.90, ""),      # fastest winds
-    (5,  "hub", 45.5, 3.0, "fit", .5, .5, 0.78, 0.88, ""),       # 1,300 mph
-    (6,  "muse", 33.4, 4.5, "fit", .5, .5, 0.85, 1.15, ""),      # the real story is deep inside (push in)
-    (7,  "hippo", 15.2, 3.6, "crop", .30, .34, 1.00, 1.08, ""),  # methane, rich in carbon
-    (9,  "anim:deep", 0, 0, "", 0, 0, 0, 0, "shake"),           # thousands of miles down, crushing pressure
-    (11, "anim:core", 0, 0, "", 0, 0, 0, 0, ""),                # squeezed into diamonds, falling to the core
-    (13, "anim:lab", 0, 0, "", 0, 0, 0, 0, ""),                 # 2017: lasers, tiny diamonds
-    (16, "webb", 22.0, 6.0, "fit", .5, .5, 0.95, 1.10, ""),      # right now it might be raining diamonds
+SHOTS = [   # real footage only, filling the frame (no black bars); "win" = vertical NASA clip, rows a..b kept (captions cut off)
+    (0,  "webb", 17.5, 3.6, "crop", .50, .50, 1.00, 1.12, ""),       # hook: Webb's Neptune, close
+    (1,  "muse", 34.3, 3.6, "crop", .50, .50, 1.00, 1.12, ""),       # not water, not ice, real diamonds
+    (4,  "nasa", 61.8, 4.0, "win", .18, .78, 1.03, 1.09, ""),        # fastest winds (Voyager 2 view)
+    (5,  "hub", 46.0, 3.4, "crop", .50, .50, 1.00, 1.08, ""),        # 1,300 mph (Hubble)
+    (6,  "nasa", 90.0, 3.4, "win", .00, .77, 1.00, 1.10, ""),        # the real story is deep inside
+    (7,  "hippo", 15.2, 3.6, "crop", .30, .34, 1.00, 1.08, ""),      # methane, rich in carbon
+    (9,  "hub", 49.0, 6.0, "crop", .50, .50, 1.25, 1.75, "deep"),    # thousands of miles down, crushing pressure
+    (11, "nasa", 26.0, 5.5, "win", .09, .78, 1.00, 1.12, ""),        # squeezed into diamonds, falling to the core
+    (13, "nasa", 31.5, 5.5, "win", .09, .78, 1.05, 1.15, ""),        # 2017: blasted with lasers
+    (16, "nasa", 84.0, 4.6, "win", .00, .77, 1.00, 1.10, ""),        # right now it might be raining diamonds
 ]
 V = [0.0] + [round(segs[s[0]][0] + LEAD - 0.25, 2) for s in SHOTS[1:]]
 V.append(round(segs[18][0] + LEAD - 0.25, 2))                  # end card
@@ -52,13 +53,21 @@ for i, (si, src, ss, sd, mode, cx0, cx1, z0, z1, ex) in enumerate(SHOTS):
     else:
         k = D / sd
         zz = f"({z0}+({z1}-{z0})*t/{D})"; cx = f"({cx0}+({cx1}-{cx0})*t/{D})"
-        if mode == "crop":
+        if mode == "win":     # vertical 1080x1920 source: keep rows a..b (cx0/cx1 = a/b), push in z0->z1
+            ra, rb = cx0, cx1; f = 1 / (rb - ra)
+            geo = (f"scale=w=-2:h='trunc(1920*{f}*{zz}/2)*2':eval=frame:flags=lanczos,"
+                   f"crop=1080:1920:x='(iw-1080)/2':y='ih*{ra}+(ih*{rb - ra}-1920)/2'")
+        elif mode == "crop":
             geo = (f"scale=w=-2:h='trunc(1920*{zz}/2)*2':eval=frame:flags=lanczos,"
                    f"crop=1080:1920:x='max(0,min(iw-1080,iw*{cx}-540))':y='(ih-1920)/2'")
         else:
             geo = (f"scale=w='trunc(2160*{zz}/2)*2':h=-2:eval=frame:flags=lanczos,"
                    f"crop=1080:'min(ih,1920)':x='(iw-1080)/2':y='(ih-min(ih,1920))/2',pad=1080:1920:0:(oh-ih)/2:black")
-        vf = [f"setpts={k:.4f}*PTS", "fps=25", geo, "setsar=1", GRADE,
+        vf = [f"setpts={k:.4f}*PTS", "fps=30" if src == "nasa" else "fps=25", geo, "setsar=1", GRADE]
+        if ex == "deep":      # sinking: darker and colder, small shake as the pressure hits
+            vf += [f"eq=brightness='-0.12*t/{D}':saturation=1.15:eval=frame",
+                   "pad=1140:1980:30:30,crop=1080:1920:30+18*sin(t*65)*between(t\\,0\\,0.9)*(0.9-t)/0.9:30+14*cos(t*79)*between(t\\,0\\,0.9)*(0.9-t)/0.9"]
+        vf += [
               f"framerate=fps={FPS}:interp_start=0:interp_end=255:scene=100", "unsharp=5:5:0.35"]
         run(["ffmpeg", "-v", "error", "-y", "-ss", str(ss), "-t", str(sd + 0.3), "-i", SRC[src], "-vf", ",".join(vf),
              "-t", str(D), "-r", str(FPS)] + ENC + [out])

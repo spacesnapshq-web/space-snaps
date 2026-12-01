@@ -28,7 +28,7 @@ Deep inside the planet, crushing pressure could squeeze carbon from methane into
 Follow Space Snaps for a new space fact every day!
 
 Credits:
-Footage (CC BY 4.0): NASA, ESA, CSA, STScI, N. Bartmann (ESA/Webb) · NASA, ESA, A. Simon (GSFC), M.H. Wong (UC Berkeley) & the OPAL team · ESA/Hubble, L. Calçada · ESO/P. Irwin et al./L. Calçada
+Footage: NASA's Goddard Space Flight Center / NASA, ESA, CSA, STScI (Webb) · NASA/JPL (Voyager 2) · (CC BY 4.0) NASA, ESA, CSA, STScI, N. Bartmann (ESA/Webb) · NASA, ESA, A. Simon (GSFC), M.H. Wong (UC Berkeley) & the OPAL team · ESA/Hubble, L. Calçada · ESO/P. Irwin et al./L. Calçada
 Voice: ElevenLabs
 Music & animation: Space Snaps
 
@@ -40,7 +40,7 @@ Thousands of miles below its blue clouds, the pressure is so extreme that carbon
 
 Follow @spacesnaps for a new space fact every day 🚀
 
-Credits: ESA/Webb, ESA/Hubble, NASA, CSA, STScI, ESO (CC BY 4.0) · Voice: ElevenLabs · Music & animation: Space Snaps
+Credits: NASA, ESA/Webb, ESA/Hubble, CSA, STScI, ESO · Voice: ElevenLabs · Music & animation: Space Snaps
 
 #space #neptune #diamonds #astronomy #science #universe #spacefacts
 
@@ -57,4 +57,5 @@ Credits: ESA/Webb, ESA/Hubble, NASA, CSA, STScI, ESO (CC BY 4.0) · Voice: Eleve
 3. ESO MUSE: Neptune in different colours (38 s, 80 MB): https://cdn.eso.org/videos/ultra_hd/eso2314b.mp4
 4. Why Uranus and Neptune are different colours, with atmosphere animation (95 s, 169 MB): https://cdn.esahubble.org/archives/videos/ultra_hd/heic2209a.mp4
 5. Animation of Neptune's moon Hippocamp, with Neptune in view (40 s, 168 MB): https://cdn.esahubble.org/archives/videos/ultra_hd/heic1904a.mp4
-Diamond rain inside the planet: rendered by Claude with diamond-planet-animations (no footage exists).
+6. NASA SVS 14840 "Why Is Neptune Glowing Like This?" (vertical, 1080x1920; burned-in captions cropped off): https://svs.gsfc.nasa.gov/vis/a010000/a014800/a014840/NEPTUNE_VERTIVAL_FINAL.mp4
+No real footage of diamond rain exists; the diamond lines run over real Neptune footage (Rodney wants NASA/ESA/ESO sources only, no drawn animations).
