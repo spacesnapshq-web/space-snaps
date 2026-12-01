@@ -3,9 +3,9 @@
 ## ElevenLabs text (voice: Adam – Dominant, Firm)
 <break time="0.5s" /> On Neptune, it rains diamonds.
 Not water. Not ice. Real diamonds.
-Neptune is the farthest planet from the Sun, with the fastest winds in the solar system: up to thirteen hundred miles per hour.
+Neptune has the fastest winds in the solar system: up to thirteen hundred miles per hour.
 But the real story is deep inside.
-Its atmosphere contains methane, the gas that makes Neptune blue. And methane is made of carbon.
+Its atmosphere contains methane, a gas rich in carbon.
 Thousands of miles down, the pressure is over a million times stronger than on Earth.
 There, the carbon could be squeezed into diamonds, falling like hailstones toward the core.
 In 2017, scientists blasted plastic with powerful lasers, and tiny diamonds appeared.
@@ -45,8 +45,8 @@ Credits: ESA/Webb, ESA/Hubble, NASA, CSA, STScI, ESO (CC BY 4.0) · Voice: Eleve
 #space #neptune #diamonds #astronomy #science #universe #spacefacts
 
 ## Fact check (sources from memory, double-check if needed)
-- Neptune: farthest planet; winds up to ~2,100 km/h (~1,300 mph), the fastest in the solar system.
-- Methane (~2% of the atmosphere) absorbs red light → blue color.
+- Neptune: winds up to ~2,100 km/h (~1,300 mph), the fastest in the solar system.
+- Methane (CH4, ~2% of the atmosphere) is 75% carbon by mass.
 - Diamond rain is a theory (models since the 1980s); 2017 SLAC experiment (Kraus et al., Nature Astronomy):
   polystyrene + laser shock → nanodiamonds. Hence "could" / "might".
 - Pressure at that depth: >100 GPa ≈ more than a million times Earth's air pressure.
