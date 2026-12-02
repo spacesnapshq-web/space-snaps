@@ -23,7 +23,7 @@ Waarom: de ruimte-niche op Shorts is druk, en veel grote kanalen gebruiken AI-pl
 1. Het label **REAL … FOOTAGE** komt alleen op echte opnames van een telescoop of ruimtesonde.
 2. Een animatie of artist's impression van ESA/ESO mag, maar dan **zonder** label "REAL". Liefst met een klein label **ARTIST'S IMPRESSION** zolang hij in beeld is.
 3. Een bewerkt model van echte data (zoals de draaiende Jupiter-bol van Hubble) krijgt geen label.
-4. Nooit AI-beelden en nooit stockbeelden die op de aarde lijken.
+4. AI-beelden alleen als Rodney ze eerst heeft gezien en goedgekeurd, en dan nooit met het label "REAL". Geen stockbeelden die op de aarde lijken.
 5. Feiten checken bij NASA/ESA; theorieën altijd met "could" of "might".
 
 ## 4. Formules die werken (op basis van de cijfers tot nu toe)
