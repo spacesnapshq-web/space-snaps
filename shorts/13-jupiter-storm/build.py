@@ -71,11 +71,21 @@ for i, (si, src, ss, sd, mode, cx0, cx1, z0, z1, ex) in enumerate(SHOTS):
              "-t", str(D), "-r", str(FPS)] + ENC + [out])
     files.append(out); print("shot", i, src, D, flush=True)
 
-# end card
+# end card: real footage (no drawn planet), slow push-in + "Follow Space Snaps"
+ENDCARD = ("tour", 7.0, .50, 1.00, 1.08)   # (src, start, cx, z0, z1); None = old drawn planet_v.png
 D = round(END - V[-1], 3); fr = round(D * FPS)
-run(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-i", f"{K}/assets/planet_v.png", "-vf",
-     f"scale=1080:1920,zoompan=z='1.10+0.08*on/{fr}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={fr}:s=1080x1920:fps={FPS},fade=t=in:st=0:d=0.3,{GRADE}",
-     "-t", str(D)] + ENC + ["send.mp4"])
+if ENDCARD:
+    esrc, ess, ecx, ez0, ez1 = ENDCARD
+    zz = f"({ez0}+({ez1}-{ez0})*t/{D})"
+    geo = (f"scale=w=-2:h='trunc(1920*{zz}/2)*2':eval=frame:flags=lanczos,"
+           f"crop=1080:1920:x='max(0,min(iw-1080,iw*{ecx}-540))':y='(ih-1920)/2'")
+    run(["ffmpeg", "-v", "error", "-y", "-ss", str(ess), "-t", str(D + 0.3), "-i", SRC[esrc], "-vf",
+         f"fps=25,{geo},setsar=1,{GRADE},framerate=fps={FPS}:interp_start=0:interp_end=255:scene=100,unsharp=5:5:0.35",
+         "-t", str(D), "-r", str(FPS)] + ENC + ["send.mp4"])
+else:
+    run(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-i", f"{K}/assets/planet_v.png", "-vf",
+         f"scale=1080:1920,zoompan=z='1.10+0.08*on/{fr}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={fr}:s=1080x1920:fps={FPS},fade=t=in:st=0:d=0.3,{GRADE}",
+         "-t", str(D)] + ENC + ["send.mp4"])
 files.append("send.mp4")
 inp = []
 for f in files: inp += ["-i", f]

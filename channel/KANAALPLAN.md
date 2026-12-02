@@ -1,0 +1,93 @@
+# Space Snaps – kanaalplan "Real space. Real footage."
+
+*Opgesteld 2 december 2026, na 4 dagen en 11 Shorts.*
+
+## 1. Het idee in één zin
+**Space Snaps laat de ruimte zien zoals hij echt is: echte beelden van NASA, ESA, Hubble, Webb en ESO, met kloppende feiten. Geen AI, geen nep.**
+
+Waarom: de ruimte-niche op Shorts is druk, en veel grote kanalen gebruiken AI-plaatjes, CGI of overdreven claims ("Saturn just lost its rings!"). "Echt" is iets wat de kijker in één seconde kan zien. Daarom kan het je herkenbaar maken.
+
+## 2. Wat de kijker overal ziet
+
+| Plek | Wat | Status |
+|---|---|---|
+| Banner | Echte Hubble-Saturnus op Webbs eerste deep field + "Real space. Real footage. Every day." | ✅ klaar: `channel/space-snaps-banner-real.png` |
+| Profielfoto | Echte Hubble-Saturnus op het Webb deep field | ✅ klaar: `channel/space-snaps-profile-real.png` |
+| Kanaalbeschrijving | Zie §6 | ✅ tekst klaar, Rodney plakt hem in de app |
+| In elke Short | Label in de eerste 3 s: **REAL HUBBLE FOOTAGE** / WEBB / ESO / NASA | ✅ in de bouwscripts (Short 13 als eerste) |
+| Eindkaart | Echte beelden van het onderwerp, niet meer de getekende planeet | ✅ in de bouwscripts |
+| Beschrijving | Tweede regel: "Real footage from …" | ✅ |
+| Vastgezette reactie | Bron + link (zie §6) | Rodney zet hem vast na het plaatsen |
+
+## 3. Eerlijkheidsregels (de belofte moet kloppen)
+1. Het label **REAL … FOOTAGE** komt alleen op echte opnames van een telescoop of ruimtesonde.
+2. Een animatie of artist's impression van ESA/ESO mag, maar dan **zonder** label "REAL". Liefst met een klein label **ARTIST'S IMPRESSION** zolang hij in beeld is.
+3. Een bewerkt model van echte data (zoals de draaiende Jupiter-bol van Hubble) krijgt geen label.
+4. Nooit AI-beelden en nooit stockbeelden die op de aarde lijken.
+5. Feiten checken bij NASA/ESA; theorieën altijd met "could" of "might".
+
+## 4. Formules die werken (op basis van de cijfers tot nu toe)
+**Onderwerpen** (dit jaar, VS):
+- grootte en vergelijkingen met de aarde (tot 24M views bij anderen);
+- zwarte gaten (tot 13M);
+- Jupiter (tot 11M);
+- astronauten (tot 23M);
+- de zon tegenover de planeten (tot 18M).
+
+Zwak: telescoopnieuws, meteorenregens, Neptunus en het ISS (meestal onder 1M).
+
+**Titels:** groot getal of vergelijking ("1.3 Million Earths Fit Inside the Sun", "A Star the Size of a City"). Geen aanhalingstekens, geen punt aan het eind, wissel de emoji af.
+
+**Test "echt" in de titel** (om en om met de gewone formule):
+- "This Is a Real Photo of …"
+- "Hubble's Real Footage of …"
+- "Not CGI: …"
+
+## 5. Onderwerpen voor de komende weken
+Beelden nog per stuk controleren op een directe 4K-download.
+
+| # | Titelidee | Echte bron |
+|---|---|---|
+| 1 | This Is a Real Photo of a Black Hole | EHT/ESO (M87*, Sgr A*) |
+| 2 | The Pillars of Creation: Hubble vs Webb | ESA/Webb + ESA/Hubble |
+| 3 | Every Dot in This Photo Is a Galaxy | ESA/Webb, eerste deep field |
+| 4 | Jupiter's Auroras Are Bigger Than Earth | ESA/Hubble heic1613 (Webb weic2510 heeft tijdstempels) |
+| 5 | Saturn's Rings Are Disappearing | ESA/Hubble |
+| 6 | The Closest Photos Ever Taken of the Sun | ESA Solar Orbiter |
+| 7 | When Two Black Holes Collide | ESO/ESA-simulaties → label ARTIST'S IMPRESSION |
+| 8 | What Space Does to Your Body | ESA-astronautenbeelden (ISS) |
+| 9 | Betelgeuse Could Explode Any Time | ESO VLT (echte foto's van de ster) |
+| 10 | Andromeda Will Crash Into Us | ESA/Hubble |
+
+## 6. Teksten om te plakken
+
+**Kanaalbeschrijving (YouTube → Kanaal aanpassen → Beschrijving):**
+```
+Real space. Real footage. 🔭
+Daily space facts with real images from NASA, ESA, Hubble, Webb and ESO – no AI, no fake renders.
+New Shorts every day. Facts checked against NASA and ESA sources.
+
+Banner & profile image: NASA, ESA, CSA, STScI (Webb's First Deep Field) · NASA, ESA, A. Simon (GSFC), M.H. Wong (UC Berkeley) & the OPAL team (Saturn, Hubble) – CC BY 4.0
+```
+
+**Vastgezette reactie (per Short invullen):**
+```
+🔭 All footage in this video is real – taken by <the Hubble Space Telescope>. Source: <esahubble.org>
+Which planet should we show next?
+```
+Is er een artist's impression gebruikt, voeg dan toe: "(the animation at 0:12 is an artist's impression by ESA)".
+
+## 7. Ritme en meten
+- **Maximaal 2 Shorts per dag**, minstens 3–4 uur ertussen, rond 19:00–20:00 US Eastern (01:00–02:00 NL).
+- **Na 2 weken** (rond 16 december) vergelijken in YouTube Studio:
+  - views en het percentage "weergegeven tegenover doorgeswiped";
+  - met label tegenover zonder (de oude Shorts);
+  - titel met "Real" tegenover zonder;
+  - ~30 s tegenover ~45 s.
+- Shorts die laag blijven niet verwijderen en niet opnieuw uploaden.
+
+## 8. Checklist voor Rodney (telefoon)
+1. **Banner:** YouTube-app → Jij → je kanaal → potlood → banner → `space-snaps-banner-real.png`.
+2. **Profielfoto:** zelfde plek → profielfoto → `space-snaps-profile-real.png`. Ook op Instagram.
+3. **Kanaalbeschrijving** plakken (§6).
+4. Bij elke nieuwe Short de **vastgezette reactie** plaatsen.

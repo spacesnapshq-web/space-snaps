@@ -16,6 +16,8 @@ BIG = [  # (voice start, voice end, final text, count-to, unit, small line under
     (S(10), E(10), "200 MILES", 200, " MILES", "DEEP"),
 ]
 ACC = "&H00D7FF&"   # warm yellow (BGR)
+# "real footage" label in the first seconds (only when the opening shot is real telescope/spacecraft footage)
+TAG = ("REAL HUBBLE FOOTAGE", 0.0, 3.6)   # (text, start, end) in video time
 
 def ts(t):
     t = max(t, 0); h = int(t // 3600); m = int(t % 3600 // 60); s = t % 60
@@ -32,6 +34,7 @@ Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour,
 Style: Cap,Inter Black,92,&H00FFFFFF,&H00FFFFFF,&H00101010,&H8C000000,0,0,0,0,100,100,0,0,1,4.5,3.5,5,60,60,0,1
 Style: Big,Inter Black,98,&H00FFFFFF,&H00FFFFFF,&H00101010,&H8C000000,0,0,0,0,100,100,1,0,1,5,4,5,40,40,0,1
 Style: BigSub,Inter ExtraBold,46,&H00FFFFFF,&H00FFFFFF,&H00101010,&H8C000000,0,0,0,0,100,100,3,0,1,3,2,5,40,40,0,1
+Style: Tag,Inter ExtraBold,38,&H00FFFFFF,&H00FFFFFF,&H64000000,&H64000000,0,0,0,0,100,100,4,0,3,14,0,5,40,40,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -84,5 +87,8 @@ for a, b, final, num, unit, small in BIG:
         num_s = final.split(unit)[0] if unit else final
         final = "{\\c" + ACC + "}" + num_s + "{\\c&HFFFFFF&}" + unit
     out.append(f"Dialogue: 2,{ts(a)},{ts(b)},Big,,0,0,0,,{pop}{final}")
+if TAG:
+    out.append(f"Dialogue: 3,{ts(TAG[1])},{ts(TAG[2])},Tag,,0,0,0,,{{\\pos(540,445)\\fad(200,300)}}"
+               + TAG[0])
 open(OUTF, "w").write("\n".join(out) + "\n")
 print("ok")
