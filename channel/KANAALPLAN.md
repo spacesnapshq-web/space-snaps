@@ -3,7 +3,7 @@
 *Opgesteld 2 december 2026, na 4 dagen en 11 Shorts.*
 
 ## 1. Het idee in één zin
-**Space Snaps laat de ruimte zien zoals hij echt is: echte beelden van NASA, ESA, Hubble, Webb en ESO, met kloppende feiten. Geen AI, geen nep.**
+**Space Snaps laat de ruimte zien zoals hij echt is: echte beelden van NASA, ESA, Hubble, Webb en ESO, met kloppende feiten.**
 
 Waarom: de ruimte-niche op Shorts is druk, en veel grote kanalen gebruiken AI-plaatjes, CGI of overdreven claims ("Saturn just lost its rings!"). "Echt" is iets wat de kijker in één seconde kan zien. Daarom kan het je herkenbaar maken.
 
@@ -64,7 +64,7 @@ Beelden nog per stuk controleren op een directe 4K-download.
 **Kanaalbeschrijving (YouTube → Kanaal aanpassen → Beschrijving):**
 ```
 Real space. Real footage. 🔭
-Daily space facts with real images from NASA, ESA, Hubble, Webb and ESO – no AI, no fake renders.
+Daily space facts with real images from NASA, ESA, Hubble, Webb and ESO.
 New Shorts every day. Facts checked against NASA and ESA sources.
 
 Banner & profile image: NASA, ESA, CSA, STScI (Webb's First Deep Field) · NASA, ESA, A. Simon (GSFC), M.H. Wong (UC Berkeley) & the OPAL team (Saturn, Hubble) – CC BY 4.0
