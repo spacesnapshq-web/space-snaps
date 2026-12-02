@@ -27,6 +27,7 @@ Jupiter's Storm Could Swallow Earth #shorts
 
 ## YouTube description
 There's a storm on Jupiter bigger than the entire Earth. 🌪️
+Real footage from the Hubble Space Telescope.
 The Great Red Spot has been raging for nearly 200 years, with winds over 400 mph. In the 1800s it was about three Earths wide. Today it is shrinking, but it is still wide enough to swallow our planet, and NASA's Juno spacecraft found it reaches about 200 miles deep.
 
 Follow Space Snaps for a new space fact every day!
@@ -40,6 +41,7 @@ Music: Space Snaps
 
 ## Instagram caption
 There's a storm on Jupiter bigger than the entire Earth. 🌪️
+Real footage from the Hubble Space Telescope.
 The Great Red Spot has raged for nearly 200 years with winds over 400 mph. It is shrinking, but it could still swallow our whole planet.
 
 Follow @spacesnaps for a new space fact every day 🚀

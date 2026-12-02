@@ -30,7 +30,7 @@ SHOTS = [   # real ESA/Hubble footage only, filling the frame (no black bars)
 ]
 V = [0.0] + [round(segs[s[0]][0] + LEAD - 0.25, 2) for s in SHOTS[1:]]
 V.append(round(segs[-1][0] + LEAD - 0.25, 2))                  # end card
-END = round(segs[-1][1] + LEAD + 1.6, 2)
+END = round(segs[-1][1] + LEAD + 0.6, 2)   # short end card: ~0.6 s after the last word (less swipe-away)
 
 files = []
 for i, (si, src, ss, sd, mode, cx0, cx1, z0, z1, ex) in enumerate(SHOTS):
