@@ -1,6 +1,7 @@
 # Short: It Rains Diamonds on Neptune
 
 ## ElevenLabs text (voice: Adam – Dominant, Firm)
+(Used voice for this Short: MiniMax Speech 2.8 HD, "English_ManWithDeepVoice", via treg – no ElevenLabs credits left. Pauses as <#0.4#> instead of <break>.)
 <break time="0.5s" /> On Neptune, it rains diamonds.
 Not water. Not ice. Real diamonds.
 Neptune has the fastest winds in the solar system: up to thirteen hundred miles per hour.
@@ -29,7 +30,7 @@ Follow Space Snaps for a new space fact every day!
 
 Credits:
 Footage: NASA's Goddard Space Flight Center / NASA, ESA, CSA, STScI (Webb) · NASA/JPL (Voyager 2) · (CC BY 4.0) NASA, ESA, CSA, STScI, N. Bartmann (ESA/Webb) · NASA, ESA, A. Simon (GSFC), M.H. Wong (UC Berkeley) & the OPAL team · ESA/Hubble, L. Calçada · ESO/P. Irwin et al./L. Calçada
-Voice: ElevenLabs
+Voice: AI voice (MiniMax)
 Music & animation: Space Snaps
 
 #space #neptune #diamonds #astronomy #science #shorts
@@ -40,7 +41,7 @@ Thousands of miles below its blue clouds, the pressure is so extreme that carbon
 
 Follow @spacesnaps for a new space fact every day 🚀
 
-Credits: NASA, ESA/Webb, ESA/Hubble, CSA, STScI, ESO · Voice: ElevenLabs · Music & animation: Space Snaps
+Credits: NASA, ESA/Webb, ESA/Hubble, CSA, STScI, ESO · Voice: AI voice (MiniMax) · Music & animation: Space Snaps
 
 #space #neptune #diamonds #astronomy #science #universe #spacefacts
 
