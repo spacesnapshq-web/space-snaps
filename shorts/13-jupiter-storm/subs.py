@@ -43,6 +43,8 @@ for a, b, text in segs:
     words = text.split()
     chunks, cur = [], []
     for w in words:
+        if cur and len(" ".join(cur + [w])) > 18:   # keep long word groups inside the frame
+            chunks.append(cur); cur = []
         cur.append(w)
         if len(cur) >= 3 or w.endswith((",", ".", "?", "…", ":")) or (len(cur) == 2 and len(" ".join(cur)) > 13):
             chunks.append(cur); cur = []
