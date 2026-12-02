@@ -2,7 +2,7 @@
 # usage: python3 build.py [voice.mp3]     no mp3 = silent preview with estimated timings (segs.json)
 import subprocess, os, sys, json
 W = os.path.dirname(os.path.abspath(__file__)); os.chdir(W)
-K = f"{W}/../kit/space-snaps-kit"
+K = f"{W}/../../kit/space-snaps-kit"
 C = f"{W}/clips"
 MP3 = sys.argv[1] if len(sys.argv) > 1 else None
 PREVIEW = MP3 is None
