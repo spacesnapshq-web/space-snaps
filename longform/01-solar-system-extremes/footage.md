@@ -4,6 +4,7 @@ Status: in progress (3 Dec 2026). ✅ = checked: direct download, 4K unless note
 
 ## 1. The Sun
 - ✅ SDO, "Ten Years of Solar Dynamics Observatory" (AIA 171, 4K): https://svs.gsfc.nasa.gov/vis/a000000/a004700/a004776/SDOat10_AIA171.UHD2160_p30.mp4 (NASA SVS 4776)
+- ✅ SDO X-flares in 4096x4096: SVS 14592 (largest flare of cycle 25, May 2024: https://svs.gsfc.nasa.gov/vis/a010000/a014500/a014592/20240514_AR13664X87_131A_4k.mp4), SVS 14709, 14710
 - ✅ SDO, "Furious February Flares" (4K): https://svs.gsfc.nasa.gov/vis/a010000/a014900/a014973/14973_FebFlares_4K_H264.mp4 (SVS 14973)
 - ✅ 2026 total solar eclipse, totality from NASA WB-57 (4K): https://svs.gsfc.nasa.gov/vis/a010000/a015000/a015075/2026Eclipse_WB57GoPro_Totality_H264-4K.mp4 (SVS 15075)
 - ✅ ISS views aurora, Nov 2025 storm (5760x3240): https://svs.gsfc.nasa.gov/vis/a030000/a031300/a031375/ISS_20251112_071350-20251112_073549_3240p30.mp4 (SVS 31375) → for "storms hit Earth" (it is Nov 2025, not May 2024: say "solar storms like the ones in 2024 and 2025")
@@ -11,7 +12,10 @@ Status: in progress (3 Dec 2026). ✅ = checked: direct download, 4K unless note
 - TODO: ESA Solar Orbiter close-ups (esa.int blocks automated download; Rodney or a manual link may be needed), SDO sunspots/granulation close-up, Venus transit 2012 (SDO).
 
 ## 2. Venus
-- TODO (search running): Venus transit 2012 SDO, Magellan radar fly-overs (NASA/JPL), Parker WISPR surface glow, BepiColombo/Akatsuki images.
+- ✅ SDO 2012 Venus transit, 4K still sequence (4096x4096): https://svs.gsfc.nasa.gov/vis/a010000/a010900/a010996/171_4k_Transit_Sequence.jpg (SVS 10996)
+- ✅ SDO 2012 Venus transit, whole-Sun video (1080x1080 only): https://svs.gsfc.nasa.gov/vis/a000000/a003900/a003940/AIA171A_WholeSun.mp4 (SVS 3940)
+- TODO: Parker WISPR Venus surface + Magellan map (SVS 14095; SVS gave 503, retry later), Magellan false-colour terrain (SVS 3728), "Visions of Venus" (SVS 10965), JPL "Flying by a Venus volcano" (jpl.nasa.gov/videos/flying-by-a-venus-volcano), Magellan global views (JPL PIA00478 etc., stills).
+- NOTE: real moving footage of Venus is rare. Plan: mostly real STILLS (Magellan, Mariner 10, Venus Express, BepiColombo, Parker WISPR) with a slow push-in, like the first shot of Short 14. Akatsuki is JAXA and Venera is Soviet: not on our source list, ask Rodney.
 
 ## 3. Jupiter
 - ✅ ESA/Hubble heic1914b Zooming into the Great Red Spot (4K)
