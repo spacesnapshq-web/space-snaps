@@ -93,10 +93,11 @@ Is er een artist's impression gebruikt, voeg dan toe: "(the animation at 0:12 is
 4. Bij elke nieuwe Short de **vastgezette reactie** plaatsen.
 
 ## 9. YouTube-kanaal bekijken en aanpassen (voor Claude, in elke nieuwe chat)
-- Koppeling: treg-connectie **"youtube-2"** in Rodneys eigen team **spacesnapshq-s-team** (staat op de server, blijft bestaan). De treg-connector in Claude gebruikt dit team.
+- **Sinds 3 dec 2026 loopt alles via het team van Nick (nick-s-team-7):** de treg-connector van Claude (grant AF94K8jznwBPcprL7Txk6g) staat daar blijvend op, en de YouTube-koppeling **"youtube"** (oauth-id 41341, Space Snaps-kanaal, rechten: lezen/uploaden/beheren) staat ook in dat team. Stem (MiniMax) en YouTube werken dus via de connector, zonder CLI en zonder opnieuw inloggen.
+- De oude koppeling "youtube-2" (id 40858) staat nog in Rodneys eigen team spacesnapshq-s-team; niet meer nodig.
 - Kijken (gratis): `youtube.youtube.video.detail` met `part=snippet,statistics` en `id=<ids>`. Lijst van alle Shorts: `scrapecreators.x.v1-youtube-channel-shorts`, handle `SpaceSnaps-HQ` (~$0.002, eerst vragen).
 - Aanpassen (gratis, 50 quota-eenheden): `youtube.x.youtube-videos-update`, PUT, `part=snippet`. Stuur altijd title + categoryId + description + tags mee (anders worden ze gewist). **Nooit iets wijzigen zonder Rodney eerst te vragen.**
-- Categorie: 28 = Wetenschap en technologie (22 = Mensen en blogs).
+- Categorie: 28 = Wetenschap en technologie (alle Shorts staan sinds 3 dec op 28).
 - Profielfoto en vastgezette reacties kunnen niet via de API.
-- Quota van treg's gedeelde app kan op raken; reset rond 09:00 NL.
-- Betaalde calls (stem, beelden): het team van Nick (nick-s-team-7) via de treg-CLI; met de connector betaalt Rodneys eigen team. Altijd eerst vragen, met prijs.
+- Het quotum van treg's gedeelde YouTube-app raakt soms op (fout 403 "quota"); reset rond 09:00 NL.
+- Betaalde calls: altijd eerst Rodney vragen, met prijs. Stem ≈ $0.06 per Short, ≈ $1.60 per lange video.
