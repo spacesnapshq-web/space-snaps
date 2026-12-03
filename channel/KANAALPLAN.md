@@ -91,3 +91,12 @@ Is er een artist's impression gebruikt, voeg dan toe: "(the animation at 0:12 is
 2. **Profielfoto:** zelfde plek → profielfoto → `space-snaps-profile-real.png`. Ook op Instagram.
 3. **Kanaalbeschrijving** plakken (§6).
 4. Bij elke nieuwe Short de **vastgezette reactie** plaatsen.
+
+## 9. YouTube-kanaal bekijken en aanpassen (voor Claude, in elke nieuwe chat)
+- Koppeling: treg-connectie **"youtube-2"** in Rodneys eigen team **spacesnapshq-s-team** (staat op de server, blijft bestaan). De treg-connector in Claude gebruikt dit team.
+- Kijken (gratis): `youtube.youtube.video.detail` met `part=snippet,statistics` en `id=<ids>`. Lijst van alle Shorts: `scrapecreators.x.v1-youtube-channel-shorts`, handle `SpaceSnaps-HQ` (~$0.002, eerst vragen).
+- Aanpassen (gratis, 50 quota-eenheden): `youtube.x.youtube-videos-update`, PUT, `part=snippet`. Stuur altijd title + categoryId + description + tags mee (anders worden ze gewist). **Nooit iets wijzigen zonder Rodney eerst te vragen.**
+- Categorie: 28 = Wetenschap en technologie (22 = Mensen en blogs).
+- Profielfoto en vastgezette reacties kunnen niet via de API.
+- Quota van treg's gedeelde app kan op raken; reset rond 09:00 NL.
+- Betaalde calls (stem, beelden): het team van Nick (nick-s-team-7) via de treg-CLI; met de connector betaalt Rodneys eigen team. Altijd eerst vragen, met prijs.
