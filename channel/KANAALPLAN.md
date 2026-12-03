@@ -44,20 +44,20 @@ Zwak: telescoopnieuws, meteorenregens, Neptunus en het ISS (meestal onder 1M).
 - "Not CGI: …"
 
 ## 5. Onderwerpen voor de komende weken
-Beelden nog per stuk controleren op een directe 4K-download.
+Beelden nog per stuk controleren op een directe 4K-download. **Check eerst "Done so far" in de kit-README** (al gedaan: o.a. TON 618 = zwart gat, Andromeda).
 
 | # | Titelidee | Echte bron |
 |---|---|---|
-| 1 | This Is a Real Photo of a Black Hole | EHT/ESO (M87*, Sgr A*) |
+| 1 | (2e zwart gat, na TON 618 – later) This Is a Real Photo of a Black Hole | EHT/ESO (M87*, Sgr A*) |
 | 2 | The Pillars of Creation: Hubble vs Webb | ESA/Webb + ESA/Hubble |
-| 3 | Every Dot in This Photo Is a Galaxy | ESA/Webb, eerste deep field |
+| 3 | **Volgende (Short 14):** Every Dot in This Photo Is a Galaxy | ESA/Webb, eerste deep field |
 | 4 | Jupiter's Auroras Are Bigger Than Earth | ESA/Hubble heic1613 (Webb weic2510 heeft tijdstempels) |
 | 5 | Saturn's Rings Are Disappearing | ESA/Hubble |
 | 6 | The Closest Photos Ever Taken of the Sun | ESA Solar Orbiter |
 | 7 | When Two Black Holes Collide | ESO/ESA-simulaties → label ARTIST'S IMPRESSION |
 | 8 | What Space Does to Your Body | ESA-astronautenbeelden (ISS) |
 | 9 | Betelgeuse Could Explode Any Time | ESO VLT (echte foto's van de ster) |
-| 10 | Andromeda Will Crash Into Us | ESA/Hubble |
+| 10 | (al gedaan: Andromeda – overslaan) Andromeda Will Crash Into Us | ESA/Hubble |
 
 ## 6. Teksten om te plakken
 
