@@ -17,14 +17,14 @@ def run(cmd):
     if r.returncode: print(r.stderr[-2000:]); sys.exit(1)
 
 # shot = (first seg index, src, start, source seconds, mode, cx0, cx1, z0, z1, extra)
-SHOTS = [   # real ESA/Webb footage only, filling the frame (no black bars)
-    (0,  "still", 0, 0, "still", .50, .50, 1.00, 1.06, ""),     # hook: full-res Webb First Deep Field photo (zoomed out, sharp)
-    (1,  "pan", 6.0, 5.0, "crop", .55, .55, 1.30, 1.55, ""),    # not a star: a whole galaxy (punch in)
-    (4,  "pan", 10.0, 4.0, "crop", .45, .45, 1.15, 1.25, ""),   # the spiky ones are Milky Way stars
-    (6,  "pan", 18.0, 3.0, "crop", .60, .58, 1.00, 1.06, ""),   # Webb's first deep field
-    (7,  "pan", 22.0, 5.0, "crop", .50, .50, 1.45, 1.00, ""),   # grain of sand: pull out
-    (9,  "pan", 25.0, 4.0, "crop", .70, .68, 1.00, 1.10, ""),   # thousands of galaxies
-    (10, "pan", 12.0, 4.5, "crop", .35, .37, 1.25, 1.55, ""),   # 13-billion-year-old light (red arcs)
+SHOTS = [   # real Webb images, filling the frame. "still" = full-res photo, ss = vertical centre (0..1)
+    (0,  "still", .50, 0, "still", .50, .50, 1.00, 1.06, ""),   # hook: whole deep field
+    (1,  "still", .50, 0, "still", .55, .55, 1.20, 1.38, ""),   # not a star: a whole galaxy (gentle push in on the cluster)
+    (4,  "still", .40, 0, "still", .46, .46, 1.25, 1.32, ""),   # the spiky ones are Milky Way stars
+    (6,  "still", .50, 0, "still", .42, .58, 1.00, 1.00, ""),   # Webb's first deep field (slow pan)
+    (7,  "still", .50, 0, "still", .50, .50, 1.40, 1.00, ""),   # grain of sand: pull out
+    (9,  "still", .62, 0, "still", .30, .34, 1.12, 1.20, ""),   # thousands of galaxies
+    (10, "still", .52, 0, "still", .58, .58, 1.30, 1.45, ""),   # 13-billion-year-old light (red arcs near the cluster)
     (11, "zoom", 20.0, 3.0, "crop", .50, .50, 1.00, 1.08, ""),  # imagine the whole sky
 ]
 V = [0.0] + [round(segs[s[0]][0] + LEAD - 0.25, 2) for s in SHOTS[1:]]
@@ -39,9 +39,9 @@ for i, (si, src, ss, sd, mode, cx0, cx1, z0, z1, ex) in enumerate(SHOTS):
     if os.path.exists(out) and not redo:
         files.append(out); continue
     if mode == "still":   # full-resolution real photo, slow push-in (sharper and wider than the pan video)
-        zz = f"({z0}+({z1}-{z0})*t/{D})"
+        zz = f"({z0}+({z1}-{z0})*t/{D})"; cx = f"({cx0}+({cx1}-{cx0})*t/{D})"
         run(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-framerate", str(FPS), "-t", str(D), "-i", SRC[src], "-vf",
-             f"scale=w=-2:h='trunc(1920*{zz}/2)*2':eval=frame:flags=lanczos,crop=1080:1920:x='(iw-1080)/2+20*t/{D}':y='(ih-1920)/2',"
+             f"scale=w=-2:h='trunc(1920*{zz}/2)*2':eval=frame:flags=lanczos,crop=1080:1920:x='max(0,min(iw-1080,iw*{cx}-540))':y='max(0,min(ih-1920,ih*{ss}-960))',"
              f"setsar=1,{GRADE},unsharp=5:5:0.25", "-t", str(D), "-r", str(FPS), "-c:v", "libx264", "-preset", "veryfast",
              "-crf", "14", "-pix_fmt", "yuv420p", "-an", out])
         files.append(out); print("shot", i, src, D, flush=True); continue
