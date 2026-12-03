@@ -180,6 +180,10 @@ for (n, fr, src, d) in S:
 starts.append(TOTAL)
 assert all(b - a > 1.5 for a, b in zip(starts, starts[1:])), [(S[k], round(starts[k + 1] - starts[k], 2)) for k in range(len(S)) if starts[k + 1] - starts[k] <= 1.5]
 
+HI = {"eclipse_1080.mp4": "eclipse_wb57.mp4", "iss_aurora_1080.mp4": "iss_aurora.mp4"}   # 4K originals for the final
+def srcfile(f):
+    return HI[f] if FINAL and f in HI and os.path.exists(f"{C}/{HI[f]}") else f
+
 def resolve(src):
     while src in FALLBACK and not os.path.exists(f"{C}/{V[src][1]}"): src = FALLBACK[src]
     return src
@@ -221,6 +225,7 @@ for k, (n, fr, src0, d) in enumerate(S):
              f"scale={OW}:{OH},{geo},{GRADE}", "-t", str(D), "-r", str(FPS)] + ENC + [out])
     else:
         _, f, ss, sd, cx, cy, w, pad = v[:8]
+        f = srcfile(f)
         avail = dur(f"{C}/{f}") - ss - 0.2
         sd = min(sd, avail)
         k_speed = max(1.0, D / sd)        # slow down if the shot is longer than the source window
