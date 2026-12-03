@@ -241,7 +241,7 @@ A comet, called Shoemaker-Levy 9, broke into pieces and crashed into it, one aft
 Hubble saw the dark scars. Some of them were bigger than Earth.
 Some scientists think Jupiter's gravity helps catch or fling away objects like this. It might even protect us, a little.
 
-Then there are its moons. Jupiter has nearly a hundred of them.
+Then there are its moons. Jupiter has more than a hundred of them.
 
 The four biggest were discovered by Galileo in 1610, with one of the very first telescopes.
 They were the first proof that not everything in the sky goes around the Earth.
@@ -280,7 +280,7 @@ And tell us in the comments: which place should we explore next?
 - Solar cycle ~11 years; May 2024 geomagnetic storm, auroras far south (NOAA/NASA).
 - Sun as red giant in ~5 billion years; swallows Mercury and Venus, Earth uncertain.
 - Venus: year ~225 days, rotation ~243 days, retrograde; surface ~465 °C (~870 °F); 96% CO2; pressure ~90x Earth ≈ ~900 m (3,000 ft) ocean depth (NASA); sulfuric acid clouds; cloud-top super-rotation ~4 days; Venera 13 survived 127 min (1982); Magellan mapped ~98% (1990–1994); Parker WISPR surface glow (2020/2021 flybys, published 2022); "more volcanoes than any other planet" (NASA); possible ancient oceans = hypothesis ("might").
-- Jupiter: ~1,300 Earths by volume; ~2.5x mass of other planets combined; day 9 h 56 min; metallic hydrogen; GRS facts from Short 13; strongest planetary magnetic field; auroras bigger than Earth (Hubble, 2016); Shoemaker-Levy 9, July 1994, scars larger than Earth; "protects Earth" is debated → "might"; moons "nearly a hundred" (CHECK current count); Io most volcanically active; Europa ocean "maybe more water than Earth's oceans" (NASA); JUICE launched Apr 2023, Europa Clipper launched Oct 2024 (CHECK both still en route in Dec 2026: JUICE arrival 2031, Clipper arrival 2030).
+- Jupiter: ~1,300 Earths by volume; ~2.5x mass of other planets combined; day 9 h 56 min; metallic hydrogen; GRS facts from Short 13; strongest planetary magnetic field; auroras bigger than Earth (Hubble, 2016); Shoemaker-Levy 9, July 1994, scars larger than Earth; "protects Earth" is debated → "might"; moons: 101 confirmed (Minor Planet Center, March 2026) → "more than a hundred"; Io most volcanically active; Europa ocean "maybe more water than Earth's oceans" (NASA); JUICE launched Apr 2023, Europa Clipper launched Oct 2024 (checked Dec 2026: both en route; Clipper Earth flyby 3 Dec 2026, arrival 2030; JUICE arrival July 2031).
 
 ## Footage plan (to verify: 4K direct download, no burned-in text)
 - Sun: ESA Solar Orbiter (esa.int videos), NASA SDO (svs.gsfc.nasa.gov 4K), Parker Solar Probe WISPR clips (NASA SVS).
