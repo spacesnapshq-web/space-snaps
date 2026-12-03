@@ -25,3 +25,29 @@ Status: in progress (3 Dec 2026). ✅ = checked: direct download, 4K unless note
 - ✅ ESA/Webb weic2510b Close-up of Jupiter's auroras, Dec 2023 (4K) – check for timestamps/split screen
 - ✅ ESA/Hubble heic1613a Jupiter's auroras timelapse (1080p only)
 - TODO: Shoemaker-Levy 9 Hubble images (1994), Juno/JunoCam (polar cyclones, Io, Europa, Ganymede), Webb 2022 Jupiter image (still).
+
+## Used in the edit (build.py, 3 Dec 2026)
+Pipeline: `python3 align.py` (sentence timings → segs.json), `python3 build.py` (1080p preview) / `python3 build.py final` (4K).
+Clips go in `clips/` (not in git). Credits are burned in bottom-left per shot; labels VISUALISATION / ARTIST'S CONCEPT top-left.
+
+**Sun**
+- ESA Solar Orbiter (EUI/PHI), via media.esa.int (direct mp4, 1080p only):
+  campfires 2007_014 (`orig-2007_014_AR_EN.mp4`), first views 2007_013, zooming in on campfires 2104_040,
+  "Sun's many faces" 2411_016 (has ESA logo + burned-in subtitles → cropped to the top/centre), south pole 2506_006.
+  URL pattern: `https://media.esa.int/legacy/delivery/public/videos/YYYY/MM/NNN/orig-YYMM_NNN_AR_EN.mp4?dl`
+- NASA SDO: SVS 14592 (May 2024 flare), 14709, 14710 (+ multi-wavelength still), 14973 (Feb 2026 flares), 10996/3940 (2012 Venus transit stills + video).
+- NASA WB-57 eclipse 2026 (SVS 15075), ISS aurora Nov 2025 (SVS 31375; credit says Nov 2025, voice says May 2024 storm).
+- Parker Solar Probe orbit = SVS 5428 → label VISUALISATION.
+
+**Venus** (stills only, slow push-in / pull-out)
+- Mariner 10 (PIA23791), Magellan globes PIA00104/00270/00271, Maat Mons 3D PIA00254/00106, Venus Express surface warmth PIA13001,
+  Magellan false-colour topography stills SVS 3728 (aphrodite, ishtar, beta regio, maat mons, chasmata, natural).
+- Skipped: SVS `venus_atmosphere` (looks like a rendered cloud texture), Parker WISPR (no file found yet), Akatsuki/Venera (not our sources).
+
+**Jupiter**
+- ESA/Hubble heic1914b, heic1914c, heic2017a (first 3.5 s only, rest is split screen), heic2113b (first 14 s), heic1613a (auroras).
+- ESA/Webb weic2510b (cropped: timestamps on the right), Webb 2022 Jupiter images `jupiter-auroras1`, `jupiter-auroras2` (esawebb.org).
+- Juno: PIA26350, PIA21376, PIA21772, PIA21775, PIA21778 & PIA22335 (polar cyclones, infrared), PIA25726 (Jupiter + Io), PIA24681 (Ganymede),
+  PIA25887 (Io), PIA26331 & PIA25330 (Europa). Galileo: PIA00601 (Galilean moons), PIA03529 (Io).
+- Shoemaker-Levy 9 (Hubble 1994): opo9421b, opo9433a.
+- Europa Clipper PIA26445 → label ARTIST'S CONCEPT. (No JUICE image yet.)

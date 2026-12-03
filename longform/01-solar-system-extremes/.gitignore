@@ -1,0 +1,8 @@
+clips/
+shots_*/
+*.wav
+*.ass
+video_raw*.mp4
+space-snaps-long-01*.mp4
+build.log
+__pycache__/
