@@ -51,5 +51,6 @@ Which planet should we show next?
 - Diffraction spikes = foreground stars in the Milky Way.
 
 ## Footage (4K, direct download)
+- Full-res photo (shot 1): https://cdn.esawebb.org/archives/images/large/weic2209a.jpg
 - Pan of Webb's First Deep Field (NIRCam): https://cdn.esawebb.org/archives/videos/ultra_hd/weic2209b.mp4
 - Zoom into Pandora's Cluster (sky + end card): https://cdn.esawebb.org/archives/videos/ultra_hd/weic2305b.mp4

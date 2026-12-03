@@ -6,7 +6,7 @@ K = f"{W}/../../kit/space-snaps-kit"
 C = f"{W}/clips"
 MP3 = sys.argv[1] if len(sys.argv) > 1 else None
 PREVIEW = MP3 is None
-SRC = {"pan": f"{C}/weic2209b.mp4", "zoom": f"{C}/weic2305b.mp4"}
+SRC = {"still": f"{C}/deepfield.jpg", "pan": f"{C}/weic2209b.mp4", "zoom": f"{C}/weic2305b.mp4"}
 FPS = 60; LEAD = 0.7; X = 0.5
 ENC = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-pix_fmt", "yuv420p", "-an"]
 GRADE = "eq=contrast=1.06:saturation=1.08,vignette=angle=PI/5"
@@ -18,7 +18,7 @@ def run(cmd):
 
 # shot = (first seg index, src, start, source seconds, mode, cx0, cx1, z0, z1, extra)
 SHOTS = [   # real ESA/Webb footage only, filling the frame (no black bars)
-    (0,  "pan", 0.0, 4.5, "crop", .45, .48, 1.00, 1.10, ""),    # hook: every dot is a galaxy
+    (0,  "still", 0, 0, "still", .50, .50, 1.00, 1.06, ""),     # hook: full-res Webb First Deep Field photo (zoomed out, sharp)
     (1,  "pan", 6.0, 5.0, "crop", .55, .55, 1.30, 1.55, ""),    # not a star: a whole galaxy (punch in)
     (4,  "pan", 10.0, 4.0, "crop", .45, .45, 1.15, 1.25, ""),   # the spiky ones are Milky Way stars
     (6,  "pan", 18.0, 3.0, "crop", .60, .58, 1.00, 1.06, ""),   # Webb's first deep field
@@ -38,6 +38,13 @@ for i, (si, src, ss, sd, mode, cx0, cx1, z0, z1, ex) in enumerate(SHOTS):
     redo = str(i) in os.environ.get("REDO", "").split(",")
     if os.path.exists(out) and not redo:
         files.append(out); continue
+    if mode == "still":   # full-resolution real photo, slow push-in (sharper and wider than the pan video)
+        zz = f"({z0}+({z1}-{z0})*t/{D})"
+        run(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-framerate", str(FPS), "-t", str(D), "-i", SRC[src], "-vf",
+             f"scale=w=-2:h='trunc(1920*{zz}/2)*2':eval=frame:flags=lanczos,crop=1080:1920:x='(iw-1080)/2+20*t/{D}':y='(ih-1920)/2',"
+             f"setsar=1,{GRADE},unsharp=5:5:0.25", "-t", str(D), "-r", str(FPS), "-c:v", "libx264", "-preset", "veryfast",
+             "-crf", "14", "-pix_fmt", "yuv420p", "-an", out])
+        files.append(out); print("shot", i, src, D, flush=True); continue
     if src.startswith("anim:"):
         sc = src[5:]; fr = round(D * FPS)
         run(["python3", "-I", f"{W}/rain.py", sc, str(fr), f"fr_{sc}", str(FPS)])
