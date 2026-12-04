@@ -1,6 +1,6 @@
 # Long video 2 – YouTube texts (4 Dec 2026)
 
-Video: `space-snaps-long-02-preview.mp4` (1080p, 21:14). Pipeline: branch `longform-02-how-stars-die` (see HOW_TO_BUILD.md).
+Video: `space-snaps-long-02-1080p.mp4` (1080p, 21:14, ~320 MB; sent in chat 4 Dec 2026). Pipeline: branch `longform-02-how-stars-die` (see HOW_TO_BUILD.md).
 
 ## Title
 ```
