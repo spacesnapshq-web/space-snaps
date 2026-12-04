@@ -105,7 +105,7 @@ It was the closest supernova anyone had seen in almost four hundred years.
 The last ones visible with the naked eye in our own galaxy were in 1572 and 1604.
 The first was studied by the Danish astronomer Tycho Brahe, the second by Johannes Kepler.
 Back then, most people believed the sky never changed. These new stars proved them wrong.
-And it gave a warning first.
+And the 1987 supernova gave a warning first.
 About three hours before the light arrived, detectors deep underground in Japan, the United States and Russia caught a burst of neutrinos: ghostly particles that fly straight through planets.
 Billions of them passed through every person on Earth that day. Only about two dozen were caught.
 But it proved that the core really had collapsed, just as theory said.
@@ -244,7 +244,7 @@ Near a black hole, the effect becomes enormous.
 To someone watching from far away, you would seem to slow down as you approach the edge, and fade, and turn red, and never quite cross.
 But from your own point of view, you'd fall straight in.
 
-And we've seen it happen to a star.
+And we've seen spaghettification happen to a real star.
 In 2019, telescopes caught a flash of light from a star being torn apart by a supermassive black hole, about two hundred and fifteen million light-years away.
 Half of the star was swallowed. The rest was flung out into space.
 

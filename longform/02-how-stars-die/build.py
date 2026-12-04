@@ -1,5 +1,5 @@
-# Space Snaps long video 1: Our Solar System's Extremes (16:9)
-# usage: python3 build.py            -> 1080p30 preview  (space-snaps-long-01-preview.mp4)
+# Space Snaps long video 2: How Stars Die (16:9)
+# usage: python3 build.py            -> 1080p30 preview  (space-snaps-long-02-preview.mp4)
 #        python3 build.py final      -> 4K (3840x2160) 30 fps final
 # needs: clips/ (see footage.md), voice/part0-4.mp3, segs.json (python3 align.py)
 import subprocess, os, sys, json
@@ -35,139 +35,129 @@ def T(n, frac=0.0):          # global time of segment n (+ fraction of it)
 # ---------------------------------------------------------------- sources
 # video: (file, start, seconds of source to use, cx, cy, w (crop width as fraction, 16:9), pad-square?)
 # still: (file, cx, cy, w)  -- w = fraction of image width shown at zoom 1
-EUI = "ESA & NASA / Solar Orbiter / EUI"; PHI = "ESA & NASA / Solar Orbiter / PHI"
-SDO = "NASA / SDO"; MAG = "NASA / JPL / Magellan"; HUB = "NASA, ESA / Hubble"; JUNO = "NASA / JPL-Caltech / SwRI / MSSS (Juno)"
-V = {  # name: (type, file, args..., credit, label)
- "camp0":  ("v", "so_campfires.mp4", 2, 10, .5, .5, 1.0, 0, EUI, ""),
- "camp1":  ("v", "so_campfires.mp4", 20, 10, .5, .5, 1.0, 0, EUI, ""),
- "camp2":  ("v", "so_campfires.mp4", 55, 10, .5, .5, 1.0, 0, EUI, ""),
- "camp3":  ("v", "so_campfires.mp4", 85, 10, .5, .5, 1.0, 0, EUI, ""),
- "camp4":  ("v", "so_campfires.mp4", 120, 10, .5, .5, 1.0, 0, EUI, ""),
- "camp5":  ("v", "so_campfires.mp4", 150, 10, .5, .5, 1.0, 0, EUI, ""),
- "camp6":  ("v", "so_campfires.mp4", 178, 10, .5, .5, 1.0, 0, EUI, ""),
- "fvdisk": ("v", "so_firstviews.mp4", 0.2, 3.2, .5, .5, 1.0, 1, PHI, ""),
- "fveui":  ("v", "so_firstviews.mp4", 43.0, 1.8, .5, .5, 1.0, 1, EUI, ""),
- "fvcamp": ("v", "so_firstviews.mp4", 8, 12, .5, .5, 0.95, 0, EUI, ""),
- "fvdopp": ("v", "so_firstviews.mp4", 44.6, 3.4, .5, .5, 1.0, 1, PHI, ""),
- "gran":   ("v", "so_manyfaces.mp4", 33, 12, .5, .40, 0.72, 0, PHI, ""),
- "spots":  ("v", "so_manyfaces.mp4", 50.5, 9, .6, .38, 0.72, 0, PHI, ""),
- "magmap": ("v", "so_manyfaces.mp4", 63, 4.5, .5, .40, 0.72, 0, PHI, ""),
- "uv":     ("v", "so_manyfaces.mp4", 91.6, 4.4, .5, .42, 0.72, 0, EUI, ""),
- "disk":   ("v", "so_manyfaces.mp4", 23.2, 3.4, .5, .41, 0.68, 0, PHI, ""),
- "pole":   ("v", "so_southpole.mp4", 33, 12, .5, .5, 0.68, 0, EUI, ""),
- "zoomc":  ("v", "so_zoomcampfire.mp4", 0, 8, .5, .47, 0.80, 1, EUI, ""),
- "flare":  ("v", "flare_may24.mp4", 0, 10, .5, .5, 1.0, 1, SDO, ""),
- "flare2": ("v", "flare_may24.mp4", 0, 10, .82, .47, 0.42, 0, SDO, ""),
- "oct23":  ("v", "flare_oct23.mp4", 0, 4.3, .5, .5, 1.0, 1, SDO, ""),
- "oct23z": ("v", "flare_oct23.mp4", 0, 4.3, .5, .5, 0.5, 0, SDO, ""),
- "feb":    ("v", "febflares.mp4", 26, 20, .78, .56, 0.36, 0, SDO, ""),
- "feb2":   ("v", "febflares.mp4", 72, 18, .78, .56, 0.36, 0, SDO, ""),
- "o304":   ("v", "flare_oct26_304.mp4", 0, 4.2, .5, .5, 1.0, 1, SDO, ""),
- "o171":   ("v", "flare_oct26_171.mp4", 0, 4.2, .62, .40, 0.45, 0, SDO, ""),
- "ecl":    ("v", "eclipse_1080.mp4", 95, 20, .66, .40, 0.55, 0, "NASA (from a WB-57 jet, total eclipse Aug 2026)", ""),
- "ecl2":   ("v", "eclipse_1080.mp4", 200, 20, .55, .45, 0.85, 0, "NASA (from a WB-57 jet, total eclipse Aug 2026)", ""),
- "iss":    ("v", "iss_aurora_1080.mp4", 4, 24, .5, .45, 0.90, 0, "NASA / ISS (aurora, Nov 2025)", ""),
- "iss2":   ("v", "iss_aurora_1080.mp4", 28, 28, .5, .45, 0.90, 0, "NASA / ISS (aurora, Nov 2025)", ""),
- "iss3":   ("v", "iss_aurora_1080.mp4", 56, 28, .5, .45, 0.90, 0, "NASA / ISS (aurora, Nov 2025)", ""),
- "park":   ("v", "parker_orbit.mp4", 36, 14, .5, .5, 1.0, 0, "NASA SVS", "VISUALISATION"),
- "park2":  ("v", "parker_orbit.mp4", 52, 14, .5, .5, 1.0, 0, "NASA SVS", "VISUALISATION"),
- "t171":   ("v", "transit_171.mp4", 0, 11, .5, .5, 1.0, 1, "NASA / SDO (Venus transit 2012)", ""),
- "thmi":   ("v", "transit_hmi.mp4", 0, 7, .5, .5, 1.0, 1, "NASA / SDO (Venus transit 2012)", ""),
- # Sun stills
- "s_multi": ("s", "flare_oct26_multi.jpg", .70, .50, .15, SDO, ""),
- "s_seq":   ("s", "transit_seq.jpg", .5, .5, 1.0, "NASA / SDO (Venus transit 2012)", ""),
- "s_seqz":  ("s", "transit_seq.jpg", .5, .22, .55, "NASA / SDO (Venus transit 2012)", ""),
- "s_hmi":   ("s", "transit_hmi.jpg", .5, .5, 1.0, "NASA / SDO (2012)", ""),
- "s_hmiz":  ("s", "transit_hmi.jpg", .40, .38, .38, "NASA / SDO (2012)", ""),
- "s_304":   ("s", "transit_304.jpg", .5, .5, 1.0, "NASA / SDO (Venus transit 2012)", ""),
- # Venus stills (all slow push-in / pull-out)
- "m10":    ("s", "PIA23791.jpg", .785, .5, .43, "NASA / JPL-Caltech (Mariner 10)", ""),
- "m10b":   ("s", "PIA23791.jpg", .225, .5, .43, "NASA / JPL-Caltech (Mariner 10)", ""),
- "m10z":   ("s", "PIA23791.jpg", .80, .45, .30, "NASA / JPL-Caltech (Mariner 10)", ""),
- "v104":   ("s", "PIA00104.jpg", .5, .5, 1.0, MAG, ""),
- "v104z":  ("s", "PIA00104.jpg", .45, .45, .5, MAG, ""),
- "v270":   ("s", "PIA00270.jpg", .5, .5, 1.0, MAG, ""),
- "v270z":  ("s", "PIA00270.jpg", .55, .55, .5, MAG, ""),
- "v271":   ("s", "PIA00271.jpg", .5, .5, 1.0, MAG, ""),
- "maat":   ("s", "PIA00254.jpg", .5, .30, 1.0, MAG, ""),
- "maat2":  ("s", "PIA00106.jpg", .5, .38, 1.0, MAG, ""),
- "vexp":   ("s", "PIA13001.jpg", .5, .5, 1.0, "ESA / NASA / JPL (Venus Express)", ""),
- "mnat":   ("s", "mag_natural.jpg", .5, .5, 1.0, "NASA SVS / Magellan", ""),
- "maph":   ("s", "mag_aphrodite_terra.jpg", .5, .5, 1.0, "NASA SVS / Magellan (false colour)", ""),
- "mish":   ("s", "mag_ishtar_terra.jpg", .36, .62, .55, "NASA SVS / Magellan (false colour)", ""),
- "mbeta":  ("s", "mag_beta_regio.jpg", .5, .5, 1.0, "NASA SVS / Magellan (false colour)", ""),
- "mmaat":  ("s", "mag_maat_mons.jpg", .5, .5, 1.0, "NASA SVS / Magellan (false colour)", ""),
- "mchas":  ("s", "mag_chasmata.jpg", .5, .5, 1.0, "NASA SVS / Magellan (false colour)", ""),
- # Jupiter
- "j2113":  ("v", "heic2113b.mp4", 0, 14, .5, .5, 1.0, 0, HUB, ""),
- "j1914c": ("v", "heic1914c.mp4", 0, 24, .5, .5, 1.0, 0, HUB, ""),
- "j1914c2":("v", "heic1914c.mp4", 8, 16, .5, .5, 0.75, 0, HUB, ""),
- "grs0":   ("v", "heic1914b.mp4", 0, 12, .5, .5, 1.0, 0, HUB, ""),
- "grs1":   ("v", "heic1914b.mp4", 12, 14, .5, .5, 1.0, 0, HUB, ""),
- "grs2":   ("v", "heic1914b.mp4", 26, 14, .5, .5, 1.0, 0, HUB, ""),
- "j2017":  ("v", "heic2017a.mp4", 0, 3.5, .5, .5, 1.0, 0, HUB, ""),
- "aur":    ("v", "heic1613a.mp4", 0, 11, .5, .5, 1.0, 0, HUB, ""),
- "waur":   ("v", "weic2510b.mp4", 0, 33, .40, .5, 0.62, 0, "NASA, ESA, CSA / Webb", ""),
- "jcam":   ("s", "PIA26350.jpg", .5, .5, 1.0, JUNO, ""),
- "jcamz":  ("s", "PIA26350.jpg", .55, .45, .5, JUNO, ""),
- "jcres":  ("s", "PIA21376.jpg", .5, .45, 1.0, JUNO, ""),
- "jgrs":   ("s", "PIA21772.jpg", .5, .5, 1.0, JUNO, ""),
- "jgrs2":  ("s", "PIA21775.jpg", .5, .5, 1.0, JUNO, ""),
- "jpole":  ("s", "PIA21778.jpg", .5, .5, .9, "NASA / JPL-Caltech / SwRI / ASI / INAF / JIRAM (Juno, infrared)", ""),
- "jpole2": ("s", "PIA22335.jpg", .5, .5, 1.0, "NASA / JPL-Caltech / SwRI / ASI / INAF / JIRAM (Juno, infrared)", ""),
- "webb1":  ("s", "jupiter-auroras1.jpg", .5, .5, 1.0, "NASA, ESA, CSA / Webb (2022)", ""),
- "webb2":  ("s", "jupiter-auroras2.jpg", .5, .5, 1.0, "NASA, ESA, CSA / Webb (2022)", ""),
- "sl9":    ("s", "opo9421b.jpg", .5, .5, 1.0, "NASA, ESA / Hubble (1994)", ""),
- "sl9b":   ("s", "opo9433a.jpg", .5, .55, 1.0, "NASA, ESA / Hubble (1994)", ""),
- "jio":    ("s", "PIA25726.jpg", .48, .45, 0.84, JUNO, ""),
- "gal4":   ("s", "PIA00601.jpg", .5, .5, .58, "NASA / JPL (Galileo)", ""),
- "gany":   ("s", "PIA24681.jpg", .5, .5, 1.0, JUNO, ""),
- "io":     ("s", "PIA25887.jpg", .5, .5, 1.0, JUNO, ""),
- "io2":    ("s", "PIA03529.jpg", .5, .5, 1.0, "NASA / JPL / University of Arizona (Galileo)", ""),
- "eur":    ("s", "PIA26331.jpg", .5, .5, 1.0, JUNO, ""),
- "eur2":   ("s", "PIA25330.jpg", .5, .5, .6, "NASA / JPL-Caltech / SwRI (Juno)", ""),
- "clip":   ("s", "PIA26445.jpg", .5, .40, .9, "NASA / JPL-Caltech", "ARTIST'S CONCEPT"),
+ESO = "ESO"; HUB = "ESA/Hubble & NASA"; WEBB = "NASA, ESA, CSA / Webb"; EHT = "EHT Collaboration (via ESO)"
+DSS = "ESO / Digitized Sky Survey 2"
+V = {
+ # Betelgeuse
+ "bz":     ("v", "eso2003b.mp4", 9, 16, .5, .5, 1.0, 0, DSS, ""),
+ "bz2":    ("v", "eso2003b.mp4", 16, 10, .5, .5, 1.0, 0, DSS, ""),
+ "bvlt":   ("v", "eso2003b.mp4", 26.5, 9, .5, .5, 1.0, 0, ESO, ""),
+ "bdisk":  ("v", "eso2003b.mp4", 35.5, 4, .5, .5, 1.0, 0, ESO, ""),
+ "bdim":   ("v", "eso2003c.mp4", 0, 25, .5, .5, 0.80, 0, "ESO / M. Montargès et al.", ""),
+ "s_b19":  ("s", "eso2003a.jpg", .5, .5, 1.0, "ESO / M. Montargès et al. (Dec 2019)", ""),
+ "s_bdust":("s", "eso2003d.jpg", .5, .5, 1.0, "ESO / P. Kervella / M. Montargès et al.", ""),
+ # Antares
+ "az":     ("v", "eso1726b.mp4", 4, 22, .5, .5, 1.0, 0, DSS, ""),
+ "az2":    ("v", "eso1726b.mp4", 22, 14, .5, .5, 1.0, 0, DSS, ""),
+ "aimg":   ("v", "eso1726b.mp4", 45.5, 4.3, .5, .5, 1.0, 0, "ESO / K. Ohnaka", ""),
+ "s_ant":  ("s", "eso1726a.jpg", .5, .5, 1.0, "ESO / K. Ohnaka", ""),
+ # Eta Carinae
+ "ez":     ("v", "heic1912b.mp4", 8, 22, .5, .5, 1.0, 0, HUB, ""),
+ "ez2":    ("v", "heic1912b.mp4", 30, 14, .5, .5, 1.0, 0, HUB, ""),
+ "eend":   ("v", "heic1912b.mp4", 44, 10.5, .5, .5, 1.0, 0, HUB, ""),
+ "s_eta":  ("s", "heic1912a.jpg", .5, .5, 1.0, HUB, ""),
+ "s_etaz": ("s", "heic1912a.jpg", .55, .45, .55, HUB, ""),
+ # Southern Ring + Helix (white dwarfs)
+ "rz":     ("v", "weic2207a.mp4", 20, 24, .5, .5, 1.0, 0, WEBB, ""),
+ "rend":   ("v", "weic2207a.mp4", 46, 13.5, .5, .5, 1.0, 0, WEBB, ""),
+ "s_ring": ("s", "weic2207a.jpg", .25, .5, .5, WEBB, ""),
+ "s_ringz":("s", "weic2207a.jpg", .25, .5, .26, WEBB, ""),
+ "s_ring2":("s", "weic2207a.jpg", .75, .5, .5, WEBB, ""),
+ "hpan":   ("v", "weic2601b.mp4", 0, 30, .5, .5, 1.0, 0, WEBB, ""),
+ "s_helix":("s", "heic0307a.jpg", .5, .5, 1.0, "NASA, ESA, C.R. O'Dell (Vanderbilt) et al. / Hubble", ""),
+ "s_helixz":("s", "heic0307a.jpg", .5, .5, .5, "NASA, ESA, C.R. O'Dell (Vanderbilt) et al. / Hubble", ""),
+ "s_hwebb":("s", "weic2601a.jpg", .5, .5, 1.0, WEBB, ""),
+ # Southern Crab (sky zoom only, generic star fields)
+ "sky1":   ("v", "heic1907b.mp4", 2, 14, .5, .5, 1.0, 0, DSS, ""),
+ "sky2":   ("v", "heic1907b.mp4", 16, 16, .5, .5, 1.0, 0, DSS, ""),
+ "scrab":  ("v", "heic1907b.mp4", 38, 11.5, .5, .5, 1.0, 0, HUB, ""),
+ # SN 1987A + LMC
+ "sn87":   ("v", "heic1704a.mp4", 0, 14.8, .5, .5, 0.62, 0, HUB, ""),
+ "sn87b":  ("v", "heic1704a.mp4", 0, 14.8, .5, .5, 0.80, 0, HUB, ""),
+ "s_lmc":  ("s", "heic1704a.jpg", .5, .5, 1.0, HUB, ""),
+ "s_lmcz": ("s", "heic1704a.jpg", .45, .45, .5, HUB, ""),
+ # Cassiopeia A
+ "cz":     ("v", "weic2311b.mp4", 28, 18, .5, .5, 1.0, 0, WEBB, ""),
+ "cend":   ("v", "weic2311b.mp4", 46, 13.5, .5, .5, 1.0, 0, WEBB, ""),
+ "cpan":   ("v", "weic2624a.mp4", 0, 30, .5, .5, 1.0, 0, WEBB, ""),
+ "s_cas":  ("s", "weic2330a.jpg", .5, .5, 1.0, WEBB, ""),
+ "s_casz": ("s", "weic2330a.jpg", .45, .45, .45, WEBB, ""),
+ "s_casm": ("s", "weic2311a.jpg", .5, .5, .8, WEBB, ""),
+ # Crab Nebula
+ "kpan":   ("v", "heic2607b.mp4", 0, 30, .5, .5, 1.0, 0, HUB, ""),
+ "kwpan":  ("v", "weic2326a.mp4", 0, 30, .5, .5, 1.0, 0, WEBB, ""),
+ "kz":     ("v", "weic2326c.mp4", 12, 18, .5, .5, 1.0, 0, WEBB, ""),
+ "kend":   ("v", "weic2326c.mp4", 32, 17.5, .5, .5, 1.0, 0, WEBB, ""),
+ "kmiri":  ("v", "weic2417a.mp4", 0, 30, .5, .5, 1.0, 0, WEBB, ""),
+ "s_crab": ("s", "heic0515a.jpg", .5, .5, 1.0, HUB, ""),
+ "s_crabc":("s", "heic0515a.jpg", .5, .5, .32, HUB, ""),
+ "s_crab24":("s", "heic2607a.jpg", .5, .5, .8, HUB, ""),
+ "s_crabw":("s", "weic2326a.jpg", .5, .5, 1.0, WEBB, ""),
+ "s_crabwc":("s", "weic2326a.jpg", .52, .5, .35, WEBB, ""),
+ # kilonova
+ "kilo":   ("v", "heic1717b.mp4", 0, 20, .5, .5, 1.0, 0, "ESO / L. Calçada / M. Kornmesser (via ESA/Hubble)", "ARTIST'S IMPRESSION"),
+ "kilo2":  ("v", "heic1717b.mp4", 20, 17, .5, .5, 1.0, 0, "ESO / L. Calçada / M. Kornmesser (via ESA/Hubble)", "ARTIST'S IMPRESSION"),
+ "s_kilo": ("s", "heic1717a.jpg", .5, .33, .75, "NASA and ESA / Hubble (NGC 4993, Aug 2017)", ""),
+ "s_kiloz":("s", "heic1717a.jpg", .52, .30, .35, "NASA and ESA / Hubble (NGC 4993, Aug 2017)", ""),
+ # Milky Way centre / Sgr A*
+ "gz":     ("v", "eso1825c.mp4", 0, 20, .5, .5, 1.0, 0, DSS, ""),
+ "gz2":    ("v", "eso1825c.mp4", 20, 22, .5, .5, 1.0, 0, ESO, ""),
+ "gz3":    ("v", "eso1825c.mp4", 42, 19, .5, .5, 1.0, 0, ESO, ""),
+ "s2":     ("v", "eso1825b.mp4", 0, 20, .5, .5, 1.0, 0, "ESO / M. Kornmesser", "ARTIST'S IMPRESSION"),
+ "sgz":    ("v", "eso2208mwb.mp4", 9, 26, .5, .5, 1.0, 0, ESO, ""),
+ "alma":   ("v", "eso2208mwb.mp4", 0.2, 4.0, .5, .5, 1.0, 0, "ESO (ALMA, part of the Event Horizon Telescope)", ""),
+ "sgimg":  ("v", "eso2208mwb.mp4", 40.5, 11.5, .5, .5, 1.0, 0, EHT, ""),
+ "s_sgr":  ("s", "eso2208a.jpg", .5, .5, 1.0, EHT, ""),
+ "s_sgrp": ("s", "eso2406a.jpg", .5, .5, 1.0, EHT, ""),
+ # M87
+ "mz":     ("v", "opo1332a.mp4", 4, 26, .5, .5, 1.0, 0, HUB, ""),
+ "mjet":   ("v", "opo1332a.mp4", 30, 11.5, .5, .5, 1.0, 0, HUB, ""),
+ "s_m87":  ("s", "eso1907a.jpg", .5, .5, 1.0, EHT, ""),
+ "s_m87z": ("s", "eso1907a.jpg", .5, .5, .55, EHT, ""),
+ "s_m87p": ("s", "eso2105a.jpg", .5, .5, 1.0, EHT, ""),
+ "s_jet":  ("s", "opo0020a.jpg", .5, .5, 1.0, "NASA and The Hubble Heritage Team (STScI/AURA)", ""),
+ # deep field
+ "s_deep": ("s", "weic2209a.jpg", .5, .5, 1.0, WEBB, ""),
+ "s_deepz":("s", "weic2209a.jpg", .45, .55, .5, WEBB, ""),
 }
-FALLBACK = {"oct23": "flare", "oct23z": "flare2", "feb": "camp3", "feb2": "uv", "o304": "flare", "o171": "uv",
-            "ecl": "pole", "ecl2": "fveui", "iss": "camp4", "iss2": "camp5", "iss3": "pole"}
+FALLBACK = {}
 
 # ---------------------------------------------------------------- shot list: (segment, fraction, source, zoom in(+1)/out(-1))
 S = [
- (0, 0, "camp0", 1), (1, 0, "j1914c", 1), (2, 0, "flare", 1), (3, 0, "disk", 1), (4, 0, "v104", -1), (5, 0, "grs1", 1),
- (6, 0, "j2113", 1), (7, 0, "fvdisk", 1), (8, 0, "jio", 1), (8, .55, "v270", -1), (9, 0, "camp1", 1),
- # THE SUN
- (10, 0, "camp2", 1), (11, 0, "gran", 1), (12, 0, "zoomc", 1), (13, 0, "s_multi", 1), (14, 0, "feb", 1), (15, 0, "disk", -1),
- (16, 0, "flare", 1), (17, 0, "camp3", 1), (18, 0, "iss", 1), (19, 0, "fvdisk", 1), (20, 0, "pole", 1), (21, 0, "s_hmi", 1),
- (22, 0, "camp4", 1), (23, 0, "fveui", 1), (24, 0, "camp5", 1), (25, 0, "feb2", 1), (26, 0, "iss2", 1), (27, 0, "s_seq", 1),
- (28, 0, "ecl", 1), (29, 0, "ecl2", 1), (30, 0, "ecl", -1), (31, 0, "camp6", 1), (32, 0, "fveui", -1), (33, 0, "uv", 1),
- (34, 0, "fvcamp", 1), (35, 0, "pole", 1), (36, 0, "gran", -1), (37, 0, "ecl2", 1), (38, 0, "camp0", 1), (39, 0, "oct23", 1),
- (40, 0, "magmap", 1), (41, 0, "fvdopp", 1), (42, 0, "feb", 1), (43, 0, "spots", 1), (44, 0, "s_hmiz", 1), (45, 0, "s_hmi", 1),
- (46, 0, "oct23z", 1), (47, 0, "flare2", 1), (48, 0, "park", 1), (50, 0, "park2", 1), (51, 0, "camp2", 1), (52, 0, "zoomc", 1),
- (53, 0, "feb2", 1), (54, 0, "o304", 1), (55, 0, "iss", 1), (56, 0, "iss2", 1), (57, 0, "oct23", 1), (58, 0, "s_multi", -1),
- (59, 0, "iss3", 1), (60, 0, "fvdisk", 1), (61, 0, "o171", 1), (62, 0, "s_multi", 1), (63, 0, "feb", 1), (64, 0, "o171", 1),
- (65, 0, "pole", 1), (66, 0, "iss3", 1), (67, 0, "fveui", 1), (68, 0, "disk", 1), (69, 0, "s_304", 1), (70, 0, "s_seqz", 1),
- # VENUS (stills only, slow in/out)
- (71, 0, "m10", 1), (72, 0, "v270", -1), (73, 0, "m10b", 1), (74, 0, "m10z", -1), (75, 0, "m10", 1), (76, 0, "v104", -1),
- (77, 0, "v271", 1), (78, 0, "v270z", -1), (79, 0, "mnat", 1), (80, 0, "v104", -1), (81, 0, "v271", 1), (82, 0, "mbeta", -1),
- (83, 0, "mchas", 1), (84, 0, "m10b", -1), (85, 0, "mmaat", 1), (86, 0, "maat", 1), (87, 0, "maat2", -1), (88, 0, "s_seqz", 1),
- (89, 0, "m10z", 1), (91, 0, "m10", -1), (92, 0, "v270", 1), (93, 0, "maph", -1), (94, 0, "m10b", 1), (95, 0, "m10z", -1),
- (96, 0, "mish", 1), (97, 0, "vexp", 1), (98, 0, "v104z", -1), (99, 0, "v271", 1), (100, 0, "mbeta", 1), (101, 0, "maat", 1),
- (102, 0, "maat2", -1), (103, 0, "mmaat", 1), (104, 0, "mchas", -1), (105, 0, "vexp", 1), (106, 0, "m10", -1), (107, 0, "maph", 1),
- (108, 0, "v270", -1), (109, 0, "m10b", 1), (110, 0, "mnat", -1), (111, 0, "v271", 1), (112, 0, "vexp", -1), (113, 0, "mish", 1),
- (114, 0, "maph", -1), (115, 0, "m10z", 1), (116, 0, "m10", -1), (117, 0, "v104", 1), (118, 0, "mchas", -1), (119, 0, "maat", 1),
- (120, 0, "v104z", -1), (121, 0, "m10b", 1), (122, 0, "m10z", 1), (123, 0, "m10", -1), (124, 0, "s_hmi", 1), (125, 0, "s_seq", 1),
- (126, 0, "s_seqz", 1), (127, 0, "s_304", -1), (128, 0, "j2113", 1),
- # JUPITER
- (129, 0, "j2113", 1), (130, 0, "j1914c", 1), (131, 0, "j2017", 1), (132, 0, "j1914c2", 1), (134, 0, "jcam", 1), (135, 0, "j2113", 1),
- (136, 0, "webb2", 1), (137, 0, "jcres", 1), (138, 0, "grs0", 1), (139, 0, "jgrs", 1), (140, 0, "jgrs2", 1), (141, 0, "jcamz", 1),
- (142, 0, "grs1", 1), (144, 0, "grs2", 1), (146, 0, "j1914c", 1), (148, 0, "jgrs", -1), (149, 0, "jpole2", 1), (150, 0, "jpole", 1),
- (152, 0, "webb2", -1), (153, 0, "j1914c2", 1), (155, 0, "aur", 1), (156, 0, "webb1", 1), (157, 0, "webb2", 1), (158, 0, "waur", 1), (159, 0, "sl9", 1),
- (161, 0, "sl9b", 1), (162, 0, "j2113", 1), (163, 0, "jio", 1), (164, 0, "gal4", 1), (166, 0, "gany", 1), (167, 0, "io", 1),
- (169, 0, "io2", 1), (170, 0, "eur", 1), (171, 0, "eur2", 1), (172, 0, "jcam", -1), (173, 0, "eur", 1), (174, 0, "clip", 1),
- (175, 0, "gany", -1), (176, 0, "clip", 1), (177, 0, "eur2", 1), (178, 0, "eur", 1),
+ # HOOK
+ (0, 0, "kend", 1), (1, 0, "s_crab", 1), (3, 0, "rend", 1), (4, 0, "cend", 1), (5, 0, "s_crabwc", 1), (6, 0, "kmiri", 1),
+ (7, 0, "sgimg", 1), (8, 0, "s_eta", -1), (9, 0, "bdisk", 1),
+ # PART 1 DYING STARS
+ (10, 0, "bz", 1), (12, 0, "bvlt", 1), (14, 0, "s_b19", 1), (15, 0, "bdisk", 1), (17, 0, "s_b19", -1), (18, 0, "az", 1),
+ (21, 0, "sky1", 1), (23, 0, "s_ant", 1), (24, 0, "az2", 1), (26, 0, "bz2", 1), (28, 0, "s_b19", 1), (30, 0, "bdim", 1),
+ (33, 0, "s_bdust", 1), (33, .55, "s_b19", 1), (35, 0, "bvlt", 1), (36, 0, "bz2", 1), (37, 0, "bz", -1), (38, 0, "az", 1), (40, 0, "aimg", 1), (41, 0, "s_ant", 1),
+ (42, 0, "ez", 1), (44, 0, "ez2", 1), (45, 0, "eend", 1), (46, 0, "s_etaz", 1), (47, 0, "sky2", 1), (50, 0, "rz", 1),
+ (52, 0, "rend", 1), (53, 0, "s_ring", 1), (54, 0, "s_ringz", 1), (56, 0, "s_ring2", -1), (57, 0, "s_helix", 1), (58, 0, "hpan", 1),
+ (59, 0, "s_hwebb", 1), (60, 0, "s_eta", 1), (61, 0, "ez2", 1), (63, 0, "s_etaz", -1), (64, 0, "az2", 1), (66, 0, "scrab", 1),
+ (68, 0, "s_casz", 1), (69, 0, "s_lmc", 1), (70, 0, "s_lmcz", 1), (71, 0, "s_lmc", 1), (72, 0, "sky1", 1), (73, 0, "sky2", 1), (75, 0, "s_lmc", -1),
+ (76, 0, "gz", 1), (77, 0, "s_lmcz", 1), (79, 0, "sn87", 1), (80, 0, "sn87b", 1), (82, 0, "cz", 1), (83, 0, "cend", 1),
+ (84, 0, "s_cas", 1), (85, 0, "cpan", 1), (87, 0, "s_casm", 1), (88, 0, "s_casz", -1), (89, 0, "s_crab24", 1),
+ # PART 2 NEUTRON STARS
+ (92, 0, "sky2", 1), (93, 0, "kz", 1), (95, 0, "kend", 1), (96, 0, "s_crab", 1), (97, 0, "kpan", 1), (98, 0, "s_crabc", 1),
+ (100, 0, "s_crabwc", 1), (102, 0, "kwpan", 1), (104, 0, "s_crabw", -1), (105, 0, "kmiri", 1), (107, 0, "s_crabc", -1), (109, 0, "kpan", 1),
+ (111, 0, "s_crab24", 1), (112, 0, "kend", 1), (114, 0, "s_crabwc", 1), (115, 0, "sky1", 1), (117, 0, "gz", 1), (117, .6, "s_crabc", 1), (119, 0, "s_crab", 1),
+ (120, 0, "kwpan", 1), (122, 0, "kmiri", 1), (124, 0, "s_crabc", 1), (126, 0, "s_crab24", -1), (127, 0, "kpan", 1), (128, 0, "gz2", 1),
+ (130, 0, "s_crabw", 1), (132, 0, "gz3", 1), (133, 0, "s_crabwc", 1), (134, 0, "s_crabwc", -1), (135, 0, "sn87b", 1), (137, 0, "s_lmcz", 1),
+ (138, 0, "kilo", 1), (141, 0, "kilo2", 1), (142, .5, "gz3", 1), (144, 0, "s_kilo", 1), (145, 0, "kilo2", 1), (146, 0, "s_kiloz", 1), (147, 0, "s_kilo", -1),
+ (148, 0, "kend", 1), (150, 0, "s_crab", -1), (151, 0, "kmiri", 1), (152, 0, "s_crabc", 1), (155, 0, "sgz", 1),
+ # PART 3 BLACK HOLES
+ (156, 0, "sgz", 1), (158, 0, "sgimg", 1), (159, 0, "s_m87z", 1), (161, 0, "s_sgr", 1), (162, 0, "gz", 1), (164, 0, "sky2", 1),
+ (165, 0, "gz2", 1), (166, 0, "sky1", 1), (168, 0, "gz", 1), (170, 0, "gz3", 1), (171, 0, "sky2", 1), (172, 0, "s2", 1), (174, 0, "s_m87z", 1),
+ (176, 0, "s2", 1), (177, .45, "s_sgr", 1), (178, 0, "s_sgrp", 1), (179, 0, "sgimg", 1), (179, .6, "s2", 1), (181, 0, "gz2", 1), (182, .4, "gz3", 1), (183, 0, "s_m87p", 1),
+ (184, 0, "gz", 1), (186, 0, "gz2", 1), (187, 0, "gz3", 1), (189, 0, "s2", 1), (191, 0, "gz3", 1), (192, 0, "sgz", 1),
+ (194, 0, "sgimg", 1), (196, 0, "s_deepz", 1), (197, 0, "alma", 1), (199, 0, "alma", -1), (200, 0, "s_deepz", 1), (201, 0, "mz", 1), (202, 0, "s_m87", 1),
+ (203, 0, "s_m87z", 1), (204, 0, "s_m87", 1), (205, 0, "s_m87p", 1), (207, 0, "mjet", 1), (208, 0, "s_jet", 1), (209, 0, "mjet", 1), (211, 0, "sgz", 1),
+ (212, 0, "s_sgr", 1), (213, 0, "s_sgrp", 1), (214, 0, "s_m87z", -1), (215, 0, "gz3", 1), (217, 0, "s2", 1), (218, 0, "s_deep", 1),
+ (219, 0, "s_sgr", -1), (221, 0, "s_deep", 1), (222, 0, "s_deepz", 1), (224, 0, "mz", 1), (225, 0, "s_m87", 1), (226, 0, "s_m87p", -1),
+ (228, 0, "s_sgrp", 1), (229, 0, "s_sgr", 1),
  # ENDING
- (179, 0, "camp2", 1), (179, .3, "m10", 1), (179, .62, "grs2", 1), (180, 0, "j2113", 1), (181, 0, "camp0", 1), (182, 0, "j1914c", 1),
- (183, 0, "m10", 1),
+ (230, 0, "s_ring", 1), (231, 0, "rend", 1), (232, 0, "kend", 1), (233, 0, "sgimg", 1), (234, 0, "cend", 1), (235, 0, "s_crab", 1),
+ (236, 0, "s_helix", 1), (237, 0, "s_deep", 1), (239, 0, "s_m87", 1),
 ]
 # shot start times: a new part starts during the music break (title card on the new picture)
 first_of_part = {next(k for k, s in enumerate(segs) if s["part"] == p): p for p in range(5)}
@@ -178,9 +168,17 @@ for (n, fr, src, d) in S:
     else:
         starts.append(max(0.0, T(n, fr) - 0.35) if n else 0.0)
 starts.append(TOTAL)
+# drop a shot that would start less than 2 s after the previous kept shot (or less than 2 s before the next)
+kS, kst = [], []
+for k in range(len(S)):
+    if kst and starts[k] - kst[-1] < 2.0: continue
+    kS.append(S[k]); kst.append(starts[k])
+while len(kst) > 1 and TOTAL - kst[-1] < 2.0: kS.pop(); kst.pop()
+S, starts = kS, kst + [TOTAL]
+print("shots:", len(S))
 assert all(b - a > 1.5 for a, b in zip(starts, starts[1:])), [(S[k], round(starts[k + 1] - starts[k], 2)) for k in range(len(S)) if starts[k + 1] - starts[k] <= 1.5]
 
-HI = {"eclipse_1080.mp4": "eclipse_wb57.mp4", "iss_aurora_1080.mp4": "iss_aurora.mp4"}   # 4K originals for the final
+HI = {}
 def srcfile(f):
     return HI[f] if FINAL and f in HI and os.path.exists(f"{C}/{HI[f]}") else f
 
@@ -271,8 +269,8 @@ Style: Label,Inter Bold,{int(28 * sc)},&H00FFFFFF,&H00FFFFFF,&H00000000,&H800000
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"""]
 cx, cy = OW // 2, OH // 2
-ass.append(f"Dialogue: 0,{ts(0.3)},{ts(OFF[0] + segs[1]['t1'])},Kicker,,0,0,0,,{{\\fad(500,500)\\pos({cx},{int(cy + 80 * sc)})}}100% REAL FOOTAGE · NASA · ESA · HUBBLE · WEBB")
-for p, name in ((1, "THE SUN"), (2, "VENUS"), (3, "JUPITER")):
+ass.append(f"Dialogue: 0,{ts(0.3)},{ts(OFF[0] + segs[1]['t1'])},Kicker,,0,0,0,,{{\\fad(500,500)\\pos({cx},{int(cy + 80 * sc)})}}REAL IMAGES · ESO · HUBBLE · WEBB · EHT")
+for p, name in ((1, "DYING STARS"), (2, "NEUTRON STARS"), (3, "BLACK HOLES")):
     t0 = OFF[p] - GAP + 0.6; t1 = OFF[p] + 2.4
     ass.append(f"Dialogue: 1,{ts(t0)},{ts(t1)},Kicker,,0,0,0,,{{\\fad(600,700)\\pos({cx},{int(cy - 80 * sc)})}}PART {p}")
     ass.append(f"Dialogue: 1,{ts(t0)},{ts(t1)},Title,,0,0,0,,{{\\fad(600,700)\\pos({cx},{cy})}}{name}")
@@ -285,7 +283,7 @@ for a, b, cr, lab in merged:
     ass.append(f"Dialogue: 0,{ts(a + 0.6)},{ts(b - 0.2)},Credit,,0,0,0,,{{\\fad(400,300)}}{cr}")
     if lab: ass.append(f"Dialogue: 0,{ts(a + 0.4)},{ts(b)},Label,,0,0,0,,{{\\fad(300,300)}}{lab}")
 end = OFF[4] + segs[-1]["t1"]
-ass.append(f"Dialogue: 1,{ts(end - 1.0)},{ts(TOTAL)},Kicker,,0,0,0,,{{\\fad(600,800)\\pos({cx},{int(cy + 90 * sc)})}}SUBSCRIBE FOR MORE REAL SPACE FOOTAGE")
+ass.append(f"Dialogue: 1,{ts(end - 1.0)},{ts(TOTAL)},Kicker,,0,0,0,,{{\\fad(600,800)\\pos({cx},{int(cy + 90 * sc)})}}SUBSCRIBE FOR MORE OF THE REAL UNIVERSE")
 ass.append(f"Dialogue: 1,{ts(end - 1.0)},{ts(TOTAL)},Title,,0,0,0,,{{\\fad(600,800)\\pos({cx},{cy})}}SPACE SNAPS")
 open(f"text_{OH}.ass", "w").write("\n".join(ass) + "\n")
 
@@ -296,7 +294,7 @@ for i in range(5): inp += ["-i", f"voice/part{i}.mp3"]
 fc = [f"[{i}:a]aresample=48000,afade=t=in:st=0:d=0.03,adelay={int(OFF[i] * 1000)}|{int(OFF[i] * 1000)}[v{i}]" for i in range(5)]
 fc.append("".join(f"[v{i}]" for i in range(5)) + "amix=inputs=5:normalize=0,apad[voice]")
 run(["ffmpeg", "-v", "error", "-y"] + inp + ["-filter_complex", ";".join(fc), "-map", "[voice]", "-t", f"{TOTAL:.3f}", "-ac", "1", "voice_full.wav"])
-name = "space-snaps-long-01.mp4" if FINAL else "space-snaps-long-01-preview.mp4"
+name = "space-snaps-long-02.mp4" if FINAL else "space-snaps-long-02-preview.mp4"
 run(["ffmpeg", "-v", "error", "-y", "-i", f"video_raw_{OH}.mp4", "-i", "voice_full.wav", "-i", "music.wav", "-filter_complex",
      f"[0:v]subtitles=text_{OH}.ass:fontsdir=/usr/share/fonts/opentype/inter,fade=t=in:st=0:d=0.8,fade=t=out:st={TOTAL - 1.5:.2f}:d=1.5[v];"
      "[1:a]asplit=2[voice][vkey];[2:a]volume=0.55[mus];"

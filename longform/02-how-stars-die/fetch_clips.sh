@@ -39,3 +39,18 @@ get img/weic2326a.jpg https://cdn.esawebb.org/archives/images/large/weic2326a.jp
 get img/heic1704a.jpg https://cdn.esahubble.org/archives/images/large/heic1704a.jpg # SN 1987A
 get img/weic2207a.jpg https://cdn.esawebb.org/archives/images/large/weic2207a.jpg  # Southern Ring
 echo "ALL DONE"
+# --- extra stills (added after first review)
+get img/heic0307a.jpg https://cdn.esahubble.org/archives/images/large/heic0307a.jpg # Helix Nebula (Hubble)
+get img/heic0515a.jpg https://cdn.esahubble.org/archives/images/large/heic0515a.jpg # Crab Nebula mosaic (Hubble 2005)
+get img/heic1912a.jpg https://cdn.esahubble.org/archives/images/large/heic1912a.jpg # Eta Carinae in ultraviolet
+get img/opo0020a.jpg https://cdn.esahubble.org/archives/images/large/opo0020a.jpg   # M87 jet (Hubble)
+get img/weic2330a.jpg https://cdn.esawebb.org/archives/images/large/weic2330a.jpg  # Cas A NIRCam
+get img/weic2311a.jpg https://cdn.esawebb.org/archives/images/large/weic2311a.jpg  # Cas A MIRI
+get img/weic2404a.jpg https://cdn.esawebb.org/archives/images/large/weic2404a.jpg  # SN 1987A argon (neutron star evidence)
+get img/weic2601a.jpg https://cdn.esawebb.org/archives/images/large/weic2601a.jpg  # Helix Nebula (Webb)
+get img/weic2209a.jpg https://cdn.esawebb.org/archives/images/large/weic2209a.jpg  # Webb first deep field
+get img/eso2003d.jpg https://cdn.eso.org/images/large/eso2003d.jpg                 # Betelgeuse dust (VISIR)
+get img/eso2105a.jpg https://cdn.eso.org/images/large/eso2105a.jpg                 # M87* polarised light (EHT)
+get img/eso2406a.jpg https://cdn.eso.org/images/large/eso2406a.jpg                 # Sgr A* polarised light (EHT)
+get eso1825b.mp4 $E/ultra_hd/eso1825b.mp4               # star S2 passing the black hole -> ARTIST'S IMPRESSION
+echo "EXTRA DONE"
