@@ -10,9 +10,10 @@ Alternatives:
 - `A Star the Size of a City, and What Comes After (Real Images)`
 - `Not CGI: Real Photos of Dying Stars and Black Holes 🔭`
 
-## Thumbnail idea
-Left: Betelgeuse during the Great Dimming (ESO). Middle: the Crab Nebula (Webb). Right: the M87 black hole (EHT).
-Big text: **"HOW STARS DIE"**, small label "REAL IMAGES".
+## Thumbnail
+`thumbnail/thumbnail-long-02.jpg` (1280x720, made with `thumbnail/make_thumb.py`, real images only):
+Betelgeuse during the Great Dimming (ESO/SPHERE) → Crab Nebula (Webb) → M87* (EHT), on Webb's First Deep Field.
+Text: "HOW STARS DIE", yellow tag "REAL IMAGES", labels DYING STAR / SUPERNOVA / BLACK HOLE.
 
 ## Description
 ```
