@@ -48,15 +48,15 @@ Beelden nog per stuk controleren op een directe 4K-download. **Check eerst "Done
 
 | # | Titelidee | Echte bron |
 |---|---|---|
-| 1 | (2e zwart gat, na TON 618 – later) This Is a Real Photo of a Black Hole | EHT/ESO (M87*, Sgr A*) |
+| 1 | ✅ gedaan (Short 15, 4 dec): This Is a Real Photo of a Black Hole | EHT/ESO (M87*, Sgr A*) |
 | 2 | The Pillars of Creation: Hubble vs Webb | ESA/Webb + ESA/Hubble |
-| 3 | **Volgende (Short 14):** Every Dot in This Photo Is a Galaxy | ESA/Webb, eerste deep field |
+| 3 | ✅ gedaan (Short 14): Every Dot in This Photo Is a Galaxy | ESA/Webb, eerste deep field |
 | 4 | Jupiter's Auroras Are Bigger Than Earth | ESA/Hubble heic1613 (Webb weic2510 heeft tijdstempels) |
-| 5 | Saturn's Rings Are Disappearing | ESA/Hubble |
+| 5 | **Volgende kandidaat** (concurrenten 3–8M views, onderzoek 4 dec): Saturn's Rings Are Disappearing | ESA/Hubble |
 | 6 | The Closest Photos Ever Taken of the Sun | ESA Solar Orbiter |
 | 7 | When Two Black Holes Collide | ESO/ESA-simulaties → label ARTIST'S IMPRESSION |
 | 8 | What Space Does to Your Body | ESA-astronautenbeelden (ISS) |
-| 9 | Betelgeuse Could Explode Any Time | ESO VLT (echte foto's van de ster) |
+| 9 | ✅ gedaan: Betelgeuse Could Explode Any Time | ESO VLT (echte foto's van de ster) |
 | 10 | (al gedaan: Andromeda – overslaan) Andromeda Will Crash Into Us | ESA/Hubble |
 
 ## 6. Teksten om te plakken
