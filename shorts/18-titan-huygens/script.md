@@ -7,7 +7,8 @@ First Short using the new rule (KANAALPLAN §3.2, 4 Dec): NASA/ESA animations al
 
 ## Voice text
 Voice: MiniMax Speech 2.8 HD, "English_ManWithDeepVoice" (via treg, same voice as Short 12–17). Pauses as <#0.4#>.
-~105 words, expected ~42 s. Cost ≈ $0.07 (ask Rodney first).
+Made 4 Dec 2026: $0.071 (706 characters), 43.9 s (treg call 0ce2fd996a454a2696c32412d1e6b614). Video 44.9 s. Timings in segs.json.
+"2005" spoken as "twenty oh five"; pronunciation_dict Huygens/HOY-gens, ESA's/EE-sahz.
 
 <#0.5#>This is real footage from the surface of a moon of Saturn.<#0.4#>
 In 2005, ESA's Huygens probe fell through the orange haze of Titan, more than seven hundred million miles from Earth.<#0.4#>
@@ -28,7 +29,7 @@ Follow Space Snaps for a new space fact every day.
 | bigger than Mercury | Cassini natural-colour Titan (PIA06230) | BIGGER / THAN MERCURY | |
 | −290 °F, methane lakes | Cassini infrared view of the northern lakes (PIA17470) | −290 °F / LAKES OF METHANE | REAL CASSINI DATA (INFRARED, FALSE COLOUR) |
 | wet sand, pebbles of ice | ESA animation "The Huygens experience" – touchdown | WET SAND / PEBBLES OF ICE | ANIMATION (ESA, BASED ON REAL DATA) |
-| data for over an hour | real colour landing photo again (other crop) | 72 MINUTES / ON THE SURFACE | REAL HUYGENS IMAGE |
+| data for over an hour | real colour landing photo again (other crop) | 70+ MINUTES / ON THE SURFACE | REAL HUYGENS IMAGE |
 | farthest landing | ESA animation – probe on the ground, wide | FARTHEST LANDING / IN HISTORY | ANIMATION |
 | end card | Cassini Titan (PIA14602) | | |
 
@@ -82,7 +83,7 @@ Where should we land next?
 
 ## Footage (direct download)
 Real:
-- Colour photo of the landing site, PIA07232, 546×693 (ESA/NASA/JPL/University of Arizona):
+- Colour photo of the landing site, PIA07232, 546×693 (white border cropped off → clips/surface_crop.png, 307×619) (ESA/NASA/JPL/University of Arizona):
   https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia07/pia07232/PIA07232.tif
 - DISR descent movie (ESA), 960×540, 4:33 (round camera view; crop away the instrument panels):
   https://media.esa.int/legacy/delivery/public/videos/2023/08/017/orig-2308_017_AR_EN.mp4?dl
