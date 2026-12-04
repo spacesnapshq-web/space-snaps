@@ -55,7 +55,7 @@ Beelden nog per stuk controleren op een directe 4K-download. **Check eerst "Done
 | 5 | **Volgende kandidaat** (concurrenten 3–8M views, onderzoek 4 dec): Saturn's Rings Are Disappearing | ESA/Hubble |
 | 6 | The Closest Photos Ever Taken of the Sun | ESA Solar Orbiter |
 | 7 | When Two Black Holes Collide | ESO/ESA-simulaties → label ARTIST'S IMPRESSION |
-| 8 | What Space Does to Your Body | ESA-astronautenbeelden (ISS) |
+| 8 | ✅ gedaan (Short 19, 4 dec): What Space Does to Your Body | ESA-astronautenbeelden (ISS) |
 | 9 | ✅ gedaan: Betelgeuse Could Explode Any Time | ESO VLT (echte foto's van de ster) |
 | 10 | (al gedaan: Andromeda – overslaan) Andromeda Will Crash Into Us | ESA/Hubble |
 
