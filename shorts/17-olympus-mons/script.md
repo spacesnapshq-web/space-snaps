@@ -7,7 +7,7 @@ Usual title formula this time (Short 15/16 used "Real" titles).
 
 ## Voice text
 Voice: MiniMax Speech 2.8 HD, "English_ManWithDeepVoice" (via treg, same voice as Short 12–16). Pauses as <#0.4#>.
-~95 words, expected ~38–40 s. Cost ≈ $0.07 (ask Rodney first).
+Made 4 Dec 2026: $0.062 (619 characters), 40.1 s (treg call b1f15e461497409f99e48b9e5ae8251e). Video 41.1 s. Timings in segs.json.
 
 <#0.5#>This is a real photo of the biggest volcano in the solar system.<#0.4#>
 Olympus Mons, on Mars.<#0.4#>
@@ -91,5 +91,8 @@ Which mountain should we show next?
   https://media.esa.int/legacy/web/images/esa_multimedia/images/2013/07/olympus_mons_se_flank/12925334-3-eng-GB/Olympus_Mons_SE_flank.jpg?dl
 - Mars Express, the caldera (2004), 3148×787 (ESA/DLR/FU Berlin (G. Neukum)):
   https://media.esa.int/legacy/web/images/esa_multimedia/images/2004/04/the_olympus_mons_on_mars/10051922-2-eng-GB/The_Olympus_Mons_on_Mars.jpg?dl
+  NOTE: this file is a red/cyan 3D anaglyph. We use only its red channel (= one real stereo camera image, black and white),
+  cropped around the caldera: clips/caldera_crop.png. Not used: "The complex caldera of Olympus Mons" (2004) – that is a
+  perspective view computed from elevation data.
 - To-scale height comparison: clips/compare.png (made by Space Snaps).
 Note: all stills, no video – the build uses slow push-ins and pans (same as the stills in Short 15).
