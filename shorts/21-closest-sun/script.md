@@ -4,19 +4,23 @@ Why this topic: KANAALPLAN §5 #6 ("The Closest Photos Ever Taken of the Sun"), 
 Honest note: the closest images are no longer Solar Orbiter's but NASA's Parker Solar Probe (WISPR, Dec 2024, released Jul 2025).
 So this Short combines real Parker WISPR footage (closest ever) with real ESA Solar Orbiter EUI footage (close-ups of the Sun). No animations.
 
-## Voice text (v2)
-Voice: MiniMax Speech 2.8 HD, "English_ManWithDeepVoice" (via treg, same voice as Short 12–20), mp3 44100 Hz / 256k. Pauses <#0.25#> between sentences, none inside sentences.
-v2 made 5 Dec 2026: $0.0615 (615 characters), 36.3 s (treg call 01a2485dac537f13ae9589517aecb327). Used as delivered, no pauses cut. Video 37.4 s. Timings in segs.json.
-Why v2: Rodney found v1 (in v1/, $0.0666) not fluent and heard a wrong sound before "Sun" ("park…") in "Parker would be just four yards from the Sun" – the v1 pause cutting (trim_pauses.py) and <#0.3#> pauses inside sentences caused this. v2 rewrites that line with NASA's own "four yards from the end zone", drops the campfires, adds the heat shield.
+## Voice text (v4 = take C)
+Voice: MiniMax Speech 2.8 HD, "English_ManWithDeepVoice", language_boost "English", mp3 44100 Hz / 256k. Short sentences (Short 19 style), <#0.4#> between sentences.
+Take C made 5 Dec 2026: $0.0637 (637 characters), 39.4 s (treg call 01a24895bca87abf82453c648e0a8904). Used as delivered, no cuts. Video 40.4 s. Timings in segs.json.
+History: v1 ($0.0666, v1/) not fluent, wrong sound before "Sun"; v2 ($0.0615) long sentences, sounded worse; takes A and B ($0.0637 each, takes/) read "of the Sun." as "of the Sunday" – "Sun." is the English abbreviation of Sunday.
+RULE for all scripts: never end a sentence on "Sun." (rephrase: "images of the Sun ever taken").
+Measured in take C: a ~0.4 s break inside "…to the Sun | as a football field" and inside the outro "Follow Space Snaps | for a new…".
 Cover: cover.py (frame of the real Solar Orbiter limb + "CLOSEST EVER / IMAGES OF THE SUN", "REAL FOOTAGE · NASA & ESA").
 
 ```
-<#0.5#>These are the closest images ever taken of the Sun.<#0.25#>
-NASA's Parker Solar Probe flew straight through the Sun's outer atmosphere.<#0.25#>
-It came within three point eight million miles of the surface.<#0.25#>
-That sounds far, but if the distance from Earth to the Sun were a football field, Parker would be just four yards from the end zone.<#0.25#>
-Its heat shield is built to survive twenty-six hundred degrees Fahrenheit.<#0.25#>
-And it raced past at four hundred thirty thousand miles per hour, faster than anything humans have ever built.<#0.25#>
+<#0.5#>These are the closest images of the Sun ever taken.<#0.4#>
+NASA's Parker Solar Probe flew straight through the Sun's outer atmosphere.<#0.4#>
+It came within three point eight million miles of the surface.<#0.4#>
+That sounds far.<#0.3#> But picture the distance from Earth to the Sun as a football field.<#0.4#>
+Parker would be just four yards from the end zone.<#0.4#>
+Its heat shield is built to survive twenty-six hundred degrees Fahrenheit.<#0.4#>
+And it raced past at four hundred thirty thousand miles per hour.<#0.4#>
+Nothing humans have built has ever moved faster.<#0.4#>
 Follow Space Snaps for a new space fact every day.
 ```
 
@@ -28,7 +32,7 @@ Follow Space Snaps for a new space fact every day.
 | 3.8 million miles | Solar Orbiter full Sun at perihelion, glowing limb, 4K (ESA "Zooming into the Sun at perihelion") | 3.8M MILES / FROM THE SUN'S SURFACE | REAL SOLAR ORBITER FOOTAGE · ESA & NASA |
 | football field, four yards | Solar Orbiter whole Sun on black (ESA "Zooming in on solar campfires", FSI) | 4 YARDS / IF EARTH TO SUN WERE A FOOTBALL FIELD | same |
 | heat shield 2,600 °F | Solar Orbiter "space hedgehog" corona loops (logo and Earth circle cropped out) | 2,600°F (counts up) / THE HEAT SHIELD IS BUILT TO SURVIVE IT | same |
-| 430,000 mph, faster than anything | Solar Orbiter bright active region (ESA 2020 "campfires" video, 1:30–1:38, after the grey sensor artefact) | 430,000 MPH (counts up) / FASTEST HUMAN-MADE OBJECT EVER | same |
+| 430,000 mph, nothing has moved faster | Solar Orbiter bright active region (ESA 2020 "campfires" video, 1:30–1:38, after the grey sensor artefact) | 430,000 MPH (counts up) / FASTEST HUMAN-MADE OBJECT EVER | same |
 | end card | Solar Orbiter corona close-up (ESA "Zooming in on solar campfires", 0:37) | | same |
 The Parker WISPR film is 5.9 s (7 hours compressed by NASA); it is only used in the first ~10 s, where the voice talks about the closest images.
 

@@ -1,6 +1,6 @@
 # Space Snaps Short 21: The Closest Images Ever Taken of the Sun  (based on Short 20 build.py)
 # usage: python3 build.py voice.mp3      (REUSE=1 keeps rendered shots and only redoes the mix)
-# voice.mp3 = second take (v2), used as delivered: no pauses cut. The first take is in v1/.
+# voice.mp3 = takes/voice-take-C.mp3 (v4, short sentences, no sentence ends on "Sun."), used as delivered: no pauses cut. Older takes in v1/ and takes/.
 # needs clips/: wispr-sun.mp4 (NASA SVS 14865, Parker WISPR 25 Dec 2024, 4K; only the WISPR panel is used, not the drawn Sun icon),
 #               so-camp21.mp4 (ESA "Zooming in on solar campfires"), so-hedge.mov (ESA "Solar Orbiter's space hedgehog"),
 #               so-zoom.mov (ESA "Zooming into the Sun at perihelion"), so-camp.mp4 (ESA "Solar Orbiter sees 'campfires' on the Sun", 2020)
@@ -25,7 +25,7 @@ def run(cmd):
 #   fit: the whole frame scaled to the 1080 width on black (used for the full solar disc)
 SHOTS = [
     (0, "parker", "vid", 0.0, .25, .55, 1.10, 1.20, 1.5),   # closest images ever: bright CME leaving the Sun (Parker WISPR)
-    (1, "parker", "vid", 2.6, .45, .55, 1.15, 1.30, 1.6),   # straight through the outer atmosphere (Parker WISPR)
+    (1, "parker", "vid", 2.5, .45, .55, 1.15, 1.30, 1.75),   # straight through the outer atmosphere (Parker WISPR)
     (2, "zoom",   "vid", 0.5, .33, .50, 1.00, 1.08, 1.0),   # 3.8 million miles from the surface: glowing limb (Solar Orbiter FSI, 4K)
     (3, "camp",   "fit", 0.0, .50, .50, 1.00, 1.06, 1.0),   # football field: the whole Sun on black (Solar Orbiter FSI)
     (6, "hedge",  "vid", 2.0, .55, .45, 1.00, 1.08, 1.0),   # heat shield, 2,600 F: hot corona loops (Solar Orbiter HRIEUV)
