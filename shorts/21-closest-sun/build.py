@@ -1,14 +1,14 @@
 # Space Snaps Short 21: The Closest Images Ever Taken of the Sun  (based on Short 20 build.py)
 # usage: python3 build.py voice.mp3      (REUSE=1 keeps rendered shots and only redoes the mix)
-# voice.mp3 = voice_raw.mp3 with the long MiniMax pauses cut (trim_pauses.py)
+# voice.mp3 = second take (v2), used as delivered: no pauses cut. The first take is in v1/.
 # needs clips/: wispr-sun.mp4 (NASA SVS 14865, Parker WISPR 25 Dec 2024, 4K; only the WISPR panel is used, not the drawn Sun icon),
 #               so-camp21.mp4 (ESA "Zooming in on solar campfires"), so-hedge.mov (ESA "Solar Orbiter's space hedgehog"),
-#               so-zoom.mov (ESA "Zooming into the Sun at perihelion")
+#               so-zoom.mov (ESA "Zooming into the Sun at perihelion"), so-camp.mp4 (ESA "Solar Orbiter sees 'campfires' on the Sun", 2020)
 import subprocess, os, sys, json
 W = os.path.dirname(os.path.abspath(__file__)); os.chdir(W)
 C = f"{W}/clips"
 MP3 = sys.argv[1]
-SRC = {"parker": f"{C}/wispr-sun.mp4", "camp": f"{C}/so-camp21.mp4", "hedge": f"{C}/so-hedge.mov", "zoom": f"{C}/so-zoom.mov"}
+SRC = {"camp20": f"{C}/so-camp.mp4", "parker": f"{C}/wispr-sun.mp4", "camp": f"{C}/so-camp21.mp4", "hedge": f"{C}/so-hedge.mov", "zoom": f"{C}/so-zoom.mov"}
 PRE = {"parker": "crop=1770:1886:1036:142,",   # the WISPR panel inside NASA's 4K frame (leaves out the drawn Sun icon and "to scale")
        "camp": "crop=iw:trunc(ih*0.94/2)*2:0:0,"}   # leaves out ESA's timestamp line at the bottom
 FPS = 60; LEAD = 0.7; X = 0.5
@@ -24,14 +24,14 @@ def run(cmd):
 # video: (seg, src, "vid"|"fit", source start, cx, cy, z0, z1, slow)  - slow = playback stretch (1 = as released)
 #   fit: the whole frame scaled to the 1080 width on black (used for the full solar disc)
 SHOTS = [
-    (0, "parker", "vid", 0.0, .25, .55, 1.10, 1.20, 1.5),   # closest images ever (bright CME leaving the Sun)
-    (1, "parker", "vid", 3.0, .45, .55, 1.15, 1.30, 2.9),   # through the outer atmosphere, 3.8 million miles
-    (3, "camp",   "fit", 0.0, .50, .50, 1.00, 1.06, 1.0),   # football field: the full Sun (Solar Orbiter FSI)
-    (5, "parker", "vid", 0.0, .60, .45, 1.35, 1.45, 1.3),  # 430,000 mph: the whole WISPR sequence, near release speed
-    (7, "camp",   "vid", 37.0, .50, .50, 1.00, 1.10, 1.0),  # campfires (HRIEUV close-ups)
-    (9, "hedge",  "vid", 2.0, .55, .45, 1.00, 1.08, 1.0),   # a million degrees: corona loops ("Earth to scale" circle and logo cropped out)
+    (0, "parker", "vid", 0.0, .25, .55, 1.10, 1.20, 1.5),   # closest images ever: bright CME leaving the Sun (Parker WISPR)
+    (1, "parker", "vid", 2.6, .45, .55, 1.15, 1.30, 1.6),   # straight through the outer atmosphere (Parker WISPR)
+    (2, "zoom",   "vid", 0.5, .33, .50, 1.00, 1.08, 1.0),   # 3.8 million miles from the surface: glowing limb (Solar Orbiter FSI, 4K)
+    (3, "camp",   "fit", 0.0, .50, .50, 1.00, 1.06, 1.0),   # football field: the whole Sun on black (Solar Orbiter FSI)
+    (6, "hedge",  "vid", 2.0, .55, .45, 1.00, 1.08, 1.0),   # heat shield, 2,600 F: hot corona loops (Solar Orbiter HRIEUV)
+    (7, "camp20", "vid", 90.0, .75, .30, 1.00, 1.10, 1.0),  # 430,000 mph: bright active region (ESA 2020 campfires video, 1:30-1:38, after the sensor artefact)
 ]
-V = [0.0] + [CUT(s[0]) for s in SHOTS[1:]] + [CUT(10)]
+V = [0.0] + [CUT(s[0]) for s in SHOTS[1:]] + [CUT(9)]
 END = round(segs[-1][1] + LEAD + 0.6, 2)
 
 def video(out, src, mode, ss, cx, cy, z0, z1, slow, D):
@@ -53,9 +53,9 @@ for i, sh in enumerate(SHOTS):
         video(out, src, mode, *sh[3:], D)
         print("shot", i, src, D, flush=True)
     files.append(out)
-D = round(END - V[-1], 3)   # end card: Solar Orbiter's full Sun at perihelion, glowing limb
+D = round(END - V[-1], 3)   # end card: Solar Orbiter close-up of the corona (campfire region)
 if not (os.environ.get("REUSE") and os.path.exists("send.mp4")):
-    video("send.mp4", "zoom", "vid", 0.5, .33, .50, 1.00, 1.06, 1.0, D)
+    video("send.mp4", "camp", "vid", 37.0, .50, .50, 1.00, 1.08, 1.0, D)
 files.append("send.mp4")
 
 inp = []

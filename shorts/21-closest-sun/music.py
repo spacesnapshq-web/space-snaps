@@ -1,7 +1,7 @@
 import sys, json, os, numpy as np, wave
 from scipy.signal import butter, sosfilt
 # soundtrack for Short 21 "The Closest Images Ever Taken of the Sun" (based on Short 20)
-# warm drone in D: builds toward the record speed, calms for Solar Orbiter, small rise into "a million degrees";
+# warm drone in D: builds toward the record speed;
 # booms only on 3 moments (hook, "four yards", "430,000 mph"); no whooshes, no flashes
 dur = float(sys.argv[1]); out = sys.argv[2]; cuts = [float(c) for c in sys.argv[3].split(",")]
 segs = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "segs.json")))
@@ -11,7 +11,7 @@ SR = 44100; n = int(dur * SR); t = np.arange(n) / SR
 rng = np.random.default_rng(21)
 def lp(x, f): return sosfilt(butter(2, f, "low", fs=SR, output="sos"), x)
 def bp(x, a, b): return sosfilt(butter(2, [a, b], "band", fs=SR, output="sos"), x)
-t_imp, t_hub, t_res, t_end = S(5), S(7), S(9), S(10)
+t_imp, t_hub, t_res, t_end = S(7), S(9), S(9) + 1, S(9)
 build = (np.clip(t / t_imp, 0, 1) ** 1.5 * (t < t_hub)
          + (t >= t_hub) * (0.35 + 0.55 * np.clip((t - t_hub) / (t_res - t_hub), 0, 1)) * (t < t_end)
          + (t >= t_end) * 0.25)
@@ -29,7 +29,7 @@ mix += 0.22 * np.sin(2 * np.pi * 55 * t) * (0.5 + 0.5 * np.sin(ph)) ** 6 * build
 def boom(at, amp=0.95, d=2.2):
     i = int(at * SR); m = min(n - i, int(d * SR)); tt = np.arange(m) / SR
     mix[i:i + m] += amp * np.sin(2 * np.pi * (38 + 60 * np.exp(-8 * tt)) * tt) * np.exp(-2.2 * tt)
-for at, a in ((0.0, 0.85), (S(4) - 0.1, 0.55), (t_imp - 0.1, 0.8)):   # hook, four yards, 430,000 mph
+for at, a in ((0.0, 0.85), (S(5) - 0.1, 0.55), (t_imp - 0.1, 0.8)):   # hook, four yards, 430,000 mph
     boom(at, a)
 r = np.clip((t - (t_imp - 2.3)) / 2.0, 0, 1) ** 2 * (t < t_imp - 0.1)   # riser into the record speed
 mix += bp(rng.standard_normal(n), 1000, 7000) * r * 0.18

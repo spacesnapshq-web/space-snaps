@@ -1,4 +1,4 @@
-# cover-short-21.png: frame of the real Parker WISPR footage (video_raw.mp4 at 2.6 s, upscaled) + title text
+# cover-short-21.png: frame of the real Solar Orbiter limb (video_raw.mp4 at 12.5 s, upscaled) + title text
 # usage: python3 cover.py base.png cover-short-21.png
 import sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
@@ -13,5 +13,5 @@ def text(y, s, size, fill, font="Inter-Black.otf"):
 text(560, "CLOSEST EVER", 230, (255, 215, 0, 255))
 text(880, "IMAGES OF", 150, (255, 255, 255, 255))
 text(1060, "THE SUN", 150, (255, 255, 255, 255))
-text(2900, "REAL NASA FOOTAGE · PARKER SOLAR PROBE", 76, (255, 255, 255, 230), "Inter-ExtraBold.otf")
+text(2900, "REAL FOOTAGE · NASA & ESA", 76, (255, 255, 255, 230), "Inter-ExtraBold.otf")
 im.alpha_composite(lay); im.convert("RGB").save(sys.argv[2])

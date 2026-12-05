@@ -1,7 +1,7 @@
-<#0.5#>These are the closest images ever taken of the Sun.<#0.4#>
-NASA's Parker Solar Probe flew through the Sun's outer atmosphere,<#0.3#> just three point eight million miles from its surface.<#0.4#>
-If the Sun and Earth were a football field apart,<#0.3#> Parker would be just four yards from the Sun.<#0.4#>
-It raced past at four hundred thirty thousand miles per hour,<#0.3#> faster than any human-made object has ever moved.<#0.4#>
-And Europe's Solar Orbiter found the Sun is covered in tiny flares,<#0.3#> called campfires.<#0.4#>
-They could help explain why the Sun's atmosphere is a million degrees.<#0.4#>
+<#0.5#>These are the closest images ever taken of the Sun.<#0.25#>
+NASA's Parker Solar Probe flew straight through the Sun's outer atmosphere.<#0.25#>
+It came within three point eight million miles of the surface.<#0.25#>
+That sounds far, but if the distance from Earth to the Sun were a football field, Parker would be just four yards from the end zone.<#0.25#>
+Its heat shield is built to survive twenty-six hundred degrees Fahrenheit.<#0.25#>
+And it raced past at four hundred thirty thousand miles per hour, faster than anything humans have ever built.<#0.25#>
 Follow Space Snaps for a new space fact every day.

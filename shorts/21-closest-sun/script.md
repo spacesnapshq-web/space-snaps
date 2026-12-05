@@ -4,18 +4,19 @@ Why this topic: KANAALPLAN §5 #6 ("The Closest Photos Ever Taken of the Sun"), 
 Honest note: the closest images are no longer Solar Orbiter's but NASA's Parker Solar Probe (WISPR, Dec 2024, released Jul 2025).
 So this Short combines real Parker WISPR footage (closest ever) with real ESA Solar Orbiter EUI footage (close-ups of the Sun). No animations.
 
-## Voice text
-Voice: MiniMax Speech 2.8 HD, "English_ManWithDeepVoice" (via treg, same voice as Short 12–20), mp3 44100 Hz / 256k.
-Made 5 Dec 2026: $0.0666 (666 characters), 42.3 s raw (treg call 01a24846a01c7c2bad17d44e55ac5675) → voice_raw.mp3.
-trim_pauses.py cuts the MiniMax pauses to 0.4 s and two short mid-sentence breaks ("four yards … from the Sun", "atmosphere … is a million degrees") to 0.2 s → voice.mp3, 38.4 s. Video 39.6 s. Timings in segs.json.
-Cover: cover.py (frame of the real Parker WISPR footage + "CLOSEST EVER / IMAGES OF THE SUN").
+## Voice text (v2)
+Voice: MiniMax Speech 2.8 HD, "English_ManWithDeepVoice" (via treg, same voice as Short 12–20), mp3 44100 Hz / 256k. Pauses <#0.25#> between sentences, none inside sentences.
+v2 made 5 Dec 2026: $0.0615 (615 characters), 36.3 s (treg call 01a2485dac537f13ae9589517aecb327). Used as delivered, no pauses cut. Video 37.4 s. Timings in segs.json.
+Why v2: Rodney found v1 (in v1/, $0.0666) not fluent and heard a wrong sound before "Sun" ("park…") in "Parker would be just four yards from the Sun" – the v1 pause cutting (trim_pauses.py) and <#0.3#> pauses inside sentences caused this. v2 rewrites that line with NASA's own "four yards from the end zone", drops the campfires, adds the heat shield.
+Cover: cover.py (frame of the real Solar Orbiter limb + "CLOSEST EVER / IMAGES OF THE SUN", "REAL FOOTAGE · NASA & ESA").
+
 ```
-<#0.5#>These are the closest images ever taken of the Sun.<#0.4#>
-NASA's Parker Solar Probe flew through the Sun's outer atmosphere,<#0.3#> just three point eight million miles from its surface.<#0.4#>
-If the Sun and Earth were a football field apart,<#0.3#> Parker would be just four yards from the Sun.<#0.4#>
-It raced past at four hundred thirty thousand miles per hour,<#0.3#> faster than any human-made object has ever moved.<#0.4#>
-And Europe's Solar Orbiter found the Sun is covered in tiny flares,<#0.3#> called campfires.<#0.4#>
-They could help explain why the Sun's atmosphere is a million degrees.<#0.4#>
+<#0.5#>These are the closest images ever taken of the Sun.<#0.25#>
+NASA's Parker Solar Probe flew straight through the Sun's outer atmosphere.<#0.25#>
+It came within three point eight million miles of the surface.<#0.25#>
+That sounds far, but if the distance from Earth to the Sun were a football field, Parker would be just four yards from the end zone.<#0.25#>
+Its heat shield is built to survive twenty-six hundred degrees Fahrenheit.<#0.25#>
+And it raced past at four hundred thirty thousand miles per hour, faster than anything humans have ever built.<#0.25#>
 Follow Space Snaps for a new space fact every day.
 ```
 
@@ -23,13 +24,13 @@ Follow Space Snaps for a new space fact every day.
 | Line | Shot | Big text | Label |
 |---|---|---|---|
 | closest images | Parker WISPR (NASA 4K panel only), bright CME leaving the Sun, 1.5× slower | CLOSEST EVER / IMAGES OF THE SUN | REAL NASA FOOTAGE (first 3.6 s) |
-| outer atmosphere, 3.8 million miles | Parker WISPR, rest of the sequence, slowed | 3.8M MILES / FROM THE SUN'S SURFACE | REAL PARKER FOOTAGE · SPED UP · NASA |
-| football field, four yards | Solar Orbiter full Sun (ESA "Zooming in on solar campfires", FSI), whole disc on black | 4 YARDS AWAY / ON A SUN-TO-EARTH FOOTBALL FIELD | REAL SOLAR ORBITER FOOTAGE · ESA & NASA |
-| 430,000 mph | Parker WISPR, the whole sequence, closer crop | 430,000 MPH (counts up) / FASTEST HUMAN-MADE OBJECT EVER | REAL PARKER FOOTAGE · SPED UP · NASA |
-| campfires | Solar Orbiter HRIEUV close-ups (same ESA video, from 0:37) | CAMPFIRES / TINY FLARES ALL OVER THE SUN | REAL SOLAR ORBITER TIMELAPSE · ESA & NASA |
-| a million degrees | Solar Orbiter "space hedgehog" corona loops (logo and Earth circle cropped out) | 1,000,000° / THE SUN'S OUTER ATMOSPHERE | REAL SOLAR ORBITER TIMELAPSE · ESA & NASA |
-| end card | Solar Orbiter full Sun at perihelion, glowing limb (ESA "Zooming into the Sun at perihelion") | | |
-The WISPR film is 5.9 s long (7 hours of images compressed by NASA), so it is used three times, partly slowed down.
+| straight through the outer atmosphere | Parker WISPR, rest of the sequence | INTO THE SUN / THROUGH ITS OUTER ATMOSPHERE | REAL PARKER FOOTAGE · SPED UP · NASA |
+| 3.8 million miles | Solar Orbiter full Sun at perihelion, glowing limb, 4K (ESA "Zooming into the Sun at perihelion") | 3.8M MILES / FROM THE SUN'S SURFACE | REAL SOLAR ORBITER FOOTAGE · ESA & NASA |
+| football field, four yards | Solar Orbiter whole Sun on black (ESA "Zooming in on solar campfires", FSI) | 4 YARDS / IF EARTH TO SUN WERE A FOOTBALL FIELD | same |
+| heat shield 2,600 °F | Solar Orbiter "space hedgehog" corona loops (logo and Earth circle cropped out) | 2,600°F (counts up) / THE HEAT SHIELD IS BUILT TO SURVIVE IT | same |
+| 430,000 mph, faster than anything | Solar Orbiter bright active region (ESA 2020 "campfires" video, 1:30–1:38, after the grey sensor artefact) | 430,000 MPH (counts up) / FASTEST HUMAN-MADE OBJECT EVER | same |
+| end card | Solar Orbiter corona close-up (ESA "Zooming in on solar campfires", 0:37) | | same |
+The Parker WISPR film is 5.9 s (7 hours compressed by NASA); it is only used in the first ~10 s, where the voice talks about the closest images.
 
 ## Title
 The Closest Images Ever Taken of the Sun ☀️ #shorts
@@ -38,12 +39,12 @@ The Closest Images Ever Taken of the Sun ☀️ #shorts
 ## YouTube description
 The closest images ever taken of the Sun. ☀️
 Real footage from NASA's Parker Solar Probe and ESA's Solar Orbiter.
-In December 2024, NASA's Parker Solar Probe flew through the Sun's outer atmosphere, the corona, just 3.8 million miles from the solar surface – the closest any spacecraft has ever come. If the distance between the Sun and Earth were a football field, Parker would be just four yards from the end zone. It raced past at about 430,000 mph, faster than any human-made object has ever moved. Its WISPR camera captured the solar wind streaming away from the Sun. Closer to the surface, ESA's Solar Orbiter found tiny flares all over the Sun, nicknamed "campfires", which could help explain why the corona is around a million degrees. (Solar Orbiter's colours are added: it sees extreme-ultraviolet light, invisible to our eyes.)
+In December 2024, NASA's Parker Solar Probe flew straight through the Sun's outer atmosphere, the corona, just 3.8 million miles from the solar surface. If the distance between Earth and the Sun were a football field, Parker would be just four yards from the end zone. Its heat shield is built to survive 2,600 °F, and it raced past at about 430,000 mph – faster than any human-made object has ever moved. Its WISPR camera captured the solar wind streaming away from the Sun. The golden close-ups are from ESA's Solar Orbiter (colours added: it sees extreme-ultraviolet light, invisible to our eyes).
 
 Follow Space Snaps for a new space fact every day!
 
 Credits:
-Real footage: NASA/Johns Hopkins APL/Naval Research Lab (Parker Solar Probe WISPR, via NASA SVS) · ESA & NASA/Solar Orbiter/EUI Team (Zooming in on solar campfires; Solar Orbiter's space hedgehog; Zooming into the Sun at perihelion)
+Real footage: NASA/Johns Hopkins APL/Naval Research Lab (Parker Solar Probe WISPR, via NASA SVS) · ESA & NASA/Solar Orbiter/EUI Team (Zooming into the Sun at perihelion; Zooming in on solar campfires; Solar Orbiter's space hedgehog; Solar Orbiter sees 'campfires' on the Sun)
 Voice: AI voice (MiniMax)
 Music: Space Snaps
 
@@ -51,7 +52,7 @@ Music: Space Snaps
 
 ## Instagram caption
 The closest images ever taken of the Sun. ☀️
-Real footage from NASA's Parker Solar Probe – just 3.8 million miles from the Sun's surface, at 430,000 mph – plus ESA's Solar Orbiter close-ups of tiny "campfire" flares.
+Real footage from NASA's Parker Solar Probe – just 3.8 million miles from the Sun's surface, at 430,000 mph – plus golden close-ups from ESA's Solar Orbiter.
 
 Follow @spacesnaps for a new space fact every day 🚀
 
@@ -60,7 +61,7 @@ Credits: NASA/Johns Hopkins APL/NRL · ESA & NASA/Solar Orbiter/EUI Team · Voic
 #space #sun #nasa #esa #science #spacefacts
 
 ## Pinned comment
-🔭 All footage in this video is real – taken by NASA's Parker Solar Probe (WISPR camera) and ESA/NASA's Solar Orbiter. Source: science.nasa.gov and esa.int
+🔭 All footage in this video is real – the first shots are from NASA's Parker Solar Probe (WISPR camera), the golden close-ups from ESA/NASA's Solar Orbiter. Source: science.nasa.gov and esa.int
 Which spacecraft should we show next?
 
 ## Fact check (checked 2026-12-05)
@@ -68,8 +69,9 @@ Which spacecraft should we show next?
 - Outer atmosphere: same article: "As it skimmed through the Sun's outer atmosphere, called the corona …"
 - Football field: NASA Science, "NASA's Parker Solar Probe Makes History With Closest Pass to Sun" (27 Dec 2024): "If the solar system was scaled down with the distance between the Sun and Earth the length of a football field, Parker Solar Probe would be just four yards from the end zone".
 - Speed: same article: "hurtled through the solar atmosphere at a blazing 430,000 miles per hour — faster than any human-made object has ever moved."
-- Campfires: ESA video "Solar Orbiter sees 'campfires' on the Sun" (16 Jul 2020): "A ubiquitous feature of the solar surface … called 'campfires'. They are omnipresent miniature eruptions that could be contributing to the high temperatures of the solar corona". Script hedges with "could".
-- A million degrees: ESA "Zooming into the Sun at perihelion" (18 May 2022): "gas at a temperature of around one million degrees, which corresponds to the temperature of the Sun's outer atmosphere, the corona."
+- Heat shield: NASA, "Parker Makes History With Closest Pass to Sun": "The shield was designed to reach temperatures of 2,600 degrees Fahrenheit — hot enough to melt steel" (expected ~1,800 °F at closest approach). Script: "built to survive twenty-six hundred degrees Fahrenheit".
+- (v1 only) Campfires: ESA video "Solar Orbiter sees 'campfires' on the Sun" (16 Jul 2020): "A ubiquitous feature of the solar surface … called 'campfires'. They are omnipresent miniature eruptions that could be contributing to the high temperatures of the solar corona". Script hedges with "could".
+- (v1 only) A million degrees: ESA "Zooming into the Sun at perihelion" (18 May 2022): "gas at a temperature of around one million degrees, which corresponds to the temperature of the Sun's outer atmosphere, the corona."
 - Colour: ESA: "The colour on this image has been artificially added because the original wavelength detected by the instrument is invisible to the human eye." (real data, colourised → label stays REAL)
 
 ## Footage (direct download)
@@ -77,5 +79,5 @@ Which spacecraft should we show next?
 - Solar Orbiter "Zooming into the Sun at perihelion" (ESA & NASA/Solar Orbiter/EUI Team, ESA Standard Licence), 3840×2160: https://media.esa.int/legacy/delivery/public/videos/2022/05/044/orig-2205_044_AR_EN.mov?dl
 - Solar Orbiter "Zooming in on solar campfires" (Solar Orbiter/EUI Team/ESA & NASA): https://media.esa.int/legacy/delivery/public/videos/2021/04/040/orig-2104_040_AR_EN.mp4?dl
 - Solar Orbiter "Solar Orbiter's space hedgehog": https://media.esa.int/legacy/delivery/public/videos/2022/05/049/orig-2205_049_AR_EN.mov?dl
-Not used in the video (only for the fact check): Solar Orbiter "sees 'campfires' on the Sun" (2020): https://media.esa.int/legacy/delivery/public/videos/2020/07/014/orig-2007_014_AR_EN.mp4?dl
+Solar Orbiter "sees 'campfires' on the Sun" (2020, 1920×1080; used 1:30–1:38): https://media.esa.int/legacy/delivery/public/videos/2020/07/014/orig-2007_014_AR_EN.mp4?dl
 None of these ESA pages marks the video as third-party content.

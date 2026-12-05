@@ -4,27 +4,25 @@ LEAD = 0.7
 import json
 segs = [tuple(x) for x in json.load(open(sys.argv[1]))]
 OUTF = sys.argv[2]
-KEY = {"CLOSEST", "SUN", "SUN'S", "NASA'S", "PARKER", "THREE", "POINT", "EIGHT", "MILLION", "MILES", "SURFACE",
-       "FOOTBALL", "FIELD", "FOUR", "YARDS", "HUNDRED", "THIRTY", "THOUSAND", "HOUR", "FASTER", "SOLAR", "ORBITER",
-       "FLARES", "CAMPFIRES", "DEGREES", "SNAPS"}
+KEY = {"CLOSEST", "SUN", "SUN'S", "NASA'S", "PARKER", "ATMOSPHERE", "THREE", "POINT", "EIGHT", "MILLION", "MILES",
+       "FOOTBALL", "FIELD", "FOUR", "YARDS", "HEAT", "SHIELD", "TWENTY-SIX", "HUNDRED", "FAHRENHEIT", "THIRTY",
+       "THOUSAND", "HOUR", "FASTER", "SNAPS"}
 def S(i): return segs[i][0]
 def E(i): return segs[i][1]
 BIG = [  # (voice start, voice end, final text, count-to, unit, small line under it)
     (-0.7, E(0), "CLOSEST EVER", None, None, "IMAGES OF THE SUN"),
-    (S(1), E(2), "3.8M MILES", None, None, "FROM THE SUN'S SURFACE"),
-    (S(3), E(4), "4 YARDS AWAY", None, None, "ON A SUN-TO-EARTH FOOTBALL FIELD"),
-    (S(5), E(6), "430,000 MPH", 430000, " MPH", "FASTEST HUMAN-MADE OBJECT EVER"),
-    (S(7), E(8), "CAMPFIRES", None, None, "TINY FLARES ALL OVER THE SUN"),
-    (S(9), E(9), "1,000,000°", None, None, "THE SUN'S OUTER ATMOSPHERE"),
+    (S(1), E(1), "INTO THE SUN", None, None, "THROUGH ITS OUTER ATMOSPHERE"),
+    (S(2), E(2), "3.8M MILES", None, None, "FROM THE SUN'S SURFACE"),
+    (S(3), E(5), "4 YARDS", None, None, "IF EARTH TO SUN WERE A FOOTBALL FIELD"),
+    (S(6), E(6), "2,600°F", 2600, "°F", "THE HEAT SHIELD IS BUILT TO SURVIVE IT"),
+    (S(7), E(8), "430,000 MPH", 430000, " MPH", "FASTEST HUMAN-MADE OBJECT EVER"),
 ]
 ACC = "&H00D7FF&"   # yellow (BGR), house style
 LEAD = 0.7
 def C(i): return round(segs[i][0] + LEAD - 0.25, 2)   # shot cut times (same as build.py)
 TAG = ("REAL NASA FOOTAGE", 0.0, 3.6)
-TAGS2 = [("REAL PARKER FOOTAGE · SPED UP · NASA", 3.6, C(3)),
-         ("REAL SOLAR ORBITER FOOTAGE · ESA & NASA", C(3), C(5)),
-         ("REAL PARKER FOOTAGE · SPED UP · NASA", C(5), C(7)),
-         ("REAL SOLAR ORBITER TIMELAPSE · ESA & NASA", C(7), E(10) + 2.0)]
+TAGS2 = [("REAL PARKER FOOTAGE · SPED UP · NASA", 3.6, C(2)),
+         ("REAL SOLAR ORBITER FOOTAGE · ESA & NASA", C(2), E(9) + 2.0)]
 
 def ts(t):
     t = max(t, 0); h = int(t // 3600); m = int(t % 3600 // 60); s = t % 60
