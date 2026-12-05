@@ -53,7 +53,7 @@ Beelden nog per stuk controleren op een directe 4K-download. **Check eerst "Done
 | 3 | ✅ gedaan (Short 14): Every Dot in This Photo Is a Galaxy | ESA/Webb, eerste deep field |
 | 4 | Jupiter's Auroras Are Bigger Than Earth | ESA/Hubble heic1613 (Webb weic2510 heeft tijdstempels) |
 | 5 | **Volgende kandidaat** (concurrenten 3–8M views, onderzoek 4 dec): Saturn's Rings Are Disappearing | ESA/Hubble |
-| 6 | The Closest Photos Ever Taken of the Sun | ESA Solar Orbiter |
+| 6 | ✅ gedaan (Short 21, 5 dec): The Closest Images Ever Taken of the Sun | NASA Parker WISPR (dichtstbij ooit) + ESA Solar Orbiter |
 | 7 | When Two Black Holes Collide | ESO/ESA-simulaties → label ARTIST'S IMPRESSION |
 | 8 | ✅ gedaan (Short 19, 4 dec): What Space Does to Your Body | ESA-astronautenbeelden (ISS) |
 | 9 | ✅ gedaan: Betelgeuse Could Explode Any Time | ESO VLT (echte foto's van de ster) |

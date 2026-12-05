@@ -4,7 +4,11 @@ Why this topic: KANAALPLAN §5 #6 ("The Closest Photos Ever Taken of the Sun"), 
 Honest note: the closest images are no longer Solar Orbiter's but NASA's Parker Solar Probe (WISPR, Dec 2024, released Jul 2025).
 So this Short combines real Parker WISPR footage (closest ever) with real ESA Solar Orbiter EUI footage (close-ups of the Sun). No animations.
 
-## Voice text (draft, waiting for Rodney's OK on the treg call)
+## Voice text
+Voice: MiniMax Speech 2.8 HD, "English_ManWithDeepVoice" (via treg, same voice as Short 12–20), mp3 44100 Hz / 256k.
+Made 5 Dec 2026: $0.0666 (666 characters), 42.3 s raw (treg call 01a24846a01c7c2bad17d44e55ac5675) → voice_raw.mp3.
+trim_pauses.py cuts the MiniMax pauses to 0.4 s and two short mid-sentence breaks ("four yards … from the Sun", "atmosphere … is a million degrees") to 0.2 s → voice.mp3, 38.4 s. Video 39.6 s. Timings in segs.json.
+Cover: cover.py (frame of the real Parker WISPR footage + "CLOSEST EVER / IMAGES OF THE SUN").
 ```
 <#0.5#>These are the closest images ever taken of the Sun.<#0.4#>
 NASA's Parker Solar Probe flew through the Sun's outer atmosphere,<#0.3#> just three point eight million miles from its surface.<#0.4#>
@@ -14,6 +18,50 @@ And Europe's Solar Orbiter found the Sun is covered in tiny flares,<#0.3#> calle
 They could help explain why the Sun's atmosphere is a million degrees.<#0.4#>
 Follow Space Snaps for a new space fact every day.
 ```
+
+## Shots and big text (top, y≈330)
+| Line | Shot | Big text | Label |
+|---|---|---|---|
+| closest images | Parker WISPR (NASA 4K panel only), bright CME leaving the Sun, 1.5× slower | CLOSEST EVER / IMAGES OF THE SUN | REAL NASA FOOTAGE (first 3.6 s) |
+| outer atmosphere, 3.8 million miles | Parker WISPR, rest of the sequence, slowed | 3.8M MILES / FROM THE SUN'S SURFACE | REAL PARKER FOOTAGE · SPED UP · NASA |
+| football field, four yards | Solar Orbiter full Sun (ESA "Zooming in on solar campfires", FSI), whole disc on black | 4 YARDS AWAY / ON A SUN-TO-EARTH FOOTBALL FIELD | REAL SOLAR ORBITER FOOTAGE · ESA & NASA |
+| 430,000 mph | Parker WISPR, the whole sequence, closer crop | 430,000 MPH (counts up) / FASTEST HUMAN-MADE OBJECT EVER | REAL PARKER FOOTAGE · SPED UP · NASA |
+| campfires | Solar Orbiter HRIEUV close-ups (same ESA video, from 0:37) | CAMPFIRES / TINY FLARES ALL OVER THE SUN | REAL SOLAR ORBITER TIMELAPSE · ESA & NASA |
+| a million degrees | Solar Orbiter "space hedgehog" corona loops (logo and Earth circle cropped out) | 1,000,000° / THE SUN'S OUTER ATMOSPHERE | REAL SOLAR ORBITER TIMELAPSE · ESA & NASA |
+| end card | Solar Orbiter full Sun at perihelion, glowing limb (ESA "Zooming into the Sun at perihelion") | | |
+The WISPR film is 5.9 s long (7 hours of images compressed by NASA), so it is used three times, partly slowed down.
+
+## Title
+The Closest Images Ever Taken of the Sun ☀️ #shorts
+(Backup: NASA Flew 3.8 Million Miles From the Sun 🔥 #shorts)
+
+## YouTube description
+The closest images ever taken of the Sun. ☀️
+Real footage from NASA's Parker Solar Probe and ESA's Solar Orbiter.
+In December 2024, NASA's Parker Solar Probe flew through the Sun's outer atmosphere, the corona, just 3.8 million miles from the solar surface – the closest any spacecraft has ever come. If the distance between the Sun and Earth were a football field, Parker would be just four yards from the end zone. It raced past at about 430,000 mph, faster than any human-made object has ever moved. Its WISPR camera captured the solar wind streaming away from the Sun. Closer to the surface, ESA's Solar Orbiter found tiny flares all over the Sun, nicknamed "campfires", which could help explain why the corona is around a million degrees. (Solar Orbiter's colours are added: it sees extreme-ultraviolet light, invisible to our eyes.)
+
+Follow Space Snaps for a new space fact every day!
+
+Credits:
+Real footage: NASA/Johns Hopkins APL/Naval Research Lab (Parker Solar Probe WISPR, via NASA SVS) · ESA & NASA/Solar Orbiter/EUI Team (Zooming in on solar campfires; Solar Orbiter's space hedgehog; Zooming into the Sun at perihelion)
+Voice: AI voice (MiniMax)
+Music: Space Snaps
+
+#space #sun #nasa #esa #parkersolarprobe #science #shorts
+
+## Instagram caption
+The closest images ever taken of the Sun. ☀️
+Real footage from NASA's Parker Solar Probe – just 3.8 million miles from the Sun's surface, at 430,000 mph – plus ESA's Solar Orbiter close-ups of tiny "campfire" flares.
+
+Follow @spacesnaps for a new space fact every day 🚀
+
+Credits: NASA/Johns Hopkins APL/NRL · ESA & NASA/Solar Orbiter/EUI Team · Voice: AI voice (MiniMax) · Music: Space Snaps
+
+#space #sun #nasa #esa #science #spacefacts
+
+## Pinned comment
+🔭 All footage in this video is real – taken by NASA's Parker Solar Probe (WISPR camera) and ESA/NASA's Solar Orbiter. Source: science.nasa.gov and esa.int
+Which spacecraft should we show next?
 
 ## Fact check (checked 2026-12-05)
 - Closest images: NASA Science, "NASA's Parker Solar Probe Snaps Closest-Ever Images to Sun" (10 Jul 2025): "NASA's Parker Solar Probe has taken the closest ever images to the Sun, captured just 3.8 million miles from the solar surface."
@@ -25,9 +73,9 @@ Follow Space Snaps for a new space fact every day.
 - Colour: ESA: "The colour on this image has been artificially added because the original wavelength detected by the instrument is invisible to the human eye." (real data, colourised → label stays REAL)
 
 ## Footage (direct download)
-- Parker WISPR, 25 Dec 2024 (NASA/Johns Hopkins APL/Naval Research Lab, via NASA SVS 14865), 960×1024, 5.9 s (7 hours compressed): http://svs.gsfc.nasa.gov/vis/a010000/a014800/a014865/14865_WISPR_12252025.mp4
+- Parker WISPR, 25 Dec 2024 (NASA/Johns Hopkins APL/Naval Research Lab, via NASA SVS 14865), 960×1024, 5.9 s (7 hours compressed): http://svs.gsfc.nasa.gov/vis/a010000/a014800/a014865/14865_WISPR_12252025.mp4 · used: the 4K version with the WISPR panel, 3840×2160 (only the panel is cropped out): http://svs.gsfc.nasa.gov/vis/a010000/a014800/a014865/14865_WISPRWithSun_H264.mp4
 - Solar Orbiter "Zooming into the Sun at perihelion" (ESA & NASA/Solar Orbiter/EUI Team, ESA Standard Licence), 3840×2160: https://media.esa.int/legacy/delivery/public/videos/2022/05/044/orig-2205_044_AR_EN.mov?dl
 - Solar Orbiter "Zooming in on solar campfires" (Solar Orbiter/EUI Team/ESA & NASA): https://media.esa.int/legacy/delivery/public/videos/2021/04/040/orig-2104_040_AR_EN.mp4?dl
 - Solar Orbiter "Solar Orbiter's space hedgehog": https://media.esa.int/legacy/delivery/public/videos/2022/05/049/orig-2205_049_AR_EN.mov?dl
-- Solar Orbiter "sees 'campfires' on the Sun" (2020): https://media.esa.int/legacy/delivery/public/videos/2020/07/014/orig-2007_014_AR_EN.mp4?dl
+Not used in the video (only for the fact check): Solar Orbiter "sees 'campfires' on the Sun" (2020): https://media.esa.int/legacy/delivery/public/videos/2020/07/014/orig-2007_014_AR_EN.mp4?dl
 None of these ESA pages marks the video as third-party content.
