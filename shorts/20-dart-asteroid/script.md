@@ -5,7 +5,9 @@ All footage is real: DART's own DRACO camera (NASA/Johns Hopkins APL) and the Hu
 
 ## Voice text
 Voice: MiniMax Speech 2.8 HD, "English_ManWithDeepVoice" (via treg, same voice as Short 12–19), mp3 44100 Hz / 256k. Pauses as <#0.4#>.
-VOICE_STATUS
+Made 5 Dec 2026: $0.0758 (758 characters), 52.7 s raw (treg call 01a24812da9d79379b75e01ec0723bcd) → voice_raw.mp3.
+MiniMax made every <#0.4#> about 0.8 s long, so trim_pauses.py cuts the pauses to 0.4 s → voice.mp3, 47.1 s. Video 48.1 s. Timings in segs.json.
+Cover: cover.py (frame of the real DRACO approach + "NOT CGI / NASA CRASHED INTO AN ASTEROID").
 
 ```
 <#0.5#>This is not CGI.<#0.4#>

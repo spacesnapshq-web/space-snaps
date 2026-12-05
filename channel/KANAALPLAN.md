@@ -58,6 +58,7 @@ Beelden nog per stuk controleren op een directe 4K-download. **Check eerst "Done
 | 8 | ✅ gedaan (Short 19, 4 dec): What Space Does to Your Body | ESA-astronautenbeelden (ISS) |
 | 9 | ✅ gedaan: Betelgeuse Could Explode Any Time | ESO VLT (echte foto's van de ster) |
 | 10 | (al gedaan: Andromeda – overslaan) Andromeda Will Crash Into Us | ESA/Hubble |
+| 11 | ✅ gedaan (Short 20, 5 dec): Not CGI: NASA Crashed a Spacecraft Into an Asteroid (DART) | NASA/JHUAPL DRACO + Hubble heic2302a |
 
 ## 6. Teksten om te plakken
 
