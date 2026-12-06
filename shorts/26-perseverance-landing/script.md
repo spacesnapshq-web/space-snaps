@@ -1,6 +1,6 @@
 # Short 26: How Perseverance Survived 7 Minutes of Terror
 
-First Short in the new **problem → fix chain** format (KANAALPLAN §10). Status: **script draft (6 Dec 2026)**, voice and build not done yet.
+First Short in the new **problem → fix chain** format (KANAALPLAN §10). Status: **built 6 Dec 2026** (`space-snaps-short-26.mp4`, 47.3 s, not in git), waiting for Rodney's review.
 Why this topic: research 6 Dec 2026 (see Short 25) – real Mars landing up to 18M views, little strong competition; NASA has real footage from the spacecraft's own cameras.
 All footage real (NASA/JPL-Caltech, NASA/JPL-Caltech/UArizona). The only non-real shot (atmospheric entry) is a NASA/JPL animation → label ANIMATION. No own drawings (§3 rule 6).
 
@@ -23,29 +23,39 @@ Unsure / not used: exact touchdown speed (not in press kit), "hottest" claims be
 2. "Seven minutes. Twelve thousand miles per hour. No help from Earth."
 3. "NASA had to land a car on Mars without touching the controls."
 
-## Voice text (≈125 words, ≈45 s)
+## Voice text (126 words)
+Voice: Fish Audio S2.1 Pro via treg, channel voice (reference_id 8acfc846774d43879ebcfa7006d058bf), WAV 44.1 kHz, 6 Dec 2026: $0.0107
+(call 01a24dbd6164795192cab4d3cc60b558), 45.6 s. voice.flac = 0.5 s silence + take with the channel EQ (see Short 25). Timings (segs.json)
+from silencedetect -42 dB / 0.12 s; "Problem X:" merged with its sentence. Raw take in proef/take.wav (not in git).
+
 This is a real photo of a rover falling to Mars. Taken from orbit. Perseverance hit the atmosphere at twelve thousand miles per hour. Problem one: heat. The heat shield reached thirteen hundred degrees Celsius. Problem two: it's still supersonic. So a parachute opens, seventy feet wide. Problem three: the crater is full of cliffs and boulders. So cameras compare the ground with a map, and pick a safe spot. Problem four: Mars air is too thin to stop it. So the rover drops free, and rockets fire. Problem five: rockets would blast rocks everywhere. So a sky crane lowers the rover on cables. Touchdown. And no one on Earth could help. Radio takes eleven minutes. Follow Space Snaps for a new space fact every day.
 
-## Shots and big text (top, y≈330) – footage IDs still to verify (4K download, exact timestamps)
-Main source: NASA/JPL "Perseverance Rover's Descent and Touchdown on Mars (Official NASA Video)" – real cameras on the back shell, descent stage and rover.
+## Shots as built (build.py)
+Sources (images.nasa.gov): `landing.mp4` = JPL-20210222-M2020f-0001 "Perseverance Rover's Descent and Touchdown on Mars: Onboard Camera Views" (3840x2160, real),
+`edl_anim.mp4` = JPL-20201221-M2020f-0002 "Mars 2020 Perseverance Rover Landing Animations" (ANIMATION), `PIA24270.jpg` = HiRISE captured Perseverance during descent (real).
+The landing video shows several camera panels side by side; build.py crops one panel per shot (LEFT30, RIGHTRT, GROUND, COLUMN, DUST).
 
-| Line | Shot | Big text | Label |
+| Seg | Shot | Big text | Label (now at y 1505, inside the safe zone) |
 |---|---|---|---|
-| hook | HiRISE (MRO) photo of Perseverance under parachute (NASA/JPL-Caltech/UArizona, check PIA number) – slow push-in | A REAL PHOTO / A ROVER FALLING TO MARS | REAL PHOTO · NASA MRO (first 3 s) |
-| 12,000 mph | NASA/JPL EDL animation – capsule entering the atmosphere | 12,100 MPH ↑ (red, count-up) / 19,500 KM/H | ANIMATION · NASA/JPL |
-| heat | same animation, glowing heat shield | 1,300 °C ↑ (red) / 2,370 °F · THE HEAT SHIELD | ANIMATION · NASA/JPL |
-| parachute | real video: up-look camera, parachute unfolding | ✓ PARACHUTE (green) / 70 FT · 21.5 M WIDE | REAL FOOTAGE · NASA/JPL |
-| (≈2 s) | real video: heat shield falling away below | | REAL FOOTAGE · NASA/JPL |
-| cliffs | real video: down-look camera, Jezero ground coming closer | CLIFFS & BOULDERS ✗ (red) | |
-| map | same, closer (push-in) | ✓ CAMERAS + MAP (green) / PICKS A SAFE SPOT | |
-| too thin | real video: rover/descent stage drops away from back shell | TOO FAST ↑ (red) / AIR IS 1% OF EARTH'S → **check** before use, otherwise "AIR TOO THIN" | |
-| rockets | real video: descent stage engines firing, dust | ✓ ROCKETS (green) / 190 → 1.7 MPH (count-down) | |
-| sky crane | real video: rover up-look camera at the descent stage on cables | ✓ SKY CRANE (green) / 25 FT · 7.6 M OF CABLE | REAL FOOTAGE · NASA/JPL |
-| touchdown | real video: wheels touching down, dust | TOUCHDOWN ✓ | |
-| no help | first image from Perseverance's hazard camera after landing | ▶▶ 11 MINUTES LATER / EARTH FINDS OUT | REAL PHOTO · NASA/JPL |
-| outro / loop | back to the HiRISE parachute photo (same framing as frame 1) | | |
+| 0 hook | PIA24270 inset, parachute + back shell, push-in | A REAL PHOTO / A ROVER FALLING TO MARS | REAL PHOTO · NASA MRO (HiRISE) (y 525) |
+| 1 orbit | PIA24270, pan from inset to the box in the wide photo | | |
+| 2 12,000 mph | anim 37.5 s, capsule arriving at Mars | 12,100 MPH (red count-up) / 19,500 KM/H ↑ | ANIMATION · NASA/JPL |
+| 3 heat | anim 47.0 s, streak in the Martian sky | 1,300 °C (red count-up) / 2,370 °F ↑ · THE HEAT SHIELD | ANIMATION · NASA/JPL |
+| 4 heat shield | anim 50.0 s, glowing shield | | ANIMATION · NASA/JPL |
+| 5 supersonic | landing 13.0 s, 30%-speed panel, parachute bursting out | SUPERSONIC ✗ (red) / PROBLEM 2 · STILL TOO FAST | REAL FOOTAGE · NASA/JPL |
+| 6 parachute | landing 18.0 s, real-time panel, parachute open | ✓ PARACHUTE (green) / 70 FT · 21.5 M WIDE | |
+| 7 cliffs | landing 80.0 s, down-look camera, cliffs | CLIFFS ✗ / PROBLEM 3 · AND BOULDERS | REAL FOOTAGE · NASA/JPL |
+| 8 map | landing 140.0 s, ground (push-in) | ✓ CAMERAS + MAP / IT PICKS A SAFE SPOT | |
+| 9 too thin | landing 156.0 s, ground rushing up | AIR TOO THIN ✗ / PROBLEM 4 · CAN'T STOP IT | |
+| 10 rockets | landing 171.0 s, left column: descent stage + rover | ✓ ROCKETS / 190 → 1.7 MPH · 306 → 2.7 KM/H | REAL FOOTAGE · NASA/JPL |
+| 11 flying rocks | landing 173.0 s, rover down-look camera, dust | FLYING ROCKS ✗ / PROBLEM 5 | |
+| 12 sky crane | landing 174.0 s, left column on cables | ✓ SKY CRANE / ROVER 25 FT · 7.6 M BELOW | |
+| 13 touchdown | landing 182.0 s, left column, dust | TOUCHDOWN ✓ | |
+| 14 no help | landing 193.0 s, JPL mission control celebrating | ▶▶ 11 MIN LATER / EARTH FINDS OUT | REAL FOOTAGE · NASA/JPL MISSION CONTROL |
+| 15 outro | end card = exactly the first frame (loop) | | REAL PHOTO · NASA MRO (HiRISE) |
 
-Loop test (KANAALPLAN §10.8): last frame = first frame. Sounds: soft "ding" on every green ✓, "whoosh" on the ▶▶ time jump.
+Sound: drone building to touchdown, booms on hook / sky crane / touchdown, soft "ding" on every green ✓, whoosh into the ▶▶ time jump.
+Not used: "Mars air is 1% of Earth's" (not checked) → "AIR TOO THIN". Cover: `cover-short-26.png` (first frame + title).
 
 ## Title
 How NASA Landed a Car on Mars 🚀 #shorts

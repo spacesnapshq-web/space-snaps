@@ -135,7 +135,7 @@ Rodney vond een uitgebreide prompt voor virale 2.5D-animatie-Shorts (boerderij, 
 ### Onderwerpen die passen bij de keten-vorm (met echte beelden)
 | Titelidee | Keten | Echte bron |
 |---|---|---|
-| How Perseverance Survived 7 Minutes of Terror | hitte → hitteschild → te snel → parachute → nog te snel → sky crane → touchdown | NASA/JPL landingsvideo (echte camera's) |
+| ✅ gebouwd (Short 26, 6 dec): How NASA Landed a Car on Mars (Perseverance, 7 minutes of terror) | hitte → hitteschild → te snel → parachute → nog te snel → sky crane → touchdown | NASA/JPL landingsvideo (echte camera's) |
 | How Webb Stays Colder Than −223 °C / −370 °F | zon → zonnescherm 5 lagen → instrument nog te warm → cryocooler | NASA/ESA Webb (foto's + NASA-animaties → label ANIMATION) |
 | How Astronauts Get Back to Earth | ≈28,000 km/h vanaf ISS (≈40,000 km/h vanaf de maan) → afremmen → plasma → parachutes → splashdown | NASA Crew Dragon- en Artemis II-beelden (getallen per missie checken) |
 | Voyager 1 Is Now One Light-Day Away (≈26 billion km) – How We Still Hear It | zwak signaal → schotel 70 m (DSN) → stroom raakt op → instrumenten uit | NASA/JPL |
