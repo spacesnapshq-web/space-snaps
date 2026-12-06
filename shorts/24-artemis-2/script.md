@@ -55,7 +55,7 @@ Follow Space Snaps for a new space fact every day!
 
 Credits:
 Real footage and photos: NASA (Orion cameras, Artemis II crew photos, Kennedy Space Center launch and splashdown footage)
-Voice: AI voice (MiniMax)
+Voice: AI voice (Fish Audio)
 Music: Space Snaps
 
 #space #artemis #artemisii #moon #nasa #rocket #shorts
@@ -67,7 +67,7 @@ The boosters, the far side of the Moon, an eclipse from deep space and a splash 
 
 Follow @spacesnaps for a new space fact every day 🚀
 
-Credits: NASA · Voice: AI voice (MiniMax) · Music: Space Snaps
+Credits: NASA · Voice: AI voice (Fish Audio) · Music: Space Snaps
 
 #space #artemis #artemisii #moon #nasa #rocket #spacefacts
 
