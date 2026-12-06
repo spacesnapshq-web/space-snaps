@@ -107,3 +107,37 @@ Is er een artist's impression gebruikt, voeg dan toe: "(the animation at 0:12 is
 - Het quotum van treg's gedeelde YouTube-app raakt soms op (fout 403 "quota"); reset rond 09:00 NL.
 - Betaalde calls: altijd eerst Rodney vragen, met prijs. Stem ≈ $0.06 per Short, ≈ $1.60 per lange video.
 - **Vaste kanaalstem vanaf Short 24 (6 dec 2026, gekozen door Rodney):** Fish Audio S2.1 Pro via treg (`fishaudio.tts.s2-1-pro`, header `model: s2.1-pro`), gelicentieerde publieke stem "Calm Reflective Male Narrator", `reference_id` 8acfc846774d43879ebcfa7006d058bf, **`format: wav`**, sample_rate 44100 (niet mp3: in de mp3-take kraakten de hoge tonen, Rodney 6 dec). Gewone zinnen met leestekens, géén pauzetekens; de outro ("Follow Space Snaps for a new space fact every day.") gewoon in dezelfde tekst. Aanroepen met **`call_media`** (niet `call`, dan komt het geluid verminkt terug). ≈ $0.011 per Short. Daarna 0,5 s stilte ervoor en timings met silencedetect (-42 dB, 0,12 s). MiniMax ("English_ManWithDeepVoice") vond Rodney te robotachtig. **Altijd deze EQ op de Fish-take** (Rodney 6 dec: anders "hoge toon / plat", daarna "iets te scherp" → hoog minder versterkt, daarna "hoge tonen kraken" → de-esser + lowpass en de stem als **voice.flac** (verliesvrij) i.p.v. nog een mp3-stap; de stem heeft een piek rond 1–1,6 kHz en een dal rond 3–4,5 kHz): `equalizer=f=1250:t=o:w=0.9:g=-8,equalizer=f=1400:t=o:w=0.5:g=-4,equalizer=f=750:t=o:w=0.6:g=2,equalizer=f=2200:t=o:w=0.6:g=-4,equalizer=f=3800:t=o:w=1.0:g=4,highshelf=f=7000:g=-2,equalizer=f=180:t=o:w=1:g=2,deesser=i=0.5:m=0.5:f=0.5:s=o,lowpass=f=12000:p=2,alimiter=limit=0.95`.
+
+## 10. Lessen uit de "viral 2.5D"-prompt (toegevoegd 6 dec 2026)
+Rodney vond een uitgebreide prompt voor virale 2.5D-animatie-Shorts (boerderij, dieren, machines in doorsnede). De **vorm** past bij Space Snaps; de **getekende animatie** botst met §3. Hieronder wat we overnemen, wat misschien en wat niet.
+
+**Hebben we al:** ondertitels van 1–3 woorden met accentkleur, grote tekst met kleine regel eronder, optellende getallen (30 DEPOSITS, 98%), labels in beeld, echte feiten en bronnen, vraag in de vastgezette reactie.
+
+### Overnemen (vanaf de volgende Short)
+1. **Probleem → oplossing → nieuw probleem.** Liever een keten dan een losse reeks feiten. Elke oplossing roept het volgende probleem op ("De toilet werkt met een fan… maar waar blijft het daarna?"). Short 25 doet dit al half; maak het bewust. Sterkste onderwerpen hiervoor: dingen die *moeten lukken* (landen, overleven, koelen, communiceren).
+2. **Onderzoekstabel in elk `script.md`:** stap | probleem | echte oplossing | waarom het werkt | echt getal (met bron). Onzeker = weglaten of vereenvoudigen, nooit invullen.
+3. **3 hooks schrijven, de sterkste kiezen.** De hook moet **zonder geluid** in 3 s te snappen zijn (beeld + grote tekst).
+4. **Elke ~2 s verandert er iets:** nieuwe shot, push-in, nieuw getal of label. Geen stilstaand beeld langer dan 2 s.
+5. **Kleur voor probleem/oplossing:** probleemgetal rood met ↑ (bijv. "1600 °C ↑"), oplossing groen of met ✓. Geel blijft de huisaccentkleur voor kernwoorden.
+6. **Eenheden dubbel waar het telt:** "5–6 in / 13–15 cm", "1,600 °C / 2,900 °F".
+7. **Safe zones checken:** niets belangrijks in de bovenste 220 px, onderste 380 px en 60 px van de zijkanten (bij 1080×1920). Huidige posities (grote tekst y≈330, ondertitel y≈1390) vallen erbinnen.
+8. **Loop testen:** laat het laatste beeld aansluiten op het eerste (zelfde shot of zelfde vraag). Om en om testen met de huidige eindkaart; meten bij de evaluatie van §7.
+9. **Tijdsprongen** waar het verhaal dat heeft: klein label "▶▶ 7 MINUTES LATER", "▶▶ DAY 3".
+10. **Geluidsaccenten:** zachte "ding" bij een opgelost probleem, "whoosh" bij een tijdsprong of overgang. Laag onder de stem.
+
+### Misschien (besluit Rodney nodig)
+- **Eigen eenvoudige doorsnede-graphics** (bijv. de lagen in Jupiter, het hitteschild van een capsule), getekend op basis van NASA/ESA-data. Volgens §3 nu níet toegestaan (alleen animaties van NASA/ESA/ESO e.d.). Als we het toestaan: altijd label **ILLUSTRATION**, nooit "REAL", bron van de data erbij, en alleen kort, als uitleg naast echte beelden.
+
+### Niet overnemen
+- Volledig getekende 2.5D-video's: botst met "Real space. Real footage." en dit format wordt al massaal gekopieerd.
+- Watermerk op een object, posten op 2 YouTube-kanalen tegelijk.
+- Dezelfde sjabloon eindeloos herhalen: YouTube verduidelijkte in juli 2026 de regel "inauthentic content" (repetitieve, sjabloonmatige video's kunnen monetisatie verliezen). Varieer onderwerp, opbouw en shots.
+
+### Onderwerpen die passen bij de keten-vorm (met echte beelden)
+| Titelidee | Keten | Echte bron |
+|---|---|---|
+| How Perseverance Survived 7 Minutes of Terror | hitte → hitteschild → te snel → parachute → nog te snel → sky crane → touchdown | NASA/JPL landingsvideo (echte camera's) |
+| How Webb Stays Colder Than −223 °C / −370 °F | zon → zonnescherm 5 lagen → instrument nog te warm → cryocooler | NASA/ESA Webb (foto's + NASA-animaties → label ANIMATION) |
+| How Astronauts Get Back to Earth | ≈28,000 km/h vanaf ISS (≈40,000 km/h vanaf de maan) → afremmen → plasma → parachutes → splashdown | NASA Crew Dragon- en Artemis II-beelden (getallen per missie checken) |
+| Voyager 1 Is Now One Light-Day Away (≈26 billion km) – How We Still Hear It | zwak signaal → schotel 70 m (DSN) → stroom raakt op → instrumenten uit | NASA/JPL |
+| How Astronauts Eat in Space | kruimels → tortilla's → geen smaak → hete saus | NASA/ESA ISS-beelden |
