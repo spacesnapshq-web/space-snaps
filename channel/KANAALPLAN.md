@@ -59,6 +59,7 @@ Beelden nog per stuk controleren op een directe 4K-download. **Check eerst "Done
 | 9 | ✅ gedaan: Betelgeuse Could Explode Any Time | ESO VLT (echte foto's van de ster) |
 | 10 | (al gedaan: Andromeda – overslaan) Andromeda Will Crash Into Us | ESA/Hubble |
 | 11 | ✅ gedaan (Short 20, 5 dec): Not CGI: NASA Crashed a Spacecraft Into an Asteroid (DART) | NASA/JHUAPL DRACO + Hubble heic2302a |
+| 12 | ✅ gedaan (Short 22, 6 dec): This Is What a Spacewalk Really Looks Like | ESA/NASA (Pesquet's camera) + ESA/JAXA time-lapse |
 
 ## 6. Teksten om te plakken
 
