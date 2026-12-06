@@ -21,7 +21,7 @@ Waarom: de ruimte-niche op Shorts is druk, en veel grote kanalen gebruiken AI-pl
 
 ## 3. Eerlijkheidsregels (de belofte moet kloppen)
 1. Het label **REAL … FOOTAGE** komt alleen op echte opnames van een telescoop of ruimtesonde.
-2. Een animatie of artist's impression van NASA, ESA of ESO mag, en mag ook ruim gebruikt worden (besluit Rodney, 4 dec 2026), zolang hij wetenschappelijk onderbouwd is (gemaakt door of voor die organisatie, liefst op basis van echte meetdata). Altijd **zonder** label "REAL", met een klein label **ANIMATION** of **ARTIST'S IMPRESSION** zolang hij in beeld is, en vermeld in beschrijving en vastgezette reactie. Geen animaties van andere makers.
+2. Een wetenschappelijke animatie of artist's impression mag, en mag ruim gebruikt worden (besluit Rodney, 4 dec 2026; verruimd 6 dec 2026). Toegestane makers: NASA, ESA en ESO, én andere betrouwbare wetenschappelijke bronnen: andere ruimtevaartorganisaties (JAXA, CSA, ISRO e.d.), universiteiten, sterrenwachten en onderzoeksinstituten. Voorwaarden: wetenschappelijk onderbouwd (liefst op basis van echte meetdata), de bron staat erbij en de licentie staat hergebruik toe. Altijd **zonder** label "REAL", met een klein label **ANIMATION** of **ARTIST'S IMPRESSION** zolang hij in beeld is, en vermeld in beschrijving en vastgezette reactie (met de maker). Geen animaties van willekeurige YouTubers, stockbureaus of entertainmentmakers, en nooit AI.
 3. Een bewerkt model van echte data (zoals de draaiende Jupiter-bol van Hubble) krijgt geen label.
 4. Nooit AI-beelden en nooit stockbeelden die op de aarde lijken.
 5. Feiten checken bij NASA/ESA; theorieën altijd met "could" of "might".
