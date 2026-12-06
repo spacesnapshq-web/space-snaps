@@ -1,5 +1,5 @@
 # Space Snaps Short 25: How Astronauts Poop in Space  (based on Short 24 build.py)
-# usage: python3 build.py voice.mp3      (REUSE=1 keeps rendered shots and only redoes the mix)
+# usage: python3 build.py voice.flac      (REUSE=1 keeps rendered shots and only redoes the mix)
 # needs clips/: cassidy.mp4 (NASA jsc2020m001389 "How to use the Bathroom in Space", Chris Cassidy), samantha.mp4 (ESA "International
 #   Space Station toilet tour", Samantha Cristoforetti), NASA photos iss041e080672 (the toilet), iss018e027490 (Progress full of trash),
 #   iss040e098545 (Cygnus burning up, seen from the ISS), iss072e143163 (Suni Williams at the water recovery system)

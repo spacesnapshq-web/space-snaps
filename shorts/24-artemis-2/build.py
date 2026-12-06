@@ -1,5 +1,5 @@
 # Space Snaps Short 24: Real Footage From the Artemis II Moon Mission  (based on Short 23 build.py)
-# usage: python3 build.py voice.mp3      (REUSE=1 keeps rendered shots and only redoes the mix)
+# usage: python3 build.py voice.flac      (REUSE=1 keeps rendered shots and only redoes the mix)
 # needs clips/ (all NASA, images.nasa.gov): liftoff.mp4 (art002m1200912222_Liftoff_1), climb.mp4 (art002m1200912237_SAJ-Jettison),
 #   launch.mp4 (KSC-04012026-C4829, from 30 s, 50 s), reentry.mp4 (GP011149, 0-45 s), reentry_chutes.mp4 (GP011149, from 560 s, 110 s),
 #   chutes.mp4 ("A2 chutes to splashdown"), splash.mp4 (KSC-20260410-...GSS_Visual_60fps-M19183, from 150 s, 27 s),
