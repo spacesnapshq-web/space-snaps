@@ -62,6 +62,7 @@ Beelden nog per stuk controleren op een directe 4K-download. **Check eerst "Done
 | 12 | ✅ gedaan (Short 22, 6 dec): This Is What a Spacewalk Really Looks Like | ESA/NASA (Pesquet's camera) + ESA/JAXA time-lapse |
 | 13 | ✅ gedaan (Short 23, 6 dec): The Last Time Humans Walked on the Moon (Apollo 17) | NASA Apollo 17-foto's + 16mm-film. Andere sterke ideeën uit onderzoek 6 dec: shuttle-lancering vanaf de booster (59M), echte Mars-landing (Perseverance, weinig concurrentie) |
 | 14 | ✅ gedaan (Short 24, 6 dec): Not CGI: Real Footage From the Artemis II Moon Mission | NASA Orion-camera's, crewfoto's, KSC-lancering en splashdown (april 2026). Shuttle-boosterbeelden staan niet als download bij NASA |
+| 15 | ✅ gedaan (Short 25, 6 dec): How Astronauts Poop in Space | NASA (Chris Cassidy) + ESA/NASA (Samantha Cristoforetti) toiletvideo's, NASA-foto's. Onderzoek 6 dec: toilet 38M; ook sterk: echte Mars-landing 18M, astronautenvoedsel 23M, Voyager 1 19M, Huygens op Titan 3,4M |
 
 ## 6. Teksten om te plakken
 
