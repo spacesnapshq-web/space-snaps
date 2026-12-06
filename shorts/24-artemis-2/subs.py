@@ -12,7 +12,7 @@ BIG = [  # (voice start, voice end, final text, count-to, unit, small line under
     (-0.7, E(0), "ARTEMIS II", None, None, "ON ITS WAY TO THE MOON"),
     (S(1), E(2), "APRIL 2026", None, None, "4 ASTRONAUTS ON BOARD"),
     (S(3), E(3), "FIRST SINCE 1972", None, None, "A CREW HEADING FOR THE MOON"),
-    (S(4), E(5), "2 MINUTES", 2, " MINUTES", "THEN THE BOOSTERS DROP"),
+    (S(4), E(5), "2 MINUTES", None, None, "THEN THE BOOSTERS DROP"),
     (S(6), E(6), "THE FAR SIDE", None, None, "OF THE MOON"),
     (S(7), E(7), "EARTHSET", None, None, "SEEN FROM BEHIND THE MOON"),
     (S(8), E(9), "SOLAR ECLIPSE", None, None, "SEEN FROM DEEP SPACE"),

@@ -28,7 +28,7 @@ SHOTS = [
     (0,  "liftoff",  "rot", 21.0, .50, .62, 1.10, 1.18),  # hook: liftoff seen from Orion's own camera
     (1,  "launch",   "vid", 22.0, .49, .50, 1.00, 1.08),  # April 2026, lifts off (ground camera, slow motion)
     (3,  "liftoff",  "rot", 38.0, .50, .62, 1.05, 1.12),  # first people to the Moon since 1972 (the pad falls away)
-    (4,  "climb",    "vid", 19.0, .62, .50, 1.00, 1.06),  # after two minutes the boosters fall away
+    (4,  "climb",    "vid", 21.0, .62, .50, 1.00, 1.06),  # after two minutes the boosters fall away
     (6,  "farside",  "crop", .45, .55, .45, 1.00, 1.10),  # the far side of the Moon
     (7,  "earthset", "crop", .55, .53, .40, 1.15, 1.30),  # Earthset
     (8,  "eclipse",  "crop", .41, .41, .47, 1.00, 1.10),  # solar eclipse
@@ -37,7 +37,7 @@ SHOTS = [
     (12, "reentry",  "vidt",  0.0, .45, .50, 1.00, 1.08),  # reentry, 39x the speed of sound (plasma glow at the window)
     (13, "reentry",  "vidt", 24.0, .45, .50, 1.05, 1.12),  # over 4,000 F outside
     (14, "rchutes",  "vid", 40.0, .30, .50, 1.00, 1.06),  # three parachutes
-    (15, "chutes",   "vid",  7.3, .40, .50, 1.00, 1.05),  # splash in the Pacific
+    (15, "chutes",   "vid",  7.9, .40, .50, 1.00, 1.05),  # splash in the Pacific
 ]
 V = [0.0] + [CUT(s[0]) for s in SHOTS[1:]] + [CUT(16)]
 END = round(segs[-1][1] + LEAD + 0.6, 2)

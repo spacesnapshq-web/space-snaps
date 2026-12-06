@@ -6,24 +6,19 @@ the crew's photos from behind the Moon, and footage from inside Orion during re-
 Chosen by Rodney on 6 Dec 2026. All footage and photos are real NASA material. No animations (NASA's "lunar flyby visualization" is NOT used).
 
 ## Voice text
-Voice: MiniMax Speech 2.8 HD, "English_ManWithDeepVoice", language_boost "English", mp3 44100 Hz / 256k. Short sentences.
-Made 6 Dec 2026: $0.0784 (784 characters incl. pause tags, without the outro), 50.5 s (treg call 01a24cc478367517b200f19af7ad73b5).
-Rodney 6 Dec: "de spraak moet wat vloeiender" → tighten.py shortens the pauses in the same take (0.75–0.85 s → 0.12–0.30 s, no new voice, no cost).
-voice.mp3 = tightened take (44.2 s) + 0.55 s silence + Short 19's outro (its voice.mp3 from 35.47 s): 47.4 s. Video 48.5 s.
-(First version: untightened take up to 50.35 s + 0.62 s + outro = 54.2 s, video 55.2 s.)
+Voice (final, 6 Dec 2026): Fish Audio S2.1 Pro via treg, licensed public voice "Calm Reflective Male Narrator" (reference_id 8acfc846774d43879ebcfa7006d058bf),
+mp3 44.1 kHz 192k, no pause tags (Fish reads the punctuation). $0.0108 (treg call 01a24cf56b38773c9ca8ffa5633f5a37), 42.8 s, the outro is part of the take.
+voice.mp3 = 0.5 s silence + this take (mono 256k): 43.3 s. Video 44.4 s. Timings (segs.json) from silencedetect -42 dB / 0.12 s.
 
-<#0.5#>This is real footage from a rocket flying to the Moon.<#0.4#>
-April, twenty twenty-six.<#0.3#> Artemis Two lifts off with four astronauts on board.<#0.4#>
-The first people to head for the Moon since nineteen seventy-two.<#0.4#>
-After two minutes,<#0.3#> the boosters fall away.<#0.4#>
-Five days later, they swing around the far side of the Moon.<#0.4#>
-And they watch the Earth set behind it.<#0.4#>
-Then the Moon blocks out the Sun,<#0.3#> a solar eclipse seen from deep space.<#0.4#>
-They reach two hundred fifty-two thousand miles from Earth.<#0.3#> Farther than any humans, ever.<#0.4#>
-Coming home, they slam into the air at thirty-nine times the speed of sound.<#0.4#>
-Outside, over four thousand degrees.<#0.4#>
-Then three parachutes,<#0.3#> and a splash in the Pacific.
-(outro: "Follow Space Snaps for a new space fact every day." taken from Short 19's voice.mp3, 35.47 s to the end)
+Why: Rodney found the MiniMax voice ("English_ManWithDeepVoice", $0.0784, call 01a24cc478367517b200f19af7ad73b5) too slow, then still too robotic
+after the pauses were shortened. Samples tried: Gemini 3.8 Flash TTS "Charon" ($0.0126, 55.5 s, too slow) and Fish default voice ($0.0108;
+a first Fish call through the JSON route came back unusable, $0.0108 lost). From free previews of five licensed Fish narrator voices Rodney chose this one.
+
+This is real footage from a rocket flying to the Moon. April, twenty twenty-six. Artemis Two lifts off with four astronauts on board, the first people
+to head for the Moon since nineteen seventy-two. After two minutes, the boosters fall away. Five days later, they swing around the far side of the Moon,
+and watch the Earth set behind it. Then the Moon blocks out the Sun, a solar eclipse seen from deep space. They reach two hundred fifty-two thousand miles
+from Earth. Farther than any humans, ever. Coming home, they slam into the air at thirty-nine times the speed of sound. Outside, over four thousand degrees.
+Then three parachutes, and a splash in the Pacific. Follow Space Snaps for a new space fact every day.
 
 ## Shots and big text (top, y≈330)
 | Line | Shot | Big text | Label |
@@ -31,7 +26,7 @@ Then three parachutes,<#0.3#> and a splash in the Pacific.
 | hook | Orion camera, liftoff 0:21 (turned 90° so the ground is at the bottom) | ARTEMIS II / ON ITS WAY TO THE MOON | REAL FOOTAGE · ORION CAMERA · NASA (first 3.6 s) |
 | April 2026, lifts off | KSC launch from the causeway, slow motion (source 0:52) | APRIL 2026 / 4 ASTRONAUTS ON BOARD | REAL LAUNCH FOOTAGE · NASA · SLOW MOTION |
 | since 1972 | Orion camera, liftoff 0:38 – the pad falls away | FIRST SINCE 1972 / A CREW HEADING FOR THE MOON | REAL FOOTAGE · ORION CAMERA · NASA |
-| boosters | "Climb to Orbit" 0:19 – the solid rocket boosters separate | 2 MINUTES / THEN THE BOOSTERS DROP | |
+| boosters | "Climb to Orbit" 0:21 – the solid rocket boosters separate | 2 MINUTES / THEN THE BOOSTERS DROP | |
 | far side | art002e012632 – the Moon's curved limb on the far side | THE FAR SIDE / OF THE MOON | REAL ARTEMIS II PHOTOS · NASA |
 | Earthset | art002e021278 – Earth sinking behind the Moon | EARTHSET / SEEN FROM BEHIND THE MOON | |
 | eclipse | art002e009301 – the Moon fully eclipsing the Sun | SOLAR ECLIPSE / SEEN FROM DEEP SPACE | |
@@ -40,7 +35,7 @@ Then three parachutes,<#0.3#> and a splash in the Pacific.
 | 39× speed of sound | GP011149 0:00 – re-entry glow through the pilot's window (dark top gradient for the text) | 39× / THE SPEED OF SOUND | REAL FOOTAGE · INSIDE ORION · NASA |
 | 4,000 °F | GP011149 0:24 | 4,000 °F / OUTSIDE · INSIDE: MID-70s °F | |
 | parachutes | GP011149 10:00 – three main parachutes | SPLASHDOWN / PACIFIC OCEAN · 10 APRIL 2026 | |
-| splash | "A2 chutes to splashdown" 0:07.3 – the splash | | |
+| splash | "A2 chutes to splashdown" 0:07.9 – the splash | | |
 | end card | Splashdown aerial (KSC GSS 60fps) 2:44 – Orion in the water | | REAL SPLASHDOWN FOOTAGE · NASA |
 
 clips/topshade.png: 1080×1920 transparent PNG, black from 62 % opacity at the top fading to 0 at y=760 (numpy/PIL, made once).
