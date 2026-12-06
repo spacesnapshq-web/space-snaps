@@ -37,7 +37,7 @@ SHOTS = [
     (12, "reentry",  "vidt",  0.0, .45, .50, 1.00, 1.08),  # reentry, 39x the speed of sound (plasma glow at the window)
     (13, "reentry",  "vidt", 24.0, .45, .50, 1.05, 1.12),  # over 4,000 F outside
     (14, "rchutes",  "vid", 40.0, .30, .50, 1.00, 1.06),  # three parachutes
-    (15, "chutes",   "vid",  7.6, .40, .50, 1.00, 1.05),  # splash in the Pacific
+    (15, "chutes",   "vid",  7.3, .40, .50, 1.00, 1.05),  # splash in the Pacific
 ]
 V = [0.0] + [CUT(s[0]) for s in SHOTS[1:]] + [CUT(16)]
 END = round(segs[-1][1] + LEAD + 0.6, 2)

@@ -8,7 +8,9 @@ Chosen by Rodney on 6 Dec 2026. All footage and photos are real NASA material. N
 ## Voice text
 Voice: MiniMax Speech 2.8 HD, "English_ManWithDeepVoice", language_boost "English", mp3 44100 Hz / 256k. Short sentences.
 Made 6 Dec 2026: $0.0784 (784 characters incl. pause tags, without the outro), 50.5 s (treg call 01a24cc478367517b200f19af7ad73b5).
-voice.mp3 = this take up to 50.35 s + 0.62 s silence + Short 19's outro (its voice.mp3 from 35.47 s): 54.2 s. Video 55.2 s.
+Rodney 6 Dec: "de spraak moet wat vloeiender" → tighten.py shortens the pauses in the same take (0.75–0.85 s → 0.12–0.30 s, no new voice, no cost).
+voice.mp3 = tightened take (44.2 s) + 0.55 s silence + Short 19's outro (its voice.mp3 from 35.47 s): 47.4 s. Video 48.5 s.
+(First version: untightened take up to 50.35 s + 0.62 s + outro = 54.2 s, video 55.2 s.)
 
 <#0.5#>This is real footage from a rocket flying to the Moon.<#0.4#>
 April, twenty twenty-six.<#0.3#> Artemis Two lifts off with four astronauts on board.<#0.4#>
@@ -38,7 +40,7 @@ Then three parachutes,<#0.3#> and a splash in the Pacific.
 | 39× speed of sound | GP011149 0:00 – re-entry glow through the pilot's window (dark top gradient for the text) | 39× / THE SPEED OF SOUND | REAL FOOTAGE · INSIDE ORION · NASA |
 | 4,000 °F | GP011149 0:24 | 4,000 °F / OUTSIDE · INSIDE: MID-70s °F | |
 | parachutes | GP011149 10:00 – three main parachutes | SPLASHDOWN / PACIFIC OCEAN · 10 APRIL 2026 | |
-| splash | "A2 chutes to splashdown" 0:07.6 – the splash | | |
+| splash | "A2 chutes to splashdown" 0:07.3 – the splash | | |
 | end card | Splashdown aerial (KSC GSS 60fps) 2:44 – Orion in the water | | REAL SPLASHDOWN FOOTAGE · NASA |
 
 clips/topshade.png: 1080×1920 transparent PNG, black from 62 % opacity at the top fading to 0 at y=760 (numpy/PIL, made once).
