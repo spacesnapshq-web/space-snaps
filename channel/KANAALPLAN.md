@@ -25,7 +25,7 @@ Waarom: de ruimte-niche op Shorts is druk, en veel grote kanalen gebruiken AI-pl
 3. Een bewerkt model van echte data (zoals de draaiende Jupiter-bol van Hubble) krijgt geen label.
 4. Nooit AI-beelden en nooit stockbeelden die op de aarde lijken.
 5. Feiten checken bij NASA/ESA; theorieën altijd met "could" of "might".
-6. **Eigen illustraties** (bijv. een doorsnede van Jupiter of een hitteschild) mogen, **alleen als er een wetenschappelijke referentie achter zit** (NASA, ESA, ESO, universiteit, peer-reviewed artikel) (besluit Rodney, 6 dec 2026). Altijd label **ILLUSTRATION** zolang hij in beeld is, nooit "REAL", nooit AI-gegenereerd, en de referentie in beschrijving en vastgezette reactie. Kort houden, als uitleg naast echte beelden.
+6. **Geen eigen tekeningen of illustraties** (ook niet zelfgemaakte doorsnedes), ook niet "op basis van data" (besluit Rodney, 6 dec 2026). Uitleg in beeld komt alleen uit echte opnames of uit bestaande wetenschappelijk onderbouwde animaties volgens regel 2.
 
 ## 4. Formules die werken (op basis van de cijfers tot nu toe)
 **Onderwerpen** (dit jaar, VS):
@@ -110,7 +110,7 @@ Is er een artist's impression gebruikt, voeg dan toe: "(the animation at 0:12 is
 - **Vaste kanaalstem vanaf Short 24 (6 dec 2026, gekozen door Rodney):** Fish Audio S2.1 Pro via treg (`fishaudio.tts.s2-1-pro`, header `model: s2.1-pro`), gelicentieerde publieke stem "Calm Reflective Male Narrator", `reference_id` 8acfc846774d43879ebcfa7006d058bf, **`format: wav`**, sample_rate 44100 (niet mp3: in de mp3-take kraakten de hoge tonen, Rodney 6 dec). Gewone zinnen met leestekens, géén pauzetekens; de outro ("Follow Space Snaps for a new space fact every day.") gewoon in dezelfde tekst. Aanroepen met **`call_media`** (niet `call`, dan komt het geluid verminkt terug). ≈ $0.011 per Short. Daarna 0,5 s stilte ervoor en timings met silencedetect (-42 dB, 0,12 s). MiniMax ("English_ManWithDeepVoice") vond Rodney te robotachtig. **Altijd deze EQ op de Fish-take** (Rodney 6 dec: anders "hoge toon / plat", daarna "iets te scherp" → hoog minder versterkt, daarna "hoge tonen kraken" → de-esser + lowpass en de stem als **voice.flac** (verliesvrij) i.p.v. nog een mp3-stap; de stem heeft een piek rond 1–1,6 kHz en een dal rond 3–4,5 kHz): `equalizer=f=1250:t=o:w=0.9:g=-8,equalizer=f=1400:t=o:w=0.5:g=-4,equalizer=f=750:t=o:w=0.6:g=2,equalizer=f=2200:t=o:w=0.6:g=-4,equalizer=f=3800:t=o:w=1.0:g=4,highshelf=f=7000:g=-2,equalizer=f=180:t=o:w=1:g=2,deesser=i=0.5:m=0.5:f=0.5:s=o,lowpass=f=12000:p=2,alimiter=limit=0.95`.
 
 ## 10. Lessen uit de "viral 2.5D"-prompt (toegevoegd 6 dec 2026)
-Rodney vond een uitgebreide prompt voor virale 2.5D-animatie-Shorts (boerderij, dieren, machines in doorsnede). De **vorm** past bij Space Snaps; de **getekende animatie** botst met §3. Hieronder wat we overnemen, wat misschien en wat niet.
+Rodney vond een uitgebreide prompt voor virale 2.5D-animatie-Shorts (boerderij, dieren, machines in doorsnede). De **vorm** past bij Space Snaps; de **getekende animatie** botst met §3 en nemen we niet over. Hieronder wat we overnemen, wat misschien en wat niet.
 
 **Hebben we al:** ondertitels van 1–3 woorden met accentkleur, grote tekst met kleine regel eronder, optellende getallen (30 DEPOSITS, 98%), labels in beeld, echte feiten en bronnen, vraag in de vastgezette reactie.
 
@@ -126,10 +126,8 @@ Rodney vond een uitgebreide prompt voor virale 2.5D-animatie-Shorts (boerderij, 
 9. **Tijdsprongen** waar het verhaal dat heeft: klein label "▶▶ 7 MINUTES LATER", "▶▶ DAY 3".
 10. **Geluidsaccenten:** zachte "ding" bij een opgelost probleem, "whoosh" bij een tijdsprong of overgang. Laag onder de stem.
 
-### Besloten: eigen illustraties
-- Mag, onder de voorwaarden van §3 regel 6: alleen met een wetenschappelijke referentie, label **ILLUSTRATION**, referentie in beschrijving en vastgezette reactie, kort en naast echte beelden.
-
 ### Niet overnemen
+- Eigen tekeningen, illustraties en doorsnede-graphics (§3 regel 6). Wil je een doorsnede laten zien, zoek dan een bestaande animatie of afbeelding van NASA/ESA/ESO e.d. (label ANIMATION of ARTIST'S IMPRESSION).
 - Volledig getekende 2.5D-video's: botst met "Real space. Real footage." en dit format wordt al massaal gekopieerd.
 - Watermerk op een object, posten op 2 YouTube-kanalen tegelijk.
 - Dezelfde sjabloon eindeloos herhalen: YouTube verduidelijkte in juli 2026 de regel "inauthentic content" (repetitieve, sjabloonmatige video's kunnen monetisatie verliezen). Varieer onderwerp, opbouw en shots.
