@@ -20,7 +20,7 @@ and watch the Earth set behind it. Then the Moon blocks out the Sun, a solar ecl
 from Earth. Farther than any humans, ever. Coming home, they slam into the air at thirty-nine times the speed of sound. Outside, over four thousand degrees.
 Then three parachutes, and a splash in the Pacific. Follow Space Snaps for a new space fact every day.
 
-EQ (Rodney 6 Dec: "hoge toon / klinkt plat"): voice.mp3 = 0.5 s silence + take with `equalizer=f=1250:t=o:w=0.9:g=-8,equalizer=f=1400:t=o:w=0.5:g=-4,equalizer=f=750:t=o:w=0.6:g=2,equalizer=f=2200:t=o:w=0.6:g=-4,equalizer=f=3800:t=o:w=1.0:g=7,equalizer=f=3200:t=o:w=0.4:g=3,highshelf=f=7000:g=2,equalizer=f=180:t=o:w=1:g=1.5,alimiter=limit=0.95` (cuts the nasal peak at 1–1.6 kHz, fills the dip at 3–4.5 kHz). Raw take kept locally in proef/fish-calmnarrator-take.mp3 (not in git).
+EQ (Rodney 6 Dec: "hoge toon / klinkt plat", then "nog iets te scherp" → less treble boost): voice.mp3 = 0.5 s silence + take with `equalizer=f=1250:t=o:w=0.9:g=-8,equalizer=f=1400:t=o:w=0.5:g=-4,equalizer=f=750:t=o:w=0.6:g=2,equalizer=f=2200:t=o:w=0.6:g=-4,equalizer=f=3800:t=o:w=1.0:g=4,highshelf=f=7000:g=-2,equalizer=f=180:t=o:w=1:g=2,alimiter=limit=0.95` (cuts the nasal peak at 1–1.6 kHz, fills the dip at 3–4.5 kHz). Raw take kept locally in proef/fish-calmnarrator-take.mp3 (not in git).
 
 ## Shots and big text (top, y≈330)
 | Line | Shot | Big text | Label |
