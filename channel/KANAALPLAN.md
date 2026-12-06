@@ -60,6 +60,7 @@ Beelden nog per stuk controleren op een directe 4K-download. **Check eerst "Done
 | 10 | (al gedaan: Andromeda – overslaan) Andromeda Will Crash Into Us | ESA/Hubble |
 | 11 | ✅ gedaan (Short 20, 5 dec): Not CGI: NASA Crashed a Spacecraft Into an Asteroid (DART) | NASA/JHUAPL DRACO + Hubble heic2302a |
 | 12 | ✅ gedaan (Short 22, 6 dec): This Is What a Spacewalk Really Looks Like | ESA/NASA (Pesquet's camera) + ESA/JAXA time-lapse |
+| 13 | ✅ gedaan (Short 23, 6 dec): The Last Time Humans Walked on the Moon (Apollo 17) | NASA Apollo 17-foto's + 16mm-film. Andere sterke ideeën uit onderzoek 6 dec: shuttle-lancering vanaf de booster (59M), echte Mars-landing (Perseverance, weinig concurrentie) |
 
 ## 6. Teksten om te plakken
 
