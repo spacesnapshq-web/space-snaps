@@ -1,6 +1,6 @@
 # Space Snaps Short 21: The Closest Images Ever Taken of the Sun  (based on Short 20 build.py)
 # usage: python3 build.py voice.mp3      (REUSE=1 keeps rendered shots and only redoes the mix)
-# voice.mp3 = takes/voice-take-C.mp3 (v4, short sentences, no sentence ends on "Sun."), used as delivered: no pauses cut. Older takes in v1/ and takes/.
+# voice.mp3 = takes/voice-take-D-no-outro.mp3 (cut at 34.82 s, after the last sentence) + 0.62 s silence + the outro of Short 19 (its voice.mp3 from 35.47 s). Older takes in v1/ and takes/.
 # needs clips/: wispr-sun.mp4 (NASA SVS 14865, Parker WISPR 25 Dec 2024, 4K; only the WISPR panel is used, not the drawn Sun icon),
 #               so-camp21.mp4 (ESA "Zooming in on solar campfires"), so-hedge.mov (ESA "Solar Orbiter's space hedgehog"),
 #               so-zoom.mov (ESA "Zooming into the Sun at perihelion"), so-camp.mp4 (ESA "Solar Orbiter sees 'campfires' on the Sun", 2020)

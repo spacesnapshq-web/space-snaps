@@ -4,24 +4,26 @@ Why this topic: KANAALPLAN §5 #6 ("The Closest Photos Ever Taken of the Sun"), 
 Honest note: the closest images are no longer Solar Orbiter's but NASA's Parker Solar Probe (WISPR, Dec 2024, released Jul 2025).
 So this Short combines real Parker WISPR footage (closest ever) with real ESA Solar Orbiter EUI footage (close-ups of the Sun). No animations.
 
-## Voice text (v4 = take C)
+## Voice text (v5 = take D + Short 19 outro)
 Voice: MiniMax Speech 2.8 HD, "English_ManWithDeepVoice", language_boost "English", mp3 44100 Hz / 256k. Short sentences (Short 19 style), <#0.4#> between sentences.
-Take C made 5 Dec 2026: $0.0637 (637 characters), 39.4 s (treg call 01a24895bca87abf82453c648e0a8904). Used as delivered, no cuts. Video 40.4 s. Timings in segs.json.
-History: v1 ($0.0666, v1/) not fluent, wrong sound before "Sun"; v2 ($0.0615) long sentences, sounded worse; takes A and B ($0.0637 each, takes/) read "of the Sun." as "of the Sunday" – "Sun." is the English abbreviation of Sunday.
-RULE for all scripts: never end a sentence on "Sun." (rephrase: "images of the Sun ever taken").
-Measured in take C: a ~0.4 s break inside "…to the Sun | as a football field" and inside the outro "Follow Space Snaps | for a new…".
+Take D made 6 Dec 2026: $0.0572 (572 characters, without the outro), 35.0 s (treg call 01a248a4ac9679c680f1c59b428af8fb).
+voice.mp3 = take D up to 34.82 s + 0.62 s silence + Short 19's outro (its voice.mp3 from 35.47 s): 38.7 s. Video 39.7 s.
+Why: Rodney heard "football … field" split and a choppy outro in take C. Take D writes "Earth-to-Sun distance as one football-field"; MiniMax breaks "Follow Space Snaps | for a new…" in almost every take, so the outro now comes from Short 19 (spliced only in the pause between sentences).
+History: v1 ($0.0666, v1/), v2 ($0.0615), takes A, B, C ($0.0637 each, takes/). A and B read "of the Sun." as "of the Sunday".
+RULES for all scripts: never end a sentence on "Sun." ("Sun." = Sunday); write compound nouns with a hyphen (football-field); use the Short 19 outro.
+Measured in take D: a 0.4 s breath after "distance" in "picture the Earth-to-Sun distance | as one football-field".
 Cover: cover.py (frame of the real Solar Orbiter limb + "CLOSEST EVER / IMAGES OF THE SUN", "REAL FOOTAGE · NASA & ESA").
 
 ```
 <#0.5#>These are the closest images of the Sun ever taken.<#0.4#>
 NASA's Parker Solar Probe flew straight through the Sun's outer atmosphere.<#0.4#>
 It came within three point eight million miles of the surface.<#0.4#>
-That sounds far.<#0.3#> But picture the distance from Earth to the Sun as a football field.<#0.4#>
+That sounds far.<#0.3#> But picture the Earth-to-Sun distance as one football-field.<#0.4#>
 Parker would be just four yards from the end zone.<#0.4#>
 Its heat shield is built to survive twenty-six hundred degrees Fahrenheit.<#0.4#>
 And it raced past at four hundred thirty thousand miles per hour.<#0.4#>
-Nothing humans have built has ever moved faster.<#0.4#>
-Follow Space Snaps for a new space fact every day.
+Nothing humans have built has ever moved faster.
+(outro: "Follow Space Snaps for a new space fact every day." taken from Short 19's voice.mp3, 35.47 s to the end)
 ```
 
 ## Shots and big text (top, y≈330)
