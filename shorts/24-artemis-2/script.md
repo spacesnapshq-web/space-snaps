@@ -7,8 +7,8 @@ Chosen by Rodney on 6 Dec 2026. All footage and photos are real NASA material. N
 
 ## Voice text
 Voice (final, 6 Dec 2026): Fish Audio S2.1 Pro via treg, licensed public voice "Calm Reflective Male Narrator" (reference_id 8acfc846774d43879ebcfa7006d058bf),
-mp3 44.1 kHz 192k, no pause tags (Fish reads the punctuation). $0.0108 (treg call 01a24cf56b38773c9ca8ffa5633f5a37), 42.8 s, the outro is part of the take.
-voice.mp3 = 0.5 s silence + this take (mono 256k): 43.3 s. Video 44.4 s. Timings (segs.json) from silencedetect -42 dB / 0.12 s.
+no pause tags (Fish reads the punctuation), the outro is part of the take. First take as mp3: $0.0108 (call 01a24cf56b38773c9ca8ffa5633f5a37).
+Remade as WAV 44.1 kHz (lossless) on 6 Dec 2026 because the high tones crackled (mp3 artefacts): $0.0108 (call 01a24d904a527d36a36e0811cce79483), 41.4 s. voice.flac = 0.5 s silence + take with the FX below. Timings (segs.json) from silencedetect -42 dB / 0.12 s.
 
 Why: Rodney found the MiniMax voice ("English_ManWithDeepVoice", $0.0784, call 01a24cc478367517b200f19af7ad73b5) too slow, then still too robotic
 after the pauses were shortened. Samples tried: Gemini 3.8 Flash TTS "Charon" ($0.0126, 55.5 s, too slow) and Fish default voice ($0.0108;
@@ -20,7 +20,7 @@ and watch the Earth set behind it. Then the Moon blocks out the Sun, a solar ecl
 from Earth. Farther than any humans, ever. Coming home, they slam into the air at thirty-nine times the speed of sound. Outside, over four thousand degrees.
 Then three parachutes, and a splash in the Pacific. Follow Space Snaps for a new space fact every day.
 
-EQ (Rodney 6 Dec: "hoge toon / klinkt plat", then "nog iets te scherp" → less treble boost, then "hoge tonen kraken" → lossless voice file, de-esser, lowpass 12 kHz): voice.flac (lossless, no extra mp3 step) = 0.5 s silence + take with `equalizer=f=1250:t=o:w=0.9:g=-8,equalizer=f=1400:t=o:w=0.5:g=-4,equalizer=f=750:t=o:w=0.6:g=2,equalizer=f=2200:t=o:w=0.6:g=-4,equalizer=f=3800:t=o:w=1.0:g=4,highshelf=f=7000:g=-2,equalizer=f=180:t=o:w=1:g=2,deesser=i=0.5:m=0.5:f=0.5:s=o,lowpass=f=12000:p=2,alimiter=limit=0.95` (cuts the nasal peak at 1–1.6 kHz, fills the dip at 3–4.5 kHz). Raw take kept locally in proef/fish-calmnarrator-take.mp3 (not in git).
+EQ (Rodney 6 Dec: "hoge toon / klinkt plat", then "nog iets te scherp" → less treble boost, then "hoge tonen kraken" → lossless voice file, de-esser, lowpass 12 kHz): voice.flac (lossless, no extra mp3 step) = 0.5 s silence + take with `equalizer=f=1250:t=o:w=0.9:g=-8,equalizer=f=1400:t=o:w=0.5:g=-4,equalizer=f=750:t=o:w=0.6:g=2,equalizer=f=2200:t=o:w=0.6:g=-4,equalizer=f=3800:t=o:w=1.0:g=4,highshelf=f=7000:g=-2,equalizer=f=180:t=o:w=1:g=2,deesser=i=0.5:m=0.5:f=0.5:s=o,lowpass=f=12000:p=2,alimiter=limit=0.95` (cuts the nasal peak at 1–1.6 kHz, fills the dip at 3–4.5 kHz). Raw take kept locally in proef/take.wav (not in git).
 
 ## Shots and big text (top, y≈330)
 | Line | Shot | Big text | Label |

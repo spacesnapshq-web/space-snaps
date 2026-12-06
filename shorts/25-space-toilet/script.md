@@ -7,8 +7,8 @@ Chosen by Rodney on 6 Dec 2026. All footage and photos are real (NASA, ESA/NASA)
 
 ## Voice text
 Voice: Fish Audio S2.1 Pro via treg (channel voice since Short 24): licensed public voice "Calm Reflective Male Narrator",
-reference_id 8acfc846774d43879ebcfa7006d058bf, mp3 44.1 kHz 192k, no pause tags, outro part of the take.
-Made 6 Dec 2026: $0.0105 (treg call 01a24d648f5a7693a61365db6b9b7b27), 40.0 s. voice.mp3 = 0.5 s silence + take: 40.5 s. Video 41.6 s.
+reference_id 8acfc846774d43879ebcfa7006d058bf, WAV 44.1 kHz (lossless), no pause tags, outro part of the take.
+First take 6 Dec 2026 as mp3: $0.0105 (call 01a24d648f5a7693a61365db6b9b7b27). Remade as WAV 6 Dec 2026 because the high tones crackled (mp3 artefacts): $0.0105 (call 01a24d9000ac716d9e66a9bb645600ea), 41.6 s. voice.flac = 0.5 s silence + take with the FX below. Video 43.2 s.
 Timings (segs.json) from silencedetect -42 dB / 0.12 s.
 
 How do astronauts poop in space? This is the real toilet on the International Space Station. Without gravity, nothing falls down.
@@ -18,7 +18,7 @@ deposits. Then the trash goes into a cargo ship, which burns up in the atmospher
 The station recovers ninety-eight percent of its water. NASA says it's cleaner than the water we drink on Earth.
 Follow Space Snaps for a new space fact every day.
 
-EQ (Rodney 6 Dec: "hoge toon / klinkt plat", then "nog iets te scherp" → less treble boost, then "hoge tonen kraken" → lossless voice file, de-esser, lowpass 12 kHz): voice.flac (lossless, no extra mp3 step) = 0.5 s silence + take with `equalizer=f=1250:t=o:w=0.9:g=-8,equalizer=f=1400:t=o:w=0.5:g=-4,equalizer=f=750:t=o:w=0.6:g=2,equalizer=f=2200:t=o:w=0.6:g=-4,equalizer=f=3800:t=o:w=1.0:g=4,highshelf=f=7000:g=-2,equalizer=f=180:t=o:w=1:g=2,deesser=i=0.5:m=0.5:f=0.5:s=o,lowpass=f=12000:p=2,alimiter=limit=0.95` (cuts the nasal peak at 1–1.6 kHz, fills the dip at 3–4.5 kHz). Raw take kept locally in proef/take.mp3 (not in git).
+EQ (Rodney 6 Dec: "hoge toon / klinkt plat", then "nog iets te scherp" → less treble boost, then "hoge tonen kraken" → lossless voice file, de-esser, lowpass 12 kHz): voice.flac (lossless, no extra mp3 step) = 0.5 s silence + take with `equalizer=f=1250:t=o:w=0.9:g=-8,equalizer=f=1400:t=o:w=0.5:g=-4,equalizer=f=750:t=o:w=0.6:g=2,equalizer=f=2200:t=o:w=0.6:g=-4,equalizer=f=3800:t=o:w=1.0:g=4,highshelf=f=7000:g=-2,equalizer=f=180:t=o:w=1:g=2,deesser=i=0.5:m=0.5:f=0.5:s=o,lowpass=f=12000:p=2,alimiter=limit=0.95` (cuts the nasal peak at 1–1.6 kHz, fills the dip at 3–4.5 kHz). Raw take kept locally in proef/take.wav (not in git).
 
 ## Shots and big text (top, y≈330)
 | Line | Shot | Big text | Label |
