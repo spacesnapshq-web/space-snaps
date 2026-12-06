@@ -25,6 +25,7 @@ Waarom: de ruimte-niche op Shorts is druk, en veel grote kanalen gebruiken AI-pl
 3. Een bewerkt model van echte data (zoals de draaiende Jupiter-bol van Hubble) krijgt geen label.
 4. Nooit AI-beelden en nooit stockbeelden die op de aarde lijken.
 5. Feiten checken bij NASA/ESA; theorieën altijd met "could" of "might".
+6. **Eigen illustraties** (bijv. een doorsnede van Jupiter of een hitteschild) mogen, **alleen als er een wetenschappelijke referentie achter zit** (NASA, ESA, ESO, universiteit, peer-reviewed artikel) (besluit Rodney, 6 dec 2026). Altijd label **ILLUSTRATION** zolang hij in beeld is, nooit "REAL", nooit AI-gegenereerd, en de referentie in beschrijving en vastgezette reactie. Kort houden, als uitleg naast echte beelden.
 
 ## 4. Formules die werken (op basis van de cijfers tot nu toe)
 **Onderwerpen** (dit jaar, VS):
@@ -125,8 +126,8 @@ Rodney vond een uitgebreide prompt voor virale 2.5D-animatie-Shorts (boerderij, 
 9. **Tijdsprongen** waar het verhaal dat heeft: klein label "▶▶ 7 MINUTES LATER", "▶▶ DAY 3".
 10. **Geluidsaccenten:** zachte "ding" bij een opgelost probleem, "whoosh" bij een tijdsprong of overgang. Laag onder de stem.
 
-### Misschien (besluit Rodney nodig)
-- **Eigen eenvoudige doorsnede-graphics** (bijv. de lagen in Jupiter, het hitteschild van een capsule), getekend op basis van NASA/ESA-data. Volgens §3 nu níet toegestaan (alleen animaties van NASA/ESA/ESO e.d.). Als we het toestaan: altijd label **ILLUSTRATION**, nooit "REAL", bron van de data erbij, en alleen kort, als uitleg naast echte beelden.
+### Besloten: eigen illustraties
+- Mag, onder de voorwaarden van §3 regel 6: alleen met een wetenschappelijke referentie, label **ILLUSTRATION**, referentie in beschrijving en vastgezette reactie, kort en naast echte beelden.
 
 ### Niet overnemen
 - Volledig getekende 2.5D-video's: botst met "Real space. Real footage." en dit format wordt al massaal gekopieerd.
