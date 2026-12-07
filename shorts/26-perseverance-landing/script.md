@@ -50,22 +50,24 @@ How NASA Landed a Car on Mars 🚀 #shorts
 (Backup: This Is a Real Photo of a Rover Falling to Mars #shorts)
 
 ## YouTube description
-How do you land a car-sized rover on Mars? 🚀
+How do you land a car-sized rover on Mars – with no help from Earth? 🚀
 Real footage from NASA's Perseverance landing (18 Feb 2021), filmed by cameras on the spacecraft itself.
-Perseverance hit the atmosphere at about 12,100 mph (19,500 km/h). The heat shield reached about 1,300 °C (2,370 °F). A 70-foot (21.5 m) supersonic parachute slowed it down, cameras compared the ground with a map to find a safe spot, rockets braked it from 190 mph to 1.7 mph, and a sky crane lowered the rover on cables. The whole landing took about seven minutes – and because radio signals took about 11 minutes to reach Earth, the rover had to do it all by itself.
+
+Radio signals took about 11 minutes to travel between Mars and Earth, and the landing took about 7. So when NASA heard Perseverance had entered the atmosphere, it was already on the ground – or in pieces.
+It hit the air at about 12,100 mph (19,500 km/h). The heat shield glowed at about 1,300 °C (2,370 °F). A 70-foot (21.5 m) parachute burst open. The crater below was full of cliffs, so the rover matched camera images to a map and steered itself to a safe spot. Rockets fired, and a sky crane lowered it on cables. Touchdown – and 11 minutes later, mission control exploded.
 
 Follow Space Snaps for a new space fact every day!
 
 Credits:
-Real footage: NASA/JPL-Caltech (Perseverance descent and touchdown cameras)
+Real footage: NASA/JPL-Caltech (Perseverance descent and touchdown cameras, mission control)
 Real photo: NASA/JPL-Caltech/University of Arizona (HiRISE on Mars Reconnaissance Orbiter)
-Animation: NASA/JPL-Caltech (atmospheric entry)
+Animation: NASA/JPL-Caltech (approach and atmospheric entry)
 Voice: AI voice (Fish Audio)
 Music: Space Snaps
 
 #space #mars #nasa #perseverance #marsrover #shorts
 
 ## Pinned comment
-🔭 All footage in this video is real – filmed by cameras on NASA's Perseverance spacecraft. Source: nasa.gov / jpl.nasa.gov
-(the entry scene at the start is an animation by NASA/JPL)
-Which part would scare you most: the heat, the parachute or the sky crane?
+🔭 All footage in this video is real – filmed by cameras on NASA's Perseverance spacecraft. Source: NASA/JPL (images.nasa.gov)
+(the approach and atmospheric entry at 0:05–0:20 are an animation by NASA/JPL)
+Would you have watched those 11 minutes, or looked away? 😬
