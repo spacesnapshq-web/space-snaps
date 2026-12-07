@@ -1,6 +1,6 @@
 # cover-short-25-person.png: real ESA video frame – Samantha Cristoforetti with the ISS urine funnel
-# (ESA "International Space Station toilet tour", 2015, clips/samantha.mp4 at 28.0 s, crop 405x720 at x=330, ESA Standard Licence) + title text
-# usage: ffmpeg -ss 28.0 -i clips/samantha.mp4 -frames:v 1 -vf "crop=405:720:330:0,scale=2160:3840:flags=lanczos,unsharp=7:7:0.6,eq=contrast=1.06:saturation=1.1" base.png
+# (ESA "International Space Station toilet tour", 2015, clips/samantha.mp4 at 29.6 s (b: 37.6 s), crop 405x720 at x=330, ESA Standard Licence) + title text
+# usage: ffmpeg -ss 29.6 -i clips/samantha.mp4 -frames:v 1 -vf "crop=405:720:330:0,scale=2160:3840:flags=lanczos,unsharp=7:7:0.6,eq=contrast=1.06:saturation=1.1" base.png
 #        python3 cover-person.py base.png cover-short-25-person.png
 import sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
