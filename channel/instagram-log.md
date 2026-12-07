@@ -1,0 +1,13 @@
+# Instagram-log (@spacessnaps_hq)
+
+Wat er op Instagram staat en wat de autopilot heeft gedaan. Zie `AUTOPILOT-INSTAGRAM.md`.
+Kosten = treg-kosten van die run (budget autopilot: max $5 per kalendermaand).
+
+| Datum (NL) | Short | Instagram | Kosten | Opmerking |
+|---|---|---|---|---|
+| 30 nov 2026 | Sun: 1.3 million Earths | https://www.instagram.com/reel/DgYKuhqNfVp/ | – | door Rodney |
+| 30 nov 2026 | Neutron star | https://www.instagram.com/reel/DgYU80vtiNr/ | – | door Rodney |
+| 1 dec 2026 | The Sun will swallow the Earth | https://www.instagram.com/reel/DgZ7gbTtKxT/ | – | door Rodney |
+| 3 dec 2026 | 14-every-dot-galaxy | https://www.instagram.com/reel/DgeNFyoqByz/ | – | door Rodney |
+| 3 dec 2026 22:34 | Pillars of Creation (video van Rodney, "short-15") | https://www.instagram.com/reel/DggGvbehaRa/ | – | door Claude |
+| 7 dec 2026 23:02 | 15-real-black-hole | https://www.instagram.com/reel/DgqdLFkOa-V/ | – | door Claude (gepland voor 5 dec 01:00, sessie liep vertraging op) |
