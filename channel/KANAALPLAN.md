@@ -115,7 +115,7 @@ Rodney vond een uitgebreide prompt voor virale 2.5D-animatie-Shorts (boerderij, 
 **Hebben we al:** ondertitels van 1–3 woorden met accentkleur, grote tekst met kleine regel eronder, optellende getallen (30 DEPOSITS, 98%), labels in beeld, echte feiten en bronnen, vraag in de vastgezette reactie.
 
 ### Overnemen (vanaf de volgende Short)
-1. **Probleem → oplossing → nieuw probleem.** Liever een keten dan een losse reeks feiten. Elke oplossing roept het volgende probleem op ("De toilet werkt met een fan… maar waar blijft het daarna?"). Short 25 doet dit al half; maak het bewust. Sterkste onderwerpen hiervoor: dingen die *moeten lukken* (landen, overleven, koelen, communiceren).
+1. **Probleem → oplossing → nieuw probleem.** *Les uit Short 26 (Rodney, 7 dec): geen lijstje "Problem 1–5"; één spanningszin vooraan ("toen NASA het hoorde, stond hij al op de grond – of lag hij in stukken"), dan één doorlopend verhaal met een beloning aan het eind.* Liever een keten dan een losse reeks feiten. Elke oplossing roept het volgende probleem op ("De toilet werkt met een fan… maar waar blijft het daarna?"). Short 25 doet dit al half; maak het bewust. Sterkste onderwerpen hiervoor: dingen die *moeten lukken* (landen, overleven, koelen, communiceren).
 2. **Onderzoekstabel in elk `script.md`:** stap | probleem | echte oplossing | waarom het werkt | echt getal (met bron). Onzeker = weglaten of vereenvoudigen, nooit invullen.
 3. **3 hooks schrijven, de sterkste kiezen.** De hook moet **zonder geluid** in 3 s te snappen zijn (beeld + grote tekst).
 4. **Elke ~2 s verandert er iets:** nieuwe shot, push-in, nieuw getal of label. Geen stilstaand beeld langer dan 2 s.

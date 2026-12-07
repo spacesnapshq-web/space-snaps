@@ -4,37 +4,35 @@ LEAD = 0.7
 import json
 segs = [tuple(x) for x in json.load(open(sys.argv[1]))]
 OUTF = sys.argv[2]
-KEY = {"REAL", "MARS", "ORBIT", "TWELVE", "THOUSAND", "HEAT", "HEAT.", "THIRTEEN", "HUNDRED", "SUPERSONIC", "PARACHUTE", "SEVENTY",
-       "CLIFFS", "BOULDERS", "CAMERAS", "MAP", "SAFE", "THIN", "ROCKETS", "SKY", "CRANE", "CABLES", "TOUCHDOWN", "ELEVEN", "MINUTES", "SNAPS"}
+KEY = {"REAL", "MARS", "ELEVEN", "MINUTES", "SEVEN", "GROUND", "PIECES", "TWELVE", "THOUSAND", "THIRTEEN", "HUNDRED", "PARACHUTE",
+       "SEVENTY", "CLIFFS", "DOWN", "MAP", "SAFE", "ROCKETS", "SKY", "CRANE", "CABLES", "TOUCHDOWN", "EXPLODED", "SNAPS"}
 def S(i): return segs[i][0]
 def E(i): return segs[i][1]
 RED, GREEN = "&H4848FF&", "&H5ADC5A&"   # problem = red, fix = green (BGR); yellow stays the house accent
 BIG = [  # (voice start, voice end, final text, count-to, unit, small line under it, colour of the number/text)
     (-0.7, E(1), "A REAL PHOTO", None, None, "A ROVER FALLING TO MARS", None),
-    (S(2), E(2), "12,100 MPH", 12100, " MPH", "19,500 KM/H ↑", RED),
-    (S(3), E(4), "1,300 °C", 1300, " °C", "2,370 °F ↑ · THE HEAT SHIELD", RED),
-    (S(5), E(5), "SUPERSONIC ✗", None, None, "PROBLEM 2 · STILL TOO FAST", RED),
-    (S(6), E(6), "✓ PARACHUTE", None, None, "70 FT · 21.5 M WIDE", GREEN),
-    (S(7), E(7), "CLIFFS ✗", None, None, "PROBLEM 3 · AND BOULDERS", RED),
-    (S(8), E(8), "✓ CAMERAS + MAP", None, None, "IT PICKS A SAFE SPOT", GREEN),
-    (S(9), E(9), "AIR TOO THIN ✗", None, None, "PROBLEM 4 · CAN'T STOP IT", RED),
-    (S(10), E(10), "✓ ROCKETS", None, None, "190 → 1.7 MPH · 306 → 2.7 KM/H", GREEN),
-    (S(11), E(11), "FLYING ROCKS ✗", None, None, "PROBLEM 5", RED),
-    (S(12), E(12), "✓ SKY CRANE", None, None, "ROVER 25 FT · 7.6 M BELOW", GREEN),
-    (S(13), E(13), "TOUCHDOWN ✓", None, None, None, GREEN),
-    (S(14), E(14), "▶▶ 11 MIN LATER", None, None, "EARTH FINDS OUT", None),
+    (S(2), E(2), "11 MINUTES", 11, " MINUTES", "FOR A RADIO SIGNAL · THE LANDING TAKES 7", None),
+    (S(4), E(4), "OR IN PIECES", None, None, None, RED),
+    (S(5), E(5), "12,100 MPH", 12100, " MPH", "19,500 KM/H", RED),
+    (S(6), E(6), "1,300 °C", 1300, " °C", "2,370 °F · THE HEAT SHIELD", RED),
+    (S(7), E(7), "70 FT", 70, " FT", "21.5 M PARACHUTE", None),
+    (S(8), E(8), "CLIFFS ✗", None, None, "RIGHT BELOW", RED),
+    (S(10), E(11), "CAMERAS + MAP", None, None, "IT PICKS ITS OWN SAFE SPOT", None),
+    (S(13), E(13), "SKY CRANE", None, None, "ROVER 25 FT · 7.6 M BELOW", None),
+    (S(14), E(14), "TOUCHDOWN ✓", None, None, None, GREEN),
+    (S(15), E(15), "▶▶ 11 MIN LATER", None, None, "NASA FINDS OUT", None),
 ]
 ACC = "&H00D7FF&"   # yellow (BGR), house style
 LEAD = 0.7
 def C(i): return round(segs[i][0] + LEAD - 0.25, 2)   # shot cut times (same as build.py)
 TAG = ("REAL PHOTO · NASA MRO (HiRISE)", 0.0, 3.6)
 END = round(segs[-1][1] + LEAD + 0.6, 2)
-TAGS2 = [("ANIMATION · NASA/JPL", C(2), C(5)),
-         ("REAL FOOTAGE · NASA/JPL", C(5), C(7)),
-         ("REAL FOOTAGE · NASA/JPL", C(7), C(10)),
-         ("REAL FOOTAGE · NASA/JPL", C(10), C(14)),
-         ("REAL FOOTAGE · NASA/JPL MISSION CONTROL", C(14), C(15)),
-         ("REAL PHOTO · NASA MRO (HiRISE)", C(15), END)]
+TAGS2 = [("ANIMATION · NASA/JPL", C(2), C(7)),
+         ("REAL FOOTAGE · NASA/JPL", C(7), C(9)),
+         ("REAL FOOTAGE · NASA/JPL", C(9), C(12)),
+         ("REAL FOOTAGE · NASA/JPL", C(12), C(15)),
+         ("REAL FOOTAGE · NASA/JPL MISSION CONTROL", C(15), C(16)),
+         ("REAL PHOTO · NASA MRO (HiRISE)", C(16), END)]
 
 def ts(t):
     t = max(t, 0); h = int(t // 3600); m = int(t % 3600 // 60); s = t % 60

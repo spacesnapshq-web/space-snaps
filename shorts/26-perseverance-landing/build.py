@@ -1,4 +1,4 @@
-# Space Snaps Short 26: How NASA Landed a Car on Mars  (based on Short 25 build.py; first Short in the problem → fix chain format)
+# Space Snaps Short 26: How NASA Landed a Car on Mars  (based on Short 25 build.py; story version, 7 Dec 2026)
 # usage: python3 build.py voice.flac      (REUSE=1 keeps rendered shots and only redoes the mix)
 # needs clips/: landing.mp4 (NASA/JPL "Perseverance Rover's Descent and Touchdown on Mars: Onboard Camera Views",
 #   JPL-20210222-M2020f-0001, 3840x2160, images.nasa.gov ~orig.mp4), edl_anim.mp4 (NASA/JPL "Mars 2020 Perseverance Rover
@@ -25,22 +25,22 @@ DUST = (1834, 295, 1784, 1430)      # right panel during sky crane: rover down-l
 # still: (seg, src, "crop", cx0, cx1, cy, z0, z1)   video: (seg, src, "vid", source start, rect, cx, cy, z0, z1)
 SHOTS = [
     (0,  "hirise", "crop", .82, .82, .26, 1.35, 1.50),           # hook: real HiRISE photo, the parachute inset
-    (1,  "hirise", "crop", .78, .55, .28, 1.00, 1.00),           # taken from orbit: pan to the little box in the wide photo
-    (2,  "anim",   "vid",  37.5, FULL, .38, .50, 1.00, 1.08),    # 12,100 mph: capsule arriving at Mars (ANIMATION)
-    (3,  "anim",   "vid",  47.0, FULL, .50, .50, 1.00, 1.06),    # problem one: heat – streak in the Martian sky (ANIMATION)
-    (4,  "anim",   "vid",  50.0, FULL, .60, .50, 1.00, 1.08),    # heat shield glowing (ANIMATION)
-    (5,  "land",   "vid",  13.0, LEFT30, .55, .50, 1.00, 1.06),  # still supersonic: parachute bursting out (30% speed)
-    (6,  "land",   "vid",  18.0, RIGHTRT, .43, .53, 1.00, 1.05), # parachute open, 70 ft wide (real time)
-    (7,  "land",   "vid",  80.0, GROUND, .72, .50, 1.00, 1.08),  # cliffs and boulders
-    (8,  "land",   "vid", 140.0, GROUND, .50, .50, 1.00, 1.12),  # cameras + map, safe spot
-    (9,  "land",   "vid", 156.0, GROUND, .50, .50, 1.00, 1.10),  # air too thin – ground rushing up
-    (10, "land",   "vid", 171.0, COLUMN, .50, .50, 1.00, 1.04),  # rover drops free, rockets fire
-    (11, "land",   "vid", 173.0, DUST,   .50, .50, 1.00, 1.06),  # rockets blast rocks: dust from the down-look camera
-    (12, "land",   "vid", 174.0, COLUMN, .50, .50, 1.00, 1.05),  # sky crane lowers the rover on cables
-    (13, "land",   "vid", 182.0, COLUMN, .50, .55, 1.00, 1.04),  # touchdown
-    (14, "land",   "vid", 193.0, FULL,   .50, .50, 1.00, 1.05),  # 11 minutes later: mission control celebrates
+    (1,  "hirise", "crop", .78, .55, .28, 1.00, 1.00),           # no one on Earth could help: pan out to the wide photo
+    (2,  "anim",   "vid",  27.0, FULL, .50, .50, 1.00, 1.08),    # radio takes 11 minutes: spacecraft approaching Mars (ANIMATION)
+    (3,  "anim",   "vid",  33.0, FULL, .45, .50, 1.00, 1.08),    # when NASA heard… already on the ground / or in pieces (ANIMATION)
+    (5,  "anim",   "vid",  47.0, FULL, .50, .50, 1.00, 1.06),    # 12,000 mph: streak in the Martian sky (ANIMATION)
+    (6,  "anim",   "vid",  50.0, FULL, .60, .50, 1.00, 1.08),    # heat shield glowing (ANIMATION)
+    (7,  "land",   "vid",  14.5, LEFT30, .55, .50, 1.00, 1.06),  # parachute bursts open (30% speed panel)
+    (8,  "land",   "vid",  80.0, GROUND, .72, .50, 1.00, 1.08),  # crater full of cliffs
+    (9,  "land",   "vid",  33.0, GROUND, .50, .50, 1.00, 1.06),  # the rover looked down: heat shield falls away, first look
+    (10, "land",   "vid", 140.0, GROUND, .50, .50, 1.00, 1.12),  # matched the ground to a map
+    (11, "land",   "vid", 156.0, GROUND, .50, .50, 1.00, 1.10),  # steered itself to a safe spot
+    (12, "land",   "vid", 171.0, COLUMN, .50, .50, 1.00, 1.04),  # rockets fired
+    (13, "land",   "vid", 174.0, COLUMN, .50, .50, 1.00, 1.05),  # sky crane lowers the rover on cables
+    (14, "land",   "vid", 182.0, COLUMN, .50, .55, 1.00, 1.04),  # touchdown
+    (15, "land",   "vid", 193.0, FULL,   .50, .50, 1.00, 1.05),  # 11 minutes later: the room exploded (JPL mission control)
 ]
-V = [0.0] + [CUT(s[0]) for s in SHOTS[1:]] + [CUT(15)]
+V = [0.0] + [CUT(s[0]) for s in SHOTS[1:]] + [CUT(16)]
 END = round(segs[-1][1] + LEAD + 0.6, 2)
 
 def run(cmd):
