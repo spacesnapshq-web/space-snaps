@@ -24,9 +24,12 @@ Unsure / not used: exact touchdown speed (not in press kit), "hottest" claims be
 3. "NASA had to land a car on Mars without touching the controls."
 
 ## Voice text – story version (7 Dec 2026, after Rodney's feedback: "too many problems, too little story")
-Voice: Fish Audio S2.1 Pro via treg, channel voice, WAV 44.1 kHz: $0.0101 (call 01a24dd029ab7c5d924592df90d3a77e), 38.5 s; voice.flac = 0.5 s silence + take
-with the channel EQ. Timings (segs.json) from silencedetect -42 dB / 0.12 s. First version (problem 1–5 list, $0.0107, call 01a24dbd6164795192cab4d3cc60b558)
-kept locally in proef/take-v1.wav. Lesson for the plan: one tension line up front, then the story; no "Problem 1–5" lists.
+**Final voice: MiniMax Speech 2.8 HD "English_ManWithDeepVoice", improved settings** (Rodney 7 Dec: back to the old channel voice, test A chosen):
+no pause tags, plain punctuation, language_boost English, speed 1, pitch 0, no emotion, **wav 44.1 kHz** (no mp3). $0.0673 (673 characters,
+call 01a251cb71eb792dab73e8d78ad5fc99), 43.7 s. voice.flac = 0.5 s silence + take with only highpass 60 Hz + limiter (no Fish EQ).
+Timings (segs.json) from silencedetect -42 dB / 0.12 s. Video 45.7 s, −18.4 LUFS.
+Earlier takes kept locally in proef/ (not in git): Fish story version ($0.0101, proef/voice-fish.flac + segs-fish.json), Fish problem-list version
+($0.0107, take-v1.wav), MiniMax tests A/B/C ($0.0245 each, proef/stemtest/). Lesson: one tension line up front, then the story; no "Problem 1–5" lists.
 
 This is a real photo of a rover falling to Mars. And no one on Earth could help it. Radio signals take eleven minutes to reach us. The landing takes seven.
 So when NASA heard it had hit the atmosphere, it was already on the ground. Or in pieces. It hit the air at twelve thousand miles per hour. The heat shield
