@@ -1,6 +1,6 @@
 # Long video 2 (format test #1): Parker, the spacecraft that touched the Sun
 
-Status: **draft 1, 8 Dec 2026. Waiting for Rodney** (script, hook, title, voice cost).
+Status: **approved by Rodney, 8 Dec 2026**: script draft 1, hook A, title 1 ("NASA Flew Into the Sun. These Are the Images (Real Footage)"), voice cost.
 Format: FORMAT-LANG §3 ("Real Footage Explained"). Facts and sources: `research.md`. Footage: `footage.md`.
 Bridge Shorts: "1.3 Million Earths Fit Inside the Sun" and Short 21 "The Closest Images Ever Taken of the Sun".
 
@@ -27,6 +27,15 @@ Thumbnail: the brightest WISPR frame (streamers) + a small real Earth for scale 
 - No problem→solution structure, no red/green, counters or sound effects. ✔
 - MiniMax rule: no sentence ends on "Sun." (otherwise it says "Sunday"). Checked ✔.
 - Length: **1,192 words** → ~8:50–9:10 at 130–135 words per minute.
+
+## Voice (made 8 Dec 2026)
+- `voice/voice.mp3`: **8:09** (489 s), MiniMax "English_ManWithDeepVoice", speech-2.8-hd, mp3 44.1 kHz 256 kbps, pause markers `<#0.4#>` (sentence) and `<#0.8#>` (paragraph).
+- Made per chapter (`voice/takes/s0–s6.mp3`), then `voice/trim_pauses_long.py`: sentence pauses 0.6 s, paragraph pauses 1.0 s (Shorts: 0.4 s everywhere; a long video may breathe a little more), 1.5 s between chapters.
+- Fix: "If a storm like 1859" was read as "one thousand eight hundred fifty-nine" → sentence redone as "the one in eighteen fifty-nine" (`takes/fix-1859.mp3`) and spliced in at 303.0–309.7 s.
+- Checked by transcription (faster-whisper small.en): every sentence as written.
+- Cost: 7 chapters $0.7496 + fix $0.0117 = **$0.76**.
+- Chapter starts in voice.mp3: cold open 0:00 · promise 0:15 · act 1 0:39 · act 2 1:53 · act 3 3:39 · payoff 6:00 · close 7:40 (end 8:09). The edit adds breathing room at the payoff footage, so the video will be ~8:20.
+- New rule for scripts: write years as words when they don't open a sentence ("the one in eighteen fifty-nine").
 
 ## Voice text
 Voice: MiniMax "English_ManWithDeepVoice" exactly as in KANAALPLAN §9 (speech-2.8-hd, mp3 256 kbps, pause markers, `trim_pauses.py`). No Shorts outro. Pause markers are added when the voice is made; here as plain text so it reads easily.
@@ -115,7 +124,7 @@ In 1859, the biggest one ever recorded hit our planet.
 Telegraph wires threw sparks. Some operators got electric shocks.
 The northern lights were seen as far south as the Caribbean.
 In 2024 and 2025, huge storms, the strongest in more than twenty years, lit up skies that almost never see an aurora.
-If a storm like 1859 hit today, it could knock out satellites, GPS, and power grids.
+If a storm like the one in eighteen fifty-nine hit today, it could knock out satellites, GPS, and power grids.
 That's why NASA's Solar Dynamics Observatory takes a picture of the Sun every twelve seconds, and has done so since 2010.
 
 But watching from far away only tells you so much.
@@ -134,7 +143,7 @@ Then came Christmas Eve, 2024.
 Parker dove to just three point eight million miles above the surface.
 That might sound far. But picture the distance between Earth and the Sun as one football field.
 Parker would be just four yards from the end zone.
-It was moving at four hundred and thirty thousand miles per hour. Fast enough to get from Philadelphia to Washington, D.C., in one second.
+It was moving at four hundred and thirty thousand miles per hour. Fast enough to get from Philadelphia to Washington DC in one second.
 Nothing humans have built has ever moved faster.
 
 During the pass, there was no contact. Mission control could only wait.
