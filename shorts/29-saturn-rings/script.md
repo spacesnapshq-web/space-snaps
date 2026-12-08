@@ -46,4 +46,5 @@ Voice: AI voice.
 
 ## Build notes
 - Built with the original formula (Short 23 build.py, original MiniMax voice + trim_pauses + outro from Short 19).
-- 42.9 s, −19.6 LUFS. Phone version: 1080p, 30 fps, CRF 21.
+- 41.0 s, −19.6 LUFS.
+- Pauses tightened (v2): inside a sentence 0.15 s, between sentences 0.30 s (cut from the same take; v1 in proef/). Phone version: 1080p, 30 fps, CRF 21.
