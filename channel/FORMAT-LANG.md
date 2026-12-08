@@ -37,9 +37,9 @@ Het patroon: **één object, één verbluffend getal of één vergelijking met d
 
 | Kanaal | Wat ze doen | Overnemen? |
 |---|---|---|
-| **Kurzgesagt** (grootste wetenschapskanaal) | **Eén vraag per video**, diep onderzoek met primaire bronnen en experts, openbaar bronnendocument. Best bekeken: schaalvergelijkingen ("Largest Black Hole – Size Comparison", ~32M) en "wat als"-rampen ("What if the Moon crashed into Earth", ~22M). Begint bij iets wat de kijker kent en zoomt dan uit. | ✅ één vraag, schaal-ladder, beginnen bij de aarde. ❌ getekende animatie (botst met "Real footage") |
+| **Kurzgesagt** (grootste wetenschapskanaal) | **Eén vraag per video**, diep onderzoek met primaire bronnen en experts, openbaar bronnendocument. Best bekeken: schaalvergelijkingen ("Largest Black Hole – Size Comparison", ~32M) en "wat als"-rampen ("What if the Moon crashed into Earth", ~22M). Begint bij iets wat de kijker kent en zoomt dan uit. | ✅ één vraag, schaal-ladder, beginnen bij de aarde. ✅ ook schaalvergelijkingen, mét bestaande NASA/ESA/ESO-animaties (label ANIMATION). ❌ zelf tekenen |
 | **Astrum** (2,9M) | Gesproken documentaires met **echte NASA/ESA-beelden**, het dichtst bij Space Snaps. Doorbraak-video's 9–14 min (Cassini 10:23 → 9,3M), nu 20–50 min. | ✅ stijl, beeldgebruik, sonde als hoofdpersoon, aftellen langs datums. ❌ hun huidige lengte |
-| **Primal Space** | 3D-animatie, ~9–10 min. Opent met het bekendste beeld + een verrassend feit + twee open vragen. | ✅ opening en open vragen. ❌ eigen animatie |
+| **Primal Space** | 3D-animatie, ~9–10 min. Opent met het bekendste beeld + een verrassend feit + twee open vragen. | ✅ opening en open vragen. ❌ zelfgemaakte 3D (wel: bestaande NASA/ESA-animaties) |
 | **The Space Race** | Saturnus-video 13:23 → 2,8M (2026): wow-feit na wow-feit, met Cassini's einde als belofte tot het slot. | ✅ precies het Saturnus-plan, plus de belofte |
 | **Scott Manley, PBS Space Time, Dr. Becky, NASASpaceflight** | Nieuws en missies, vaak met de maker in beeld. | ❌ niet ons format (Space Snaps is zonder gezicht en tijdloos) |
 | **SciShow Space** | Korte afleveringen van een paar minuten, vast schema (2× per week). | ✅ vast ritme |
@@ -67,7 +67,7 @@ Het patroon: **één object, één verbluffend getal of één vergelijking met d
 3. **De sonde is de hoofdpersoon** (Cassini, Juno, SDO/Parker/Solar Orbiter, Galileo). "Wat Cassini zag", niet "feiten over Saturnus".
 4. **Bouw voort op een Short die werkte** en koppel die Short via **Related Video** aan de lange video.
 5. **Geen intro-disclaimer.** Het label **REAL … FOOTAGE** staat in beeld, zoals in de Shorts. Wél één eerlijke zin op het juiste moment ("These are real photos, not video. Cassini couldn't film."), zoals Astrum doet: dat bouwt vertrouwen.
-6. Alle regels uit KANAALPLAN §3 blijven gelden (labels, geen AI-beelden, geen eigen tekeningen, bronnen).
+6. Alle regels uit KANAALPLAN §3 blijven gelden (labels, geen AI-beelden, geen eigen tekeningen, bronnen). **Animaties van NASA, ESA, ESO e.d. mogen wel en mogen ruim**, als ze wetenschappelijk onderbouwd zijn (KANAALPLAN §3 regel 2): altijd met het label **ANIMATION** of **ARTIST'S IMPRESSION** en de maker in de beschrijving. Echte beelden blijven de basis; animaties vullen aan wat geen camera kan filmen (binnenkant van een planeet, een zwart gat van dichtbij).
 7. **Zelfde huisstijl als de Shorts:** de originele MiniMax-stem (KANAALPLAN §9), gele accentwoorden, echte beelden. Zo verandert alleen de lengte ("één ding per keer", KANAALPLAN §4).
 
 **Opbouw (voor ~9:00)**
@@ -104,13 +104,13 @@ Het patroon: **één object, één verbluffend getal of één vergelijking met d
 | 1 | The Deepest We've Ever Seen Into the Sun (Real Footage) | 1.3 Million Earths Fit Inside the Sun | SDO, Solar Orbiter, Parker. Belofte: "the closest any spacecraft has ever flown". | 1,3 miljoen aardes → buiten heter dan binnen → de storm van 1859 | Astrum SDO 11,5M; V101 "Sun's wind sounds (real recordings)" 3,1M; ElderFox 1,7M |
 | 2 | Cassini's Last Look at Saturn | Short 29 (ringen) en 30 (hexagon) | Cassini. Belofte: de laatste duik in Saturnus. | Ringen verdwijnen → zeshoekige storm groter dan de aarde → Saturnus zou drijven | Astrum Cassini 9,3M; The Space Race 2,8M (2026); BBC 7,2M |
 | 3 | What Juno Saw Inside Jupiter's Great Red Spot | Jupiter's Storm (10 abonnees) | Juno. Belofte: hoe diep de storm reikt. | Groter dan de aarde → wortels honderden km diep → hij krimpt | Secrets of the Universe 3,2M en 1,5M; What If 1,4M (2026) |
-| 4 | Io: The Most Volcanic World We've Ever Seen | Short 31 (Io) | Juno, Galileo. Belofte: de dichtste foto's ooit. | ~400 actieve vulkanen → pluimen tot ~400 km hoog → Jupiter kneedt de maan | Astrum Juno/Io 3,9M; The Space Race "What NASA Found on Io" |
-| 5 | What Space Really Does to Your Body | What Space Does to Your Body (2.076) | Het ISS en de NASA Twins Study (Scott en Mark Kelly). Belofte: wat er met Scott gebeurde na een jaar. | Botten → ogen/hart → terug op aarde | Meest bekeken Short |
-| 6 | This Is a Real Photo of a Black Hole | 236 Billion km Black Hole / Real Photo of a Black Hole | Event Horizon Telescope. Belofte: hoe je een "telescoop zo groot als de aarde" bouwt. | M87* → Sgr A* → wat er nog komt | Kurzgesagt 33M, maar dat is animatie; echte EHT-beelden zijn schaars, dus achteraan |
+| 5 | Io: The Most Volcanic World We've Ever Seen | Short 31 (Io) | Juno, Galileo. Belofte: de dichtste foto's ooit. | ~400 actieve vulkanen → pluimen tot ~400 km hoog → Jupiter kneedt de maan | Astrum Juno/Io 3,9M; The Space Race "What NASA Found on Io" |
+| 6 | What Space Really Does to Your Body | What Space Does to Your Body (2.076) | Het ISS en de NASA Twins Study (Scott en Mark Kelly). Belofte: wat er met Scott gebeurde na een jaar. | Botten → ogen/hart → terug op aarde | Meest bekeken Short |
+| 4 | What a Black Hole Really Looks Like | 236 Billion km Black Hole / Real Photo of a Black Hole | Event Horizon Telescope + ESO (VLT). Belofte: wat je zou zien als je erin valt. Echte EHT-foto's en ESO-metingen als basis, NASA/ESO-animaties (label ANIMATION) voor wat geen camera kan zien. | M87* (echte foto) → sterren die in 16 jaar om Sgr A* razen (ESO, Nobelprijs 2020) → de val erin (NASA-visualisatie) | Kurzgesagt 33M; 3D-vergelijkingen 1–9M. Grootste vraag van alle onderwerpen |
 
 Video 1 kan grotendeels uit het Zon-deel van lange video 1 worden geknipt en herschreven. Dat is de snelste test van het nieuwe format.
 
-Vervallen: de Perseverance-landing en "How Astronauts Get Back to Earth" ("hoe werkt het"-onderwerpen; Short 26 bleef achter). De zwarte-gaten-groottevergelijking is van #4 naar #6 gegaan en heet nu "Real Photo", omdat het groottevergelijkings-format draait op 3D-animatie en eigen tekeningen niet mogen.
+Vervallen: de Perseverance-landing en "How Astronauts Get Back to Earth" ("hoe werkt het"-onderwerpen; Short 26 bleef achter). Zwarte gaten staan op #4: wetenschappelijke animaties van NASA/ESA/ESO mogen (besluit Rodney, 8 dec, bevestiging van KANAALPLAN §3 regel 2), dus de grootste vraag uit het onderzoek is gewoon te doen. Io schuift naar #5, Lichaam naar #6. Nog te controleren per animatie: licentie (NASA meestal vrij, ESO CC BY 4.0, geen CC BY-NC).
 
 ## 5. Ritme en meten
 - **1 lange video per week** naast de dagelijkse Shorts. Elke lange video krijgt 1–2 Shorts die er via Related Video naartoe linken.

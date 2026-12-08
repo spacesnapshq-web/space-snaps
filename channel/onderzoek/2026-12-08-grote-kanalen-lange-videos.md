@@ -29,7 +29,7 @@ Via treg: video-lijsten (scrapecreators, AnyAPI, TikHub), zoekopdrachten op onde
 | **De Zon, echte beelden** | Astrum "The Deepest We Have Ever Seen Into the Sun \| SDO 4K" 11,5M (19 min) · V101 "This Is What the Sun's Wind Sounds Like (Real Recordings)" 3,1M (8:25) · ElderFox "Real Video of the Sun's Surface" 1,7M (7:21) | **Sterk.** Precies jouw materiaal (SDO). "Echte geluiden van Parker" is een extra haakje. |
 | **Saturnus** | The Space Race "Saturn Is The Scariest Planet" 2,8M (13:23, 2026) · BBC "How Saturn Got Its Rings" 7,2M (6:56) · Astrum Cassini 9,3M (10:23) · Astrum Iapetus 1,4M | **Sterk**, ook recent. |
 | **Jupiter / Great Red Spot** | Secrets of the Universe "Real Images From Jupiter: What NASA Really Saw There" 3,2M (7:26) en "NASA Finally Shows What's Inside Jupiter's Great Red Spot" 1,5M (8:55) · What If "You Are Alive to Watch the Solar System's Greatest Storm Die" 1,4M (17 min, 2026) · Astrum Juno/Io 3,9M | **Sterk**, maar zie §4 (veel nieuwe kopieerkanalen). |
-| **Zwarte gaten, grootte** | Kurzgesagt 33M · tientallen 3D-vergelijkingen 1–9M | **Zwak voor ons:** het format draait op 3D-animatie, en eigen tekeningen mogen niet (KANAALPLAN §3). Alleen te doen met echte EHT-foto's + NASA-animatie (label). |
+| **Zwarte gaten, grootte** | Kurzgesagt 33M · tientallen 3D-vergelijkingen 1–9M | **Sterk, grootste vraag.** Eigen 3D/tekeningen mogen niet, maar wetenschappelijke animaties van NASA/ESA/ESO wel (label ANIMATION, KANAALPLAN §3 regel 2). Dus: echte EHT-foto's en ESO-metingen + bestaande animaties. |
 | **Io** | Astrum "Truly Stunning Io Images…" 3,9M · The Space Race "What NASA Found on Io" | **Goed**, met echte Juno-beelden. |
 
 ## 3. Hoe ze een video opbouwen (4 transcripten)
@@ -79,7 +79,7 @@ Dit zijn waarschijnlijk sjabloonmatige (deels AI-)kanalen. Conclusie: **"echte b
 5. **Eén citeerbare zin** per video, bewust geschreven.
 6. **Eerlijke zin over de beelden** ("these are real photos, not video") als vertrouwensmoment.
 7. **Slot:** wat de missie opleverde, wat er nog komt, en de volgende video noemen.
-8. **Onderwerpvolgorde:** Zon, Saturnus, Jupiter, Io. Zwarte gaten naar achteren (het grootte-format draait op 3D-animatie).
+8. **Onderwerpvolgorde:** Zon, Saturnus, Jupiter, zwart gat, Io. Zwarte gaten kunnen met bestaande NASA/ESA/ESO-animaties (label ANIMATION).
 
 ## Bronnen (video's)
 - Astrum, Cassini's Final Images: https://www.youtube.com/watch?v=tyMbktsAScE

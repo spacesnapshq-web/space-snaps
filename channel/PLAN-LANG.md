@@ -19,9 +19,9 @@ Binnen 4 weken weten of het nieuwe format ("Real Footage Explained", 8–10 min)
 | 1 | 9–15 dec | **#1 The Deepest We've Ever Seen Into the Sun** (bouwt voort op "1.3 Million Earths") | Materiaal ligt klaar van lange video 1. Astrum haalde met SDO-beelden 11,5M. |
 | 2 | 16–22 dec | **#2 Cassini's Last Look at Saturn** (bouwt voort op Short 29 en 30) | The Space Race haalde dit jaar 2,8M met bijna dezelfde opbouw; Astrum Cassini 9,3M. |
 | 3 | 23–29 dec | **#3 What Juno Saw Inside Jupiter's Great Red Spot** | Beste abonnee-Short (10). Middelgrote kanalen haalden 1,5–3,2M. |
-| 4 | 30 dec–5 jan | **#4 Io: The Most Volcanic World We've Ever Seen** (bouwt voort op Short 31) | Astrum Juno/Io 3,9M; echte Juno-beelden. |
+| 4 | 30 dec–5 jan | **#4 What a Black Hole Really Looks Like** (bouwt voort op "236 Billion km Black Hole" en Short 15) | Grootste vraag van alle onderwerpen (Kurzgesagt 33M). Echte EHT-foto's + ESO-metingen, aangevuld met NASA/ESO-animaties (label ANIMATION). Test meteen of animatie-aanvulling werkt. |
 | — | **6 jan** | **Evaluatie** (zie hieronder) | |
-| 5–6 | daarna | #5 What Space Really Does to Your Body, #6 This Is a Real Photo of a Black Hole | Alleen als de evaluatie positief is. |
+| 5–6 | daarna | #5 Io: The Most Volcanic World We've Ever Seen, #6 What Space Really Does to Your Body | Alleen als de evaluatie positief is. |
 
 Shorts gaan gewoon door (2 à 3 per dag in de vaste formule, KANAALPLAN §4 en §7). De Shorts-evaluatie van 16 december blijft staan.
 
