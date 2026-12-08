@@ -11,3 +11,4 @@ Kosten = treg-kosten van die run (budget autopilot: max $5 per kalendermaand).
 | 3 dec 2026 | 14-every-dot-galaxy | https://www.instagram.com/reel/DgeNFyoqByz/ | – | door Rodney |
 | 3 dec 2026 22:34 | Pillars of Creation (video van Rodney, "short-15") | https://www.instagram.com/reel/DggGvbehaRa/ | – | door Claude |
 | 7 dec 2026 23:02 | 15-real-black-hole | https://www.instagram.com/reel/DgqdLFkOa-V/ | – | door Claude (gepland voor 5 dec 01:00, sessie liep vertraging op) |
+| 8 dec 2026 21:52 | 16-black-holes-collide | https://www.instagram.com/reel/Dgs537rqPEm/ | $0 | autopilot; Hanford/Livingston-luchtfoto's van LIGO-galerij (avm_image_sqls 32 en 30), stonden nog niet in script.md |
