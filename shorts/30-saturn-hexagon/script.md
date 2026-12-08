@@ -28,3 +28,20 @@ Formula: original (Short 12–23). Original voice, one wow fact, real footage, y
 - Hurricane eye ~2,000 km, 20× an average Earth hurricane eye (NASA/ESA 2013; later up to 50×, so 20× is the safe number).
 - Earth hurricane lasts ~a week; this one for decades (NASA). Why it is a hexagon: not fully known.
 Sources: jpl.nasa.gov/news/nasas-cassini-spacecraft-obtains-best-views-of-saturn-hexagon, jpl.nasa.gov/images/pia11682…, svs.gsfc.nasa.gov/11468, esa.int Cassini eyes Saturn hurricane.
+
+## Upload
+**Title:** There's a Giant Hexagon on Saturn ⬡ #shorts
+
+**Description:**
+There's a giant hexagon on Saturn: a six-sided jet stream right over its north pole, wide enough to fit two Earths inside. NASA's Voyager first spotted it in the early 1980s, and Cassini found it still there decades later. Its winds blow at around 200 mph, and in the middle sits a giant hurricane whose eye is about 20 times wider than a hurricane eye on Earth. Scientists still don't fully know why it's a hexagon.
+
+Footage: NASA/JPL-Caltech/Space Science Institute (Cassini: PIA17652, PIA18274, PIA14646, PIA21611, PIA21327, PIA14946, PIA17653; movie PIA14944). Hurricane Rita: NASA. Some images are false color or infrared; the two Earths in the scale shot were added by NASA.
+Voice: AI voice.
+
+#space #saturn #nasa #cassini #astronomy #shorts
+
+**Pinned comment:** Why do you think it has exactly six sides? ⬡
+
+## Build notes
+- Original formula (Short 29 build.py). Voice: original recipe, pauses 0.15 s inside / 0.30 s between sentences (v1 in proef/).
+- 43.1 s, −19.7 LUFS. Phone version: 1080p, 30 fps, CRF 21.
