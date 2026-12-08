@@ -61,7 +61,7 @@ Shorts gaan gewoon door (2 à 3 per dag in de vaste formule, KANAALPLAN §4 en �
 ## Beslismomenten
 - **Na video 1 en 2 (± 23 dec):** ligt de retentie na 0:30 onder de 50%? Dan eerst de opening aanpassen (korter, ander eerste shot) voordat video 3 gemaakt wordt.
 - **Evaluatie 6 januari, na 4 video's:**
-  - doelen grotendeels gehaald → doorgaan met 1 per week, video's #4 en #5 maken;
+  - doelen grotendeels gehaald → doorgaan met 1 per week, video's #5 en #6 maken;
   - retentie goed maar weinig views → titels en thumbnails testen ("Real Footage" wel/niet, ander getal);
   - retentie slecht → lengte terug naar 5–6 min of onderwerpkeuze herzien;
   - vergelijken: welke Short-koppeling bracht de meeste kijkers?
