@@ -28,3 +28,20 @@ Formula: original (Short 12–23). Original voice, one wow fact, real footage, y
 - Tvashtar plume ~330 km / 200 miles high, New Horizons, Feb 2007 (NASA photojournal PIA09359/PIA09665).
 - Tidal flexing: surface bulges up and down by up to 330 ft (100 m), heats the interior (NASA Io facts).
 - Loki Patera: ~10 % of Io's total heat output (NASA).
+
+## Upload
+**Title:** This Moon Is Covered in Volcanoes 🌋 #shorts
+
+**Description:**
+This is Io, one of Jupiter's moons and the most volcanic world in the solar system. It has hundreds of active volcanoes, and in 2007 NASA's New Horizons filmed a plume shooting about 200 miles up into space. Why is Io so hot? Jupiter's gravity squeezes it again and again: its ground rises and falls by up to 330 feet, and that squeezing heats Io from the inside. One volcano, Loki, gives off about 10% of all of Io's heat.
+
+Footage: NASA/JPL-Caltech (Galileo: PIA02308, PIA03530) · NASA/JPL-Caltech/SwRI/MSSS (Juno: PIA25726, PIA26234, PIA26235) · NASA/JPL-Caltech/SwRI/ASI/INAF/JIRAM (PIA26527, infrared) · NASA/JHU-APL/SwRI (New Horizons, PIA09359) · NASA's Scientific Visualization Studio ("Io in Motion" 30706, made from real images; "Io Erupts" 11455).
+Voice: AI voice.
+
+#space #io #jupiter #volcano #nasa #juno #shorts
+
+**Pinned comment:** Would you visit a moon covered in volcanoes? 🌋
+
+## Build notes
+- Original formula (Short 30 build.py). Voice: original recipe, pauses 0.15 s inside / 0.30 s between sentences (v1 in proef/).
+- 45.2 s, −19.7 LUFS. Phone version: 1080p, 30 fps, CRF 21.
