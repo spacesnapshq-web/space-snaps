@@ -1,11 +1,11 @@
 # Space Snaps – plan lange video's (5–10 min)
 
-*Opgesteld 8 december 2026, bijgewerkt dezelfde dag na het besluit in KANAALPLAN §4 (originele MiniMax-stem, formule van Short 12–23, ruimte-wonderen, 2–3 Shorts per dag). Uitwerking van `FORMAT-LANG.md` naar concrete stappen. Looptijd: 4 weken test, daarna evaluatie.*
+*Opgesteld 8 december 2026, bijgewerkt dezelfde dag na het besluit in KANAALPLAN §4 en na het onderzoek naar grote kanalen (`onderzoek/2026-12-08-grote-kanalen-lange-videos.md`) (originele MiniMax-stem, formule van Short 12–23, ruimte-wonderen, 2–3 Shorts per dag). Uitwerking van `FORMAT-LANG.md` naar concrete stappen. Looptijd: 4 weken test, daarna evaluatie.*
 
 ## Doel
-Binnen 4 weken weten of het nieuwe format ("Real Footage Explained", ~8 min) beter werkt dan de twee lange video's tot nu toe.
+Binnen 4 weken weten of het nieuwe format ("Real Footage Explained", 8–10 min) beter werkt dan de twee lange video's tot nu toe.
 
-| Meetpunt | Nu (lange video 1 en 2) | Doel per video |
+| Meetpunt | Nu (lange video 1 en 2) | Doel per video (8–10 min) |
 |---|---|---|
 | % nog kijkend na 0:30 | ~50% | **≥ 60%** |
 | % bekeken | 16–18% | **≥ 35%** |
@@ -16,12 +16,12 @@ Binnen 4 weken weten of het nieuwe format ("Real Footage Explained", ~8 min) bet
 
 | Week | Datum | Video | Waarom deze |
 |---|---|---|---|
-| 1 | 9–15 dec | **#1 The Sun Like You've Never Seen It** (bouwt voort op "1.3 Million Earths") | Beelden en bronnen liggen al klaar van lange video 1. Snelste test van het format. |
-| 2 | 16–22 dec | **#2 Saturn Is Losing Its Rings** (bouwt voort op Short 29 en 30) | Sterkste onderwerp uit het onderzoek van 8 dec (tot 1,2M bij anderen); de Shorts zijn net klaar. |
-| 3 | 23–29 dec | **#3 Jupiter's Storm Is Bigger Than Earth** | Beste abonnee-Short (10 abonnees). Hubble/Juno-beelden deels al gecheckt. |
-| 4 | 30 dec–5 jan | **#4 The Biggest Black Holes Ever Found – Size Comparison** | Schaalvergelijkingen zijn de best bekeken ruimtevideo's (Kurzgesagt ~32M). |
+| 1 | 9–15 dec | **#1 The Deepest We've Ever Seen Into the Sun** (bouwt voort op "1.3 Million Earths") | Materiaal ligt klaar van lange video 1. Astrum haalde met SDO-beelden 11,5M. |
+| 2 | 16–22 dec | **#2 Cassini's Last Look at Saturn** (bouwt voort op Short 29 en 30) | The Space Race haalde dit jaar 2,8M met bijna dezelfde opbouw; Astrum Cassini 9,3M. |
+| 3 | 23–29 dec | **#3 What Juno Saw Inside Jupiter's Great Red Spot** | Beste abonnee-Short (10). Middelgrote kanalen haalden 1,5–3,2M. |
+| 4 | 30 dec–5 jan | **#4 Io: The Most Volcanic World We've Ever Seen** (bouwt voort op Short 31) | Astrum Juno/Io 3,9M; echte Juno-beelden. |
 | — | **6 jan** | **Evaluatie** (zie hieronder) | |
-| 5–6 | daarna | #5 Io, #6 What Space Really Does to Your Body | Alleen als de evaluatie positief is. |
+| 5–6 | daarna | #5 What Space Really Does to Your Body, #6 This Is a Real Photo of a Black Hole | Alleen als de evaluatie positief is. |
 
 Shorts gaan gewoon door (2 à 3 per dag in de vaste formule, KANAALPLAN §4 en §7). De Shorts-evaluatie van 16 december blijft staan.
 
@@ -31,8 +31,9 @@ Shorts gaan gewoon door (2 à 3 per dag in de vaste formule, KANAALPLAN §4 en �
 1. Map `longform/0X-<onderwerp>/` aanmaken.
 2. **Onderzoekstabel** in `research.md`: wow-feit | uitleg | echt getal | bron (NASA/ESA). Onzeker = weglaten.
 3. **Drie hooks** schrijven. De sterkste moet zonder geluid in 3 s te snappen zijn en sluit aan op de hook van de bijbehorende Short.
-4. **Script** (`script.md`, ~1.050–1.250 woorden) volgens de opbouw uit `FORMAT-LANG.md` §3:
-   cold open 0:15 → belofte 0:30 → wow-feit 1 → wow-feit 2 (terug naar de hoofdvraag) → wow-feit 3 + beste shot → antwoord → afsluiter 0:45. Geen probleem→oplossing-verhaal.
+4. **Script** (`script.md`, ~1.000–1.300 woorden voor 8–10 min) volgens de opbouw uit `FORMAT-LANG.md` §3:
+   cold open 0:15 (bekendste echte beeld + verrassend feit) → belofte (het lot van de sonde of 1–2 open vragen) → drie wow-feiten op een tijdlijn (terug naar de belofte rond 3:00 en 5:00) → de ingeloste belofte + beste shot → afsluiter (wat het opleverde, wat er komt, volgende video). Geen probleem→oplossing-verhaal.
+   Controle vóór goedkeuring: elk feit een vergelijking met iets bekends? Eén citeerbare zin? Eén eerlijke zin over de beelden?
 5. **Beeldlijst** (`footage.md`): per scène een echte bron, 4K-download gecontroleerd, licentie gecontroleerd (géén CC BY-NC op een gemonetiseerd kanaal).
 
 **✋ Rodney keurt goed:** script, gekozen hook, titel en de stemkosten.
@@ -74,5 +75,7 @@ Shorts gaan gewoon door (2 à 3 per dag in de vaste formule, KANAALPLAN §4 en �
 ## Risico's (eerlijk)
 - **Tijd:** lange video 1 kostte 3–4 uur alleen al om te renderen. Een video per week naast 2–3 Shorts per dag is krap. Lukt het niet, dan liever één per twee weken dan minder kwaliteit.
 - **Kleine aantallen:** met een paar honderd views per video zijn de cijfers grillig. Beoordeel na 4 video's, niet na 1.
+- **Kopieerkanalen:** tientallen nieuwe kanalen maken in 2026 hetzelfde soort "real images"-video's en halen 3–500 views. Zonder verhaal (de sonde, de belofte) en zonder de Shorts-brug lopen wij hetzelfde risico.
+- **AI-stem:** in 9 minuten valt een AI-stem meer op dan in een Short; kijkers van ruimtekanalen reageren fel op AI. Let op reacties.
 - **Herhaling:** YouTube let op sjabloonmatige video's ("inauthentic content"). Wissel daarom onderwerp, opbouw en shots af.
 - **Eén ding per keer:** de lange video's houden dezelfde stem en stijl als de Shorts, zodat alleen de lengte verandert. Wil je daarna iets uit KANAALPLAN §10 testen, doe dat dan in één video tegelijk.
