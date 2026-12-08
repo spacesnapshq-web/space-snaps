@@ -28,3 +28,22 @@ Not used: future.jpg (illustration).
 - Rings may be <100 million years old (NASA/Cassini).
 - Ring-plane crossing on 23 March 2025; rings edge-on from Earth.
 - Main rings ~270,000 km wide (~21 Earths), typically ~10 m (~30 ft) thick (NASA Saturn facts).
+
+## Upload
+**Title:** Saturn's Rings Are Disappearing 🪐 #shorts
+
+**Description:**
+Saturn's rings are slowly raining down onto the planet. Every half hour, enough icy water to fill an Olympic swimming pool falls into Saturn. NASA says the rings could be gone in about 300 million years, maybe sooner.
+
+In March 2025 the rings even "vanished" from Earth's view, because we saw them exactly edge-on.
+
+Footage: NASA/ESA Hubble (2019 OPAL, 1995 ring-plane crossing), NASA Cassini (PIA17172, PIA12616, PIA21897, PIA17199, PIA11563), NASA/ESA/CSA Webb. Ring-rain scenes: NASA Goddard animation (SVS 12672).
+Voice: AI voice.
+
+#space #saturn #nasa #astronomy #shorts
+
+**Pinned comment:** Would you rather see Saturn with rings or without? 🪐
+
+## Build notes
+- Built with the original formula (Short 23 build.py, original MiniMax voice + trim_pauses + outro from Short 19).
+- 42.9 s, −19.6 LUFS. Phone version: 1080p, 30 fps, CRF 21.
