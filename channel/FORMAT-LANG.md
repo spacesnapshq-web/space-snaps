@@ -1,6 +1,6 @@
 # Space Snaps – format voor video's van 5–10 minuten
 
-*Opgesteld 8 december 2026. Gebaseerd op de cijfers van het eigen kanaal (Windsor/YouTube Analytics, laatste 30 dagen), het KANAALPLAN en onderzoek naar populaire ruimtekanalen.*
+*Opgesteld 8 december 2026, bijgewerkt dezelfde dag na het besluit in KANAALPLAN §4 (terug naar de formule van Short 12–23, originele MiniMax-stem, ruimte-wonderen). Gebaseerd op de cijfers van het eigen kanaal (Windsor/YouTube Analytics, laatste 30 dagen), het KANAALPLAN en onderzoek naar populaire ruimtekanalen.*
 
 ## 1. Waarom een nieuw format: wat de cijfers zeggen
 
@@ -31,7 +31,7 @@
 | 1.3 Million Earths Fit Inside the Sun | 1.216 | 8 |
 | This Cloud Is 3 Light-Years Tall | 1.049 | 6 |
 
-Het patroon: **één object, één verbluffend getal of één vergelijking met de aarde**. Juist die Shorts leveren abonnees op.
+Het patroon: **één object, één verbluffend getal of één vergelijking met de aarde**. Juist die Shorts leveren abonnees op. Dat bevestigt het besluit van 8 december: de Shorts over het dagelijks leven op het ISS met een probleem→oplossing-verhaal (Short 25: 168 views, Short 26: 368) bleven achter bij de wow-Shorts (1.000–1.300).
 
 ## 2. Wat grote kanalen doen (en wat we overnemen)
 
@@ -51,15 +51,17 @@ Het patroon: **één object, één verbluffend getal of één vergelijking met d
 
 ## 3. Het format: "Real Footage Explained" (~8 minuten)
 
-**In één zin:** één object of gebeurtenis, één grote vraag, verteld als een keten van problemen en oplossingen, alleen met echte beelden.
+**In één zin:** één ruimte-wonder, één grote vraag en drie wow-feiten die elkaar opvolgen, alleen met echte beelden. Dit is de formule van de Shorts, uitgerekt tot 8 minuten: geen probleem→oplossing-verhaal.
 
 **Vaste spelregels**
-1. **Eén onderwerp per video.** Niet "Zon, Venus en Jupiter", maar "Jupiter's Great Red Spot".
+1. **Eén onderwerp per video, een ruimte-wonder** (planeet, maan, ster, zwart gat, grootte en vergelijkingen). Niet "Zon, Venus en Jupiter", maar "Saturnus". Af en toe een lichaam/astronaut-onderwerp in de stijl van Short 19. Geen "hoe werkt het op het ISS".
+   *(Kanttekening: Kurzgesagt, de grootste in deze niche, kiest ook vrijwel altijd een wonder of "wat als".)*
 2. **Lengte 7–9 min** (~1.050–1.250 woorden bij ~145 woorden/min).
 3. **Bouw voort op een Short die werkte.** De lange video is "het hele verhaal" achter die Short. Koppel de Short daarna via **Related Video** aan de lange video (dat is YouTube's eigen brug van Short naar lange video).
 4. **De openingszin = de hook van de Short**, zodat wie doorklikt meteen herkent waarvoor hij kwam.
 5. **Geen intro-disclaimer.** Niet "Everything you're about to see is real…" voorlezen. In plaats daarvan het label **REAL HUBBLE/NASA FOOTAGE** in beeld, zoals in de Shorts. De belofte laat je zien, niet vertellen.
 6. Alle regels uit KANAALPLAN §3 blijven gelden (labels, geen AI, geen eigen tekeningen, bronnen).
+7. **Zelfde huisstijl als de Shorts:** de originele MiniMax-stem (KANAALPLAN §9, "English_ManWithDeepVoice"), gele accentwoorden, echte beelden. Zo is het enige wat verandert de lengte. Dat volgt de regel "één ding per keer testen" (KANAALPLAN §4).
 
 **Opbouw (voor 8:00)**
 
@@ -67,9 +69,9 @@ Het patroon: **één object, één verbluffend getal of één vergelijking met d
 |---|---|---|
 | 0:00–0:15 | **Cold open** | Het sterkste echte shot + de grote vraag of het getal ("This storm is bigger than Earth. And it's shrinking."). Label REAL FOOTAGE. Geen logo, geen muziekintro. |
 | 0:15–0:45 | **Belofte** | Waarom dit ertoe doet, plus de route: "To understand it, we have to answer three questions." Kort titelkaartje (max 2 s). |
-| 0:45–2:30 | **Vraag 1** | Mini-vraag → echte beelden → antwoord met een vergelijking met de aarde → eindigt met een nieuwe vraag. |
-| 2:30–4:15 | **Vraag 2** | Zelfde ritme. Rond 3:00 terug naar de hoofdvraag ("So why is it shrinking?"). |
-| 4:15–6:00 | **Vraag 3 + het beste beeld** | Het spectaculairste shot komt hier. In de cold open alleen een glimp ervan. |
+| 0:45–2:30 | **Wow-feit 1** | Kleine vraag → echte beelden → antwoord met een vergelijking met de aarde → één zin die naar het volgende feit wijst ("But that's not the strangest thing about Saturn."). |
+| 2:30–4:15 | **Wow-feit 2** | Zelfde ritme. Rond 3:00 terug naar de hoofdvraag ("So how long do the rings have left?"). |
+| 4:15–6:00 | **Wow-feit 3 + het beste beeld** | Het spectaculairste shot komt hier. In de cold open alleen een glimp ervan. |
 | 6:00–7:15 | **Antwoord** | Antwoord op de hoofdvraag, plus het grootste getal of de grootste schaalvergelijking van de video. |
 | 7:15–8:00 | **Afsluiter** | Eén zin die vooruitkijkt ("In 2028, Juno… / Webb will…"), dan direct het eindscherm met de volgende video. Geen lange outro; bronnen alleen in de beschrijving. |
 
@@ -77,26 +79,28 @@ Het patroon: **één object, één verbluffend getal of één vergelijking met d
 - Elke **4–6 s** verandert er iets: nieuw shot, push-in, getal of label (Shorts: elke ~2 s).
 - **Schaal-ladder** waar het kan: begin bij de aarde of een mens en zoom uit (Kurzgesagt-patroon, en jullie beste Shorts zijn vergelijkingen).
 - Getallen groot in beeld, met dubbele eenheden ("16,000 km / 10,000 mi").
-- Hoofdstukken in de beschrijving (= de drie vragen) en ondertitels (bij video 1 nog een open punt).
-- Kleuren uit KANAALPLAN §10: probleem rood ↑, oplossing groen ✓, geel voor kernwoorden.
+- Hoofdstukken in de beschrijving (= de drie wow-feiten) en ondertitels (bij video 1 nog een open punt).
+- Geel voor kernwoorden, zoals in de Shorts. Geen rood/groen, geen tellers en geen extra geluidseffecten (die zijn sinds 8 december alleen nog een test, KANAALPLAN §10).
 
 **Titel en thumbnail**
-- Dezelfde formule als de Shorts: **één object + groot getal of vergelijking**. Bijv. "Jupiter's Storm Is Bigger Than Earth – And It's Dying (Real Footage)".
+- Dezelfde formule als de Shorts: **één object + groot getal of vergelijking**. Bijv. "Saturn Is Losing Its Rings (Real Footage)".
 - Om en om testen: met en zonder "(Real Footage)" / "Not CGI:".
 - Thumbnail: **één object**, een kleine echte aarde voor schaal, maximaal 3 woorden.
 
 ## 4. Eerste zes video's (elk gekoppeld aan een Short)
 
-| # | Werktitel | Bouwt voort op Short | Keten / drie vragen | Echte bronnen |
+| # | Werktitel | Bouwt voort op Short | Drie wow-feiten | Echte bronnen |
 |---|---|---|---|---|
-| 1 | Jupiter's Storm Is Bigger Than Earth – So Why Is It Shrinking? | Jupiter's Storm (beste abonnee-Short) | Hoe groot is hij? → waarom stopt hij niet? → waarom krimpt hij? | Hubble OPAL (heic1914 e.a.), Juno/JunoCam, Webb |
-| 2 | What Space Really Does to Your Body | What Space Does to Your Body (meeste views) | Botten → ogen/hart → terug op aarde | ESA/NASA ISS-beelden, NASA Twins Study |
-| 3 | How Perseverance Survived 7 Minutes of Terror | – (nieuw, weinig concurrentie) | Hitte → te snel → parachute → nog te snel → sky crane | NASA/JPL landingsvideo (echte camera's) |
+| 1 | 1.3 Million Earths: The Sun Like You've Never Seen It | 1.3 Million Earths Fit Inside the Sun (8 abonnees) | Hoe groot? → buiten heter dan binnen → de grootste storm ooit | Solar Orbiter, SDO, Parker (materiaal ligt al klaar van lange video 1) |
+| 2 | Saturn Is Losing Its Rings (Real Footage) | Short 29 (ringen) en 30 (hexagon) | De ringen verdwijnen → een zeshoekige storm groter dan de aarde → Saturnus zou drijven in water | Hubble OPAL, Cassini (NASA/ESA) |
+| 3 | Jupiter's Storm Is Bigger Than Earth – And It's Shrinking | Jupiter's Storm (beste abonnee-Short, 10) | Hoe groot? → waarom stopt hij niet? → waarom krimpt hij? | Hubble OPAL (heic1914 e.a.), Juno/JunoCam, Webb |
 | 4 | The Biggest Black Holes Ever Found – Size Comparison | 236 Billion km Black Hole / Real Photo of a Black Hole | Ladder: stellair → Sgr A* → M87* → TON 618 | EHT/ESO (echt), ESO/ESA-animaties (label) |
-| 5 | How Astronauts Get Back to Earth | Artemis II | 40,000 km/h → plasma → parachutes → splashdown | NASA Artemis II, Crew Dragon |
-| 6 | 1.3 Million Earths: The Sun Like You've Never Seen It | 1.3 Million Earths Fit Inside the Sun | Hoe groot? → waarom heter buiten dan binnen? → wat als een storm ons raakt? | Solar Orbiter, SDO, Parker (materiaal ligt al klaar van lange video 1) |
+| 5 | Io: The Most Volcanic World in the Solar System | Short 31 (Io) | ~400 actieve vulkanen → pluimen tot ~400 km hoog → Jupiter kneedt de maan (getijdenwarmte) | Juno, Galileo, New Horizons (NASA); let op de licentie van bewerkte Juno-beelden (geen CC BY-NC) |
+| 6 | What Space Really Does to Your Body | What Space Does to Your Body (meeste views, 2.076) | Botten → ogen/hart → terug op aarde (stijl van Short 19, geen ISS-huishouden) | ESA/NASA ISS-beelden, NASA Twins Study |
 
-Video 6 kan grotendeels uit het Zon-deel van lange video 1 worden geknipt en herschreven. Dat is de snelste test van het nieuwe format.
+Video 1 kan grotendeels uit het Zon-deel van lange video 1 worden geknipt en herschreven. Dat is de snelste test van het nieuwe format. Saturnus staat als tweede, omdat het onderzoek van 8 december de ringen als sterkste onderwerp noemt (Shorts tot 1,2M bij anderen) en Short 29–30 net klaar zijn.
+
+Vervallen ten opzichte van de eerste versie: de Perseverance-landing en "How Astronauts Get Back to Earth" ("hoe werkt het"-onderwerpen; Short 26 bleef achter).
 
 ## 5. Ritme en meten
 - **1 lange video per week** naast de dagelijkse Shorts. Elke lange video krijgt 1–2 Shorts die er via Related Video naartoe linken.
