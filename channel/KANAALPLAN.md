@@ -48,7 +48,7 @@ Zwak: telescoopnieuws, meteorenregens, Neptunus en het ISS (meestal onder 1M).
 - **Formule:** de originele stem (§9), één sterk wow-feit, echte beelden, kort en strak (35–48 s), gele accentwoorden. Geen probleem→oplossing-verhaal, geen rood/groen, geen tellers of extra geluidseffecten (de lessen in §10 zijn tot nader order een **test**, geen standaard).
 - **Onderwerpen:** vooral ruimte-wonderen (planeten, sterren, zwarte gaten, grootte en vergelijkingen), af en toe een lichaam/astronaut-onderwerp in de stijl van Short 19. Geen toilet-, eten- of "hoe werkt het op het ISS"-onderwerpen meer als standaard.
 - **Testen:** pas als de formule weer stabiel loopt, en dan **één ding per keer** (één Short anders, de rest gelijk), met de kijkcijfers uit Windsor (retentie, doorswipen) erbij.
-- **Uploaden:** maximaal één Short per dag, rond dezelfde tijd.
+- **Uploaden (8 dec, Rodney):** 2 à 3 Shorts per dag, met minstens 3–4 uur ertussen. Elke Short blijft in de vaste formule; liever een dag één minder dan een zwakke.
 
 ## 5. Onderwerpen voor de komende weken
 Beelden nog per stuk controleren op een directe 4K-download. **Check eerst "Done so far" in de kit-README** (al gedaan: o.a. TON 618 = zwart gat, Andromeda).
@@ -90,7 +90,7 @@ Which planet should we show next?
 Is er een artist's impression gebruikt, voeg dan toe: "(the animation at 0:12 is an artist's impression by ESA)".
 
 ## 7. Ritme en meten
-- **Maximaal 2 Shorts per dag**, minstens 3–4 uur ertussen, rond 19:00–20:00 US Eastern (01:00–02:00 NL).
+- **2 à 3 Shorts per dag** (besluit 8 dec), minstens 3–4 uur ertussen, de eerste rond 19:00–20:00 US Eastern (01:00–02:00 NL).
 - **Na 2 weken** (rond 16 december) vergelijken in YouTube Studio:
   - views en het percentage "weergegeven tegenover doorgeswiped";
   - met label tegenover zonder (de oude Shorts);
