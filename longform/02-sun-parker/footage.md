@@ -34,5 +34,11 @@ Labels per KANAALPLAN §3: real footage → REAL … FOOTAGE; NASA visualisation
 ## Notes
 - The WISPR film is short (a few seconds, many hours compressed). For the payoff (7:15) slow it down 3–4×, and show it again with a slow zoom. Label it SPED UP.
 - SVS 12953 and 14045 are only 1080p: fine in a 4K edit with a slow push-in, as in long video 1.
-- **Still to do:** a Carrington drawing (with licence), the ESA pole images (manual download), launch photo sizes.
+- **Used in the end (8 Dec, montage):**
+  - Corona: the GoPro film shows no visible corona, so a still from the WB-57 telescope film (SVS, at 4.8 s) is used instead, label REAL NASA FOOTAGE · 2026 ECLIPSE.
+  - 1859: no Carrington drawing (Wikimedia Commons blocked automated downloads, 429). Instead: SDO footage plus the big text "1859" (no fake drawing).
+  - ESA south-pole image: downloaded via media.esa.int (8000×4500), credit "ESA & NASA/Solar Orbiter/PHI, EUI and SPICE Teams", CC BY-SA 3.0 IGO.
+  - Launch photos: KSC-20180812-PH_GEB01_0013/_0033/_0053 (6720×4480) and PH_AWG03_0006 (launch).
+  - Storm footage: aurora from the ISS (Nov 2025), label NOV 2025 STORM.
+  - Full shot list with timecodes: `shots.py`.
 - Animations are used only for what no camera can film (orbit, solar wind, switchbacks), always labelled ANIMATION (KANAALPLAN §3 rule 2).
