@@ -122,7 +122,7 @@ Vervallen: de Perseverance-landing en "How Astronauts Get Back to Earth" ("hoe w
 
 ## 6. Eerlijke kanttekeningen
 - **Kopieerkanalen:** in 2026 maken tientallen nieuwe kanalen "real images, 10–15 min"-video's over precies deze onderwerpen en halen 3–500 views. Het format alleen is dus geen voorsprong; het verhaal, de Shorts-brug en de eerlijkheid moeten het verschil maken.
-- **AI-stem:** kijkers van ruimtekanalen reageren fel op AI (honderden likes voor kritiek op een AI-sponsor bij The Space Race). In een video van 9 minuten valt een AI-stem meer op dan in een Short. Blijf het vermelden en let op reacties en retentie.
+- **AI-stem:** kijkers van ruimtekanalen reageren fel op AI (honderden likes voor kritiek op een AI-sponsor bij The Space Race). In een video van 9 minuten valt een AI-stem meer op dan in een Short. Blijf het vermelden en let op reacties en retentie. Besluit 8 dec: stem A houden; een ingehuurde verteller pas als de cijfers erom vragen (zie PLAN-LANG, risico's).
 - De kanaaldata zijn klein (62 kijkers voor de retentiecurve). Na 3–4 video's in dit format weten we meer.
 - De opbouw van grote kanalen is gebaseerd op 4 transcripten en de video-lijsten van 10 kanalen (onderzoek 8 dec). Dat zijn voorbeelden, geen statistiek. View-aantallen zijn momentopnamen. De retentiecijfers van andere kanalen zijn niet openbaar.
 - Onderzoek op 18.000 kanalen (AIR) laat zien dat Shorts plus lange video's bij **kleine** kanalen nauwelijks verschil maakt. Het werkt pas echt als de Shorts over **dezelfde onderwerpen** gaan als de lange video's. Daarom bouwt elke lange video voort op een Short.

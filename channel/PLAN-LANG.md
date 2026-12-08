@@ -76,6 +76,6 @@ Shorts gaan gewoon door (2 à 3 per dag in de vaste formule, KANAALPLAN §4 en �
 - **Tijd:** lange video 1 kostte 3–4 uur alleen al om te renderen. Een video per week naast 2–3 Shorts per dag is krap. Lukt het niet, dan liever één per twee weken dan minder kwaliteit.
 - **Kleine aantallen:** met een paar honderd views per video zijn de cijfers grillig. Beoordeel na 4 video's, niet na 1.
 - **Kopieerkanalen:** tientallen nieuwe kanalen maken in 2026 hetzelfde soort "real images"-video's en halen 3–500 views. Zonder verhaal (de sonde, de belofte) en zonder de Shorts-brug lopen wij hetzelfde risico.
-- **AI-stem:** in 9 minuten valt een AI-stem meer op dan in een Short; kijkers van ruimtekanalen reageren fel op AI. Let op reacties.
+- **AI-stem (besluit Rodney 8 dec):** de lange video's gebruiken stem A (de huidige MiniMax-stem). Een mensenstem (ingehuurde verteller, ≈ $15–40 per video) komt pas als de cijfers erom vragen: de opening houdt kijkers vast (≥ 60% bij 0:30), maar kijkers klagen in reacties over de stem of haken halverwege massaal af. Dan één proefvideo met een ingehuurde stem, de rest gelijk. Zie `onderzoek/2026-12-08-stem-lange-videos.md`.
 - **Herhaling:** YouTube let op sjabloonmatige video's ("inauthentic content"). Wissel daarom onderwerp, opbouw en shots af.
 - **Eén ding per keer:** de lange video's houden dezelfde stem en stijl als de Shorts, zodat alleen de lengte verandert. Wil je daarna iets uit KANAALPLAN §10 testen, doe dat dan in één video tegelijk.

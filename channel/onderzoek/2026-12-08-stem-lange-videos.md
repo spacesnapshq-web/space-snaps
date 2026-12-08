@@ -62,6 +62,8 @@ Kosten van de proef: 4 × $0,049 (MiniMax), $0,006 (Fish) en $0,009 (Google), sa
 
 ## 4. Advies
 
+**Besluit Rodney (8 dec):** stem A (de huidige MiniMax-stem) ook voor de lange video's. Bijna gratis (≈ $1 per video), en het probleem van de oude lange video's zat in de opening, niet in de stem. Een ingehuurde verteller (≈ $15–40, één proefvideo) komt pas als de cijfers erom vragen: goede opening maar klachten over de stem, of massaal afhaken halverwege. Het advies hieronder is het oorspronkelijke advies, ter informatie.
+
 1. **Shorts:** houd de huidige stem (besluit 8 dec). Daar werkt hij, en één ding tegelijk testen.
 2. **Lange video's:** dit is een nieuw format zonder vaste stem, dus hier mag een andere stem zonder dat de Shorts-test verstoord raakt.
    - **Beste keuze als het budget het toelaat: een ingehuurde Engelstalige verteller (G)** voor de eerste 4 video's. Dat kost ≈ $15–40 per video, of meer voor een professional. Alle grote kanalen werken zo, en het is de duidelijkste manier om je te onderscheiden van de AI-kopieerkanalen. Kies via 2–3 proefopnames van een stukje script (veel vertellers doen dat gratis).
