@@ -36,7 +36,7 @@ This tiny dot is Earth: the Pale Blue Dot. Voyager 1 took this photo on 14 Febru
 
 "Look again at that dot. That's here. That's home. That's us." – Carl Sagan
 
-Footage: NASA/JPL-Caltech (PIA23645 "Pale Blue Dot Revisited", PIA00452, PIA00451 Family Portrait, PIA00013 Earth and Moon) · NASA Deep Space Network (PIA23682) · Voyager animations: NASA's Scientific Visualization Studio (SVS 15120).
+Footage: NASA/JPL-Caltech (PIA23645 "Pale Blue Dot Revisited", PIA00452, PIA00451 Family Portrait) · NASA Apollo 17 (AS17-148-22727 "Blue Marble") · NASA Deep Space Network (PIA23682) · Voyager animations: NASA's Scientific Visualization Studio (SVS 15120).
 Voice: AI voice.
 
 #space #voyager1 #palebluedot #nasa #carlsagan #earth #shorts
