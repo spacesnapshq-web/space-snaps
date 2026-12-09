@@ -27,3 +27,23 @@ Formula: original (Short 12–23). Replaces the paused Short 27 (Voyager 1); reu
 - Frames taken at 04:48 GMT, "just 34 minutes before Voyager 1 powered off its cameras forever" (JPL, Pale Blue Dot Revisited, 2020).
 - 18 Nov 2026: Voyager 1 is the first human-made object one light-day (~16.1 billion miles) from Earth (NASA). Science data silent since 14 Nov, but the carrier signal still arrives: "its signal" is correct.
 - "Look again at that dot. That's here. That's home. That's us." — Carl Sagan, Pale Blue Dot (1994); voice uses a short paraphrase.
+
+## Upload
+**Title:** This Tiny Dot Is Earth 🌍 #shorts
+
+**Description:**
+This tiny dot is Earth: the Pale Blue Dot. Voyager 1 took this photo on 14 February 1990, about 4 billion miles from home, at Carl Sagan's request. Earth is smaller than a single pixel, and the beam around it is sunlight scattered inside the camera. Just 34 minutes later, Voyager 1's cameras were switched off forever. And Voyager is still flying: on 18 November 2026 it became the first spacecraft to reach one light-day from Earth, so its signal now takes a full day to reach us.
+
+"Look again at that dot. That's here. That's home. That's us." – Carl Sagan
+
+Footage: NASA/JPL-Caltech (PIA23645 "Pale Blue Dot Revisited", PIA00452, PIA00451 Family Portrait, PIA00013 Earth and Moon) · NASA Deep Space Network (PIA23682) · Voyager animations: NASA's Scientific Visualization Studio (SVS 15120).
+Voice: AI voice.
+
+#space #voyager1 #palebluedot #nasa #carlsagan #earth #shorts
+
+**Pinned comment:** Every person you have ever known is somewhere in that pixel. 🌍
+
+## Build notes
+- Original formula (Short 31 build.py) + new "pz" mode (exact PIL zoom on the Earth pixel; ffmpeg's scale+crop drifted at big zooms).
+- Voice: original recipe, pauses 0.15 s inside / 0.30 s between sentences, 0.45 s before "That's us" (v1 in proef/).
+- 44.8 s, −19.7 LUFS. Phone version: 1080p, 30 fps, CRF 21.
