@@ -3,7 +3,7 @@
 Formula: original (Short 12–23). Replaces the paused Short 27 (Voyager 1); reuses its clips.
 
 ## Voice text (MiniMax speech-2.8-hd, English_ManWithDeepVoice; outro spliced in; pauses 0.15 s inside / 0.30 s between sentences)
-<#0.5#>This tiny dot is Earth.<#0.4#> Voyager 1 took this photo in 1990,<#0.3#> about four billion miles from home.<#0.4#> Earth is smaller than a single pixel.<#0.4#> That beam of light is sunlight,<#0.3#> scattered inside the camera.<#0.4#> Carl Sagan asked NASA to turn the camera around,<#0.3#> one last time.<#0.4#> Thirty-four minutes later,<#0.3#> Voyager's cameras were switched off forever.<#0.4#> Everyone you have ever known lived on that dot.<#0.4#> And Voyager is still flying.<#0.4#> Last month,<#0.3#> it became the first spacecraft to reach one light-day from Earth.<#0.4#> Its signal now takes a full day to reach us.<#0.4#> Look again at that dot.<#0.3#> That's us.
+<#0.5#>This tiny dot is Earth.<#0.4#> Voyager 1 took this photo in 1990,<#0.3#> about four billion miles from home.<#0.4#> Earth is smaller than a single pixel.<#0.4#> That beam of light is sunlight,<#0.3#> scattered inside the camera.<#0.4#> Carl Sagan asked NASA to turn the camera around for one last look.<#0.4#> Thirty-four minutes later,<#0.3#> Voyager's cameras were switched off forever.<#0.4#> Everyone you have ever known lived on that dot.<#0.4#> And Voyager is still flying.<#0.4#> Last month,<#0.3#> it became the first spacecraft to reach one light-day from Earth.<#0.4#> Its signal now takes a full day to reach us.<#0.4#> Look again at that dot.<#0.3#> That's us.
 
 ## Shot plan
 | Line | Shot | Label |
@@ -12,7 +12,7 @@ Formula: original (Short 12–23). Replaces the paused Short 27 (Voyager 1); reu
 | Voyager 1, 1990, 4 billion miles | SVS 15120 orbit-exit animation | ANIMATION · NASA |
 | Smaller than a pixel | PIA23645 deep zoom on the dot | REAL PHOTO · NASA/JPL |
 | Beam = scattered sunlight | PIA23645 wide (the rays) | REAL PHOTO · NASA/JPL |
-| Sagan asked, one last time | PIA00451 Family Portrait mosaic, pan | REAL PHOTOS · NASA/JPL VOYAGER 1 |
+| Sagan asked, one last look | PIA00451 Family Portrait mosaic, pan | REAL PHOTOS · NASA/JPL VOYAGER 1 |
 | 34 minutes later, cameras off | PIA00453 (the six planets) | REAL PHOTOS · NASA/JPL |
 | Everyone you know | PIA00452 original 1990 frame | REAL PHOTO · NASA/JPL · 1990 |
 | Still flying | SVS 15120 Voyager beauty shot | ANIMATION · NASA |
