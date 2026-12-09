@@ -24,6 +24,8 @@ Rodney praat Nederlands; schrijf je eindverslag in het Nederlands. Alle video-in
    16-black-holes-collide, 17-olympus-mons, 18-titan-huygens, 19-space-body, 20-dart-asteroid, 21-closest-sun, 22-spacewalk, 23-apollo-17,
    daarna 26-perseverance-landing en hogere nummers zodra ze af zijn (map met `build.py`, voice-bestand en sectie "Instagram caption"; kijk ook op `claude/*`-branches).
    **Sla 24-artemis-2 en 25-space-toilet over** (Fish Audio-stem, Rodney 7 dec: "alles met Fish Audio mag je negeren").
+   **Sla 17-olympus-mons over**: bevat een zelfgetekende vergelijking (clips/compare.png), in strijd met KANAALPLAN §3 regel 6 (6 dec).
+   Controleer elke Short uit de voorraad op §3 (eigen tekeningen, AI, Fish-stem) voordat je hem plaatst; twijfel = overslaan en in de log zetten.
    Wat al geplaatst is staat in `channel/instagram-log.md` (en controleer op Instagram zelf).
 2. **Is de voorraad op, maak dan een nieuwe Short** (§4).
 
@@ -47,10 +49,15 @@ Rodney praat Nederlands; schrijf je eindverslag in het Nederlands. Alle video-in
 ## 5. Openbare link (Instagram haalt de video zelf op)
 - Branch **`reels`** in de repo bevat alleen de video die nu geplaatst wordt. Gewone commits, **nooit force-push, nooit branches verwijderen** (mag niet in deze omgeving):
   ```
-  git fetch origin reels && git checkout -B reels origin/reels   # bestaat hij nog niet: git checkout --orphan reels && git rm -rfq --cached .
-  git rm -q --ignore-unmatch 'reels/*' ; mkdir -p reels ; cp <video> reels/ ; git add reels/<video> ; git commit -m "reels: <video>" ; git push -u origin reels
+  W=<scratchpad>/wt-reels; rm -rf $W; git worktree prune
+  git fetch origin +refs/heads/reels:refs/remotes/origin/reels      # expliciete refspec! 'git fetch origin reels' maakt in een verse clone GEEN origin/reels
+  git worktree add -B reels $W origin/reels || exit 1               # mislukt dit: STOP (anders commit je op main)
+  cd $W && git rm -q --ignore-unmatch 'reels/*' ; mkdir -p reels ; cp <video> reels/ ; git add reels/<video> ; git commit -m "reels: <video>"
+  git ls-tree -r --name-only HEAD     # moet precies één bestand tonen: reels/<video>
+  git push origin reels
   ```
-  (Werk hiervoor in een aparte worktree of schone checkout, zodat de bestanden van main niet in `reels` belanden.)
+  Werk altijd in de aparte worktree en stop bij elke fout (`set -e`), zodat er nooit een video op main belandt.
+  (Les 9 dec: zonder expliciete refspec mislukte de worktree, belandde de commit op lokale main; niet gepusht, teruggedraaid.)
 - Link: `https://raw.githubusercontent.com/spacesnapshq-web/space-snaps/reels/reels/<video>` – wacht tot `curl -r 0-99` HTTP 206 geeft. Gebruik per video een unieke bestandsnaam (cache).
 
 ## 6. Plaatsen
