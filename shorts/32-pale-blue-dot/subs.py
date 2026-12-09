@@ -13,21 +13,21 @@ BIG = [  # (voice start, voice end, final text, count-to, unit, small line under
     (S(2), E(3), "4 BILLION MILES", None, None, "VOYAGER 1 · 14 FEB 1990"),
     (S(4), E(4), "0.12 PIXEL", None, None, "THAT'S HOW BIG EARTH IS"),
     (S(5), E(7), "A SUNBEAM", None, None, "SCATTERED IN THE CAMERA"),
-    (S(8), E(10), "ONE LAST LOOK", None, None, "CARL SAGAN'S IDEA"),
-    (S(11), E(12), "34 MINUTES", None, None, "THEN THE CAMERAS WENT DARK"),
-    (S(13), E(15), "EVERYONE", None, None, "WHO EVER LIVED"),
-    (S(16), E(19), "1 LIGHT-DAY", None, None, "18 NOV 2026 · A FIRST"),
-    (S(20), E(21), "24 HOURS", None, None, "FOR ITS SIGNAL TO ARRIVE"),
-    (S(22), E(23), "THAT'S US", None, None, "LOOK AGAIN"),
+    (S(8), E(8), "ONE LAST LOOK", None, None, "CARL SAGAN'S IDEA"),
+    (S(9), E(10), "34 MINUTES", None, None, "THEN THE CAMERAS WENT DARK"),
+    (S(11), E(11), "EVERYONE", None, None, "WHO EVER LIVED"),
+    (S(12), E(15), "1 LIGHT-DAY", None, None, "18 NOV 2026 · A FIRST"),
+    (S(16), E(16), "24 HOURS", None, None, "FOR ITS SIGNAL TO ARRIVE"),
+    (S(17), E(18), "THAT'S US", None, None, "LOOK AGAIN"),
 ]
 ACC = "&H00D7FF&"   # yellow (BGR), house style
 LEAD = 0.7
 def C(i): return round(segs[i][0] + LEAD - 0.25, 2)   # shot cut times (same as build.py)
 TAG = None
 PBD = "REAL PHOTO · NASA/JPL VOYAGER 1 · 1990"; ANIM = "ANIMATION · NASA"
-TAGS2 = [(PBD, 0.0, C(2)), (ANIM, C(2), C(4)), (PBD, C(4), C(8)), ("REAL PHOTOS · VOYAGER 1 FAMILY PORTRAIT · 1990", C(8), C(11)),
-         ("REAL PHOTO · ORIGINAL 1990 VERSION", C(11), C(13)), ("REAL PHOTO · VOYAGER 1 · EARTH AND MOON 1977", C(13), C(16)),
-         (ANIM, C(16), C(17)), ("REAL PHOTO · NASA DEEP SPACE NETWORK", C(17), C(20)), (ANIM, C(20), C(22)), (PBD, C(22), C(24) + 4.5)]
+TAGS2 = [(PBD, 0.0, C(2)), (ANIM, C(2), C(4)), (PBD, C(4), C(8)), ("REAL PHOTOS · VOYAGER 1 FAMILY PORTRAIT · 1990", C(8), C(9)),
+         ("REAL PHOTO · ORIGINAL 1990 VERSION", C(9), C(11)), ("REAL PHOTO · VOYAGER 1 · EARTH AND MOON 1977", C(11), C(12)),
+         (ANIM, C(12), C(13)), ("REAL PHOTO · NASA DEEP SPACE NETWORK", C(13), C(16)), (ANIM, C(16), C(17)), (PBD, C(17), C(19) + 4.5)]
 
 def ts(t):
     t = max(t, 0); h = int(t // 3600); m = int(t % 3600 // 60); s = t % 60

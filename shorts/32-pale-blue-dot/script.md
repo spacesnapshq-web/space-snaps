@@ -47,3 +47,7 @@ Voice: AI voice.
 - Original formula (Short 31 build.py) + new "pz" mode (exact PIL zoom on the Earth pixel; ffmpeg's scale+crop drifted at big zooms).
 - Voice: original recipe, pauses 0.15 s inside / 0.30 s between sentences, 0.45 s before "That's us" (v1 in proef/).
 - 44.8 s, −19.7 LUFS. Phone version: 1080p, 30 fps, CRF 21.
+
+## Build v3 (9 dec)
+- Hakkelige stukken opgelost: de zinnen "…turn the camera around for one last look", "Everyone you have ever known lived on that dot" en "Its signal now takes a full day to reach us" opnieuw los ingesproken (zonder pauzetags, ~$0,015) en ingeplakt. Geen knippen meer midden in een zin.
+- 43,6 s, −19,6 LUFS.

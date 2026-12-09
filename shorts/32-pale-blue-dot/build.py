@@ -23,19 +23,19 @@ def run(cmd):
 
 # still: (seg, src, "crop", cx0, cx1, cy, z0, z1)   video: (seg, src, "vid", source start, cx, cy, z0, z1)
 SHOTS = [
-    (0,  "pbd",    "pz",   DX, DX, DY, 1.00, 3.00),     # hook: this tiny dot is Earth (push in)
-    (2,  "orbit",  "vid",  10.0, .42, .50, 1.00, 1.05), # 1990, 4 billion miles (NASA animation of the path)
-    (4,  "pbd",    "pz",   DX, DX, DY, 6.00, 14.0),     # smaller than a pixel (deep zoom)
-    (5,  "pbd",    "crop", .52, .56, .50, 1.00, 1.08),  # the beam = scattered sunlight (wide)
-    (8,  "family", "crop", .15, .45, .45, 1.00, 1.00),  # Sagan: turn the camera around (Family Portrait pan)
-    (11, "orig",   "crop", .50, .50, .50, 1.00, 1.08),  # 34 minutes later (original 1990 frame)
-    (13, "earthmoon", "pz", .50, .50, .85, 2.00, 2.30), # everyone you know (Earth and Moon, Voyager 1, 1977)
-    (16, "record", "vid",  0.0, .55, .50, 1.00, 1.06),  # still flying (animation)
-    (17, "dsn",    "crop", .42, .45, .50, 1.00, 1.08),  # one light-day (Deep Space Network dish)
-    (20, "far",    "vid",  6.0, .50, .50, 1.00, 1.06),  # signal takes a day (animation, tiny probe)
-    (22, "pbd",    "pz",   DX, DX, DY, 1.20, 4.00),     # look again at that dot
+    ( 0,  "pbd",    "pz",   DX, DX, DY, 1.00, 3.00),     # hook: this tiny dot is Earth (push in)
+    ( 2,  "orbit",  "vid",  10.0, .42, .50, 1.00, 1.05), # 1990, 4 billion miles (NASA animation of the path)
+    ( 4,  "pbd",    "pz",   DX, DX, DY, 6.00, 14.0),     # smaller than a pixel (deep zoom)
+    ( 5,  "pbd",    "crop", .52, .56, .50, 1.00, 1.08),  # the beam = scattered sunlight (wide)
+    ( 8,  "family", "crop", .15, .45, .45, 1.00, 1.00),  # Sagan: turn the camera around (Family Portrait pan)
+    ( 9, "orig",   "crop", .50, .50, .50, 1.00, 1.08),  # 34 minutes later (original 1990 frame)
+    (11, "earthmoon", "pz", .50, .50, .85, 2.00, 2.30), # everyone you know (Earth and Moon, Voyager 1, 1977)
+    (12, "record", "vid",  0.0, .55, .50, 1.00, 1.06),  # still flying (animation)
+    (13, "dsn",    "crop", .42, .45, .50, 1.00, 1.08),  # one light-day (Deep Space Network dish)
+    (16, "far",    "vid",  6.0, .50, .50, 1.00, 1.06),  # signal takes a day (animation, tiny probe)
+    (17, "pbd",    "pz",   DX, DX, DY, 1.20, 4.00),     # look again at that dot
 ]
-V = [0.0] + [CUT(s[0]) for s in SHOTS[1:]] + [CUT(24)]
+V = [0.0] + [CUT(s[0]) for s in SHOTS[1:]] + [CUT(19)]
 END = round(segs[-1][1] + LEAD + 0.6, 2)
 
 def still(out, src, cx0, cx1, cy, z0, z1, D, mode="crop"):
