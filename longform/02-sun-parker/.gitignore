@@ -1,0 +1,12 @@
+clips/*
+*.m4v
+music.wav
+subs.ass
+video_raw.mp4
+shots/
+space-snaps-long-02*.mp4
+shots_preview/
+*.wav
+__pycache__/
+words.json
+timeline.json

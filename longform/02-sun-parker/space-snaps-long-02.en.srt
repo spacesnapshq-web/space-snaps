@@ -1,0 +1,511 @@
+1
+00:00:00,500 --> 00:00:04,580
+These are the closest pictures of the Sun ever taken.
+
+2
+00:00:05,120 --> 00:00:10,540
+A spacecraft flew straight through its atmosphere, at 430,000 miles per hour.
+
+3
+00:00:10,900 --> 00:00:14,120
+And for days, nobody knew if it had survived.
+
+4
+00:00:18,440 --> 00:00:20,220
+Its name is Parker.
+
+5
+00:00:20,700 --> 00:00:25,240
+It was built to answer a question that has bugged scientists for more than 80 years.
+
+6
+00:00:25,840 --> 00:00:28,960
+Why is the outside of the Sun hotter than the inside?
+
+7
+00:00:28,760 --> 00:00:34,560
+By the end of this video, you'll see exactly what Parker saw on its closest pass ever
+
+8
+00:00:34,360 --> 00:00:36,720
+and what it found when it got there.
+
+9
+00:00:37,040 --> 00:00:40,120
+But first, you need to know what it was flying into.
+
+10
+00:00:42,220 --> 00:00:45,800
+This is real footage from NASA's Solar Dynamics Observatory.
+
+11
+00:00:46,580 --> 00:00:50,400
+One thing to know, these colors are not what your eyes would see.
+
+12
+00:00:50,760 --> 00:00:54,160
+This spacecraft films light that is invisible to us,
+
+13
+00:00:54,120 --> 00:00:57,120
+and scientists give each kind of light its own color.
+
+14
+00:00:57,520 --> 00:01:01,780
+Our star is big in a way that's hard to picture.
+
+15
+00:01:02,200 --> 00:01:06,600
+You could fit about 1.3 million Earths inside it.
+
+16
+00:01:06,640 --> 00:01:10,560
+It holds 99.8% of all the mass in the solar system.
+
+17
+00:01:10,960 --> 00:01:14,040
+Every planet, every moon, every asteroid.
+
+18
+00:01:14,600 --> 00:01:16,340
+Together, they're just the crumbs.
+
+19
+00:01:17,120 --> 00:01:21,520
+If the Sun were as tall as a front door, Earth would be the size of a coin.
+
+20
+00:01:21,840 --> 00:01:25,380
+And that coin would be about two football fields away.
+
+21
+00:01:26,020 --> 00:01:29,640
+At its core, it's about 27 million degrees Fahrenheit.
+
+22
+00:01:30,160 --> 00:01:35,100
+Every second, it turns about 4 million tons of itself into pure energy.
+
+23
+00:01:35,540 --> 00:01:39,860
+That's like 10 Empire State buildings disappearing every second.
+
+24
+00:01:40,240 --> 00:01:44,120
+And the light from all that energy reaches your face in about 8 minutes.
+
+25
+00:01:44,960 --> 00:01:48,020
+The surface is around 10,000 degrees Fahrenheit.
+
+26
+00:01:48,520 --> 00:01:50,500
+Hot, but not strange.
+
+27
+00:01:51,040 --> 00:01:53,580
+The strange part is what's above it.
+
+28
+00:01:55,520 --> 00:02:00,280
+Above the surface sits the Sun's atmosphere, the corona.
+
+29
+00:02:00,880 --> 00:02:02,880
+Normally, the glare hides it.
+
+30
+00:02:03,120 --> 00:02:06,500
+You can only see it with your own eyes during a total eclipse,
+
+31
+00:02:06,660 --> 00:02:10,060
+like this one filmed from a NASA jet in 2026.
+
+32
+00:02:10,620 --> 00:02:13,880
+And the corona is not 10,000 degrees.
+
+33
+00:02:14,500 --> 00:02:15,720
+It's more than a million.
+
+34
+00:02:16,260 --> 00:02:21,000
+It's like walking away from a campfire and getting hotter with every step.
+
+35
+00:02:21,700 --> 00:02:26,960
+In 1958, a young physicist named Eugene Parker had an idea.
+
+36
+00:02:27,440 --> 00:02:30,800
+If the corona is that hot, he said, it can't sit still.
+
+37
+00:02:31,260 --> 00:02:33,280
+It must be boiling off into space.
+
+38
+00:02:33,760 --> 00:02:34,720
+All the time.
+
+39
+00:02:35,140 --> 00:02:36,260
+In every direction.
+
+40
+00:02:36,820 --> 00:02:37,520
+A wind.
+
+41
+00:02:38,060 --> 00:02:39,120
+A solar wind.
+
+42
+00:02:39,540 --> 00:02:41,140
+The experts hated it.
+
+43
+00:02:41,460 --> 00:02:43,560
+The reviewers rejected his paper.
+
+44
+00:02:44,020 --> 00:02:45,800
+One of them called it nonsense.
+
+45
+00:02:46,440 --> 00:02:49,680
+But the journal's editor couldn't find a single mistake in the math.
+
+46
+00:02:49,480 --> 00:02:51,860
+So he published it anyway.
+
+47
+00:02:52,380 --> 00:02:56,660
+Four years later, a NASA spacecraft on its way to Venus measured that wind.
+
+48
+00:02:57,240 --> 00:02:58,620
+Parker was right.
+
+49
+00:02:59,460 --> 00:03:02,860
+That wind is still blowing right now.
+
+50
+00:03:03,200 --> 00:03:06,360
+It rushes past Earth at about a million miles per hour.
+
+51
+00:03:06,720 --> 00:03:10,880
+The only reason it doesn't strip away our air is Earth's magnetic field.
+
+52
+00:03:11,220 --> 00:03:12,980
+We don't just orbit a star.
+
+53
+00:03:13,420 --> 00:03:15,560
+We live inside its atmosphere.
+
+54
+00:03:16,020 --> 00:03:20,740
+But why the corona is so hot in the first place was still a mystery.
+
+55
+00:03:21,180 --> 00:03:24,440
+To find out, someone would have to fly into it.
+
+56
+00:03:25,080 --> 00:03:28,900
+In 2017, NASA named that spacecraft after him.
+
+57
+00:03:29,200 --> 00:03:33,140
+It was the first time NASA had named a mission after a living person.
+
+58
+00:03:33,580 --> 00:03:39,800
+On August 12, 2018, Eugene Parker, 91 years old, watched it launch.
+
+59
+00:03:41,740 --> 00:03:45,040
+Getting close to the Sun is surprisingly hard.
+
+60
+00:03:45,680 --> 00:03:51,300
+Earth races around it at 67,000 miles per hour, and everything we launch keeps that speed.
+
+61
+00:03:51,780 --> 00:03:54,860
+To fall inward, you have to get rid of almost all of it.
+
+62
+00:03:55,080 --> 00:03:57,280
+So Parker used Venus as a brake.
+
+63
+00:03:57,980 --> 00:03:58,840
+Seven times.
+
+64
+00:03:59,880 --> 00:04:01,600
+And it carries a shield.
+
+65
+00:04:02,240 --> 00:04:04,100
+Four and a half inches of carbon foam.
+
+66
+00:04:04,540 --> 00:04:07,720
+On the front, almost 2,500 degrees Fahrenheit.
+
+67
+00:04:07,520 --> 00:04:10,080
+Behind it, about 85.
+
+68
+00:04:10,840 --> 00:04:13,460
+Room temperature, a few inches from a furnace.
+
+69
+00:04:14,540 --> 00:04:16,440
+Why go to all this trouble?
+
+70
+00:04:16,920 --> 00:04:19,460
+Because the Sun doesn't just shine.
+
+71
+00:04:19,840 --> 00:04:21,080
+It throws things.
+
+72
+00:04:21,600 --> 00:04:24,580
+This is one of the strongest flares in years.
+
+73
+00:04:25,160 --> 00:04:27,600
+filmed by NASA in May 2024.
+
+74
+00:04:28,200 --> 00:04:33,060
+A big flare releases as much energy as millions of hydrogen bombs in a few minutes.
+
+75
+00:04:33,740 --> 00:04:38,400
+Sometimes, the Sun also hurls a cloud of billions of tons of gas into space.
+
+76
+00:04:38,940 --> 00:04:41,480
+If that cloud hits Earth, we get a storm.
+
+77
+00:04:42,400 --> 00:04:46,500
+In 1859, the biggest one ever recorded hit our planet.
+
+78
+00:04:47,080 --> 00:04:49,000
+Telegraph wires threw sparks.
+
+79
+00:04:49,640 --> 00:04:51,600
+Some operators got electric shocks.
+
+80
+00:04:52,040 --> 00:04:55,160
+The northern lights were seen as far south as the Caribbean.
+
+81
+00:04:55,680 --> 00:04:59,660
+In 2024 and 2025, huge storms,
+
+82
+00:04:59,460 --> 00:05:02,160
+the strongest in more than 20 years,
+
+83
+00:05:02,420 --> 00:05:05,120
+lit up skies that almost never see an aurora.
+
+84
+00:05:05,620 --> 00:05:12,200
+If a storm like the one in 1859 hit today, it could knock out satellites, GPS, and power grids.
+
+85
+00:05:12,700 --> 00:05:18,060
+That's why NASA's Solar Dynamics Observatory takes a picture of the Sun every 12 seconds
+
+86
+00:05:17,860 --> 00:05:20,140
+and has done so since 2010.
+
+87
+00:05:21,040 --> 00:05:24,160
+But watching from far away only tells you so much.
+
+88
+00:05:23,960 --> 00:05:30,940
+On April 28, 2021, Parker crossed a line no spacecraft had ever crossed.
+
+89
+00:05:31,300 --> 00:05:35,580
+It flew into the corona itself and stayed there for five hours.
+
+90
+00:05:36,000 --> 00:05:39,760
+For the first time in history, a spacecraft had touched our star
+
+91
+00:05:39,560 --> 00:05:43,360
+And it found something nobody expected.
+
+92
+00:05:43,740 --> 00:05:48,580
+The magnetic field in the solar wind kept snapping back on itself like a whip.
+
+93
+00:05:49,020 --> 00:05:50,720
+Again and again.
+
+94
+00:05:51,320 --> 00:05:53,060
+Scientists call them switchbacks.
+
+95
+00:05:52,860 --> 00:05:56,880
+Later passes traced some of them all the way down to the surface.
+
+96
+00:05:57,900 --> 00:06:00,760
+But Parker still wasn't as close as it would get.
+
+97
+00:06:03,040 --> 00:06:06,260
+Then came Christmas Eve, 2024.
+
+98
+00:06:07,420 --> 00:06:11,120
+Parker dove to just 3.8 million miles above the surface.
+
+99
+00:06:11,580 --> 00:06:12,900
+That might sound far.
+
+100
+00:06:13,360 --> 00:06:17,800
+But picture the distance between Earth and the Sun as one football field.
+
+101
+00:06:18,340 --> 00:06:21,040
+Parker would be just four yards from the end zone.
+
+102
+00:06:20,840 --> 00:06:24,900
+It was moving at 430,000 miles per hour.
+
+103
+00:06:25,360 --> 00:06:29,100
+Fast enough to get from Philadelphia to Washington, D.C. in one second.
+
+104
+00:06:29,700 --> 00:06:32,240
+Nothing humans have built has ever moved faster.
+
+105
+00:06:33,260 --> 00:06:35,780
+During the pass, there was no contact.
+
+106
+00:06:36,400 --> 00:06:38,600
+Mission control could only wait.
+
+107
+00:06:39,040 --> 00:06:42,800
+Just before midnight on December 26, a signal arrived.
+
+108
+00:06:43,580 --> 00:06:44,480
+Parker was alive.
+
+109
+00:06:46,120 --> 00:06:48,100
+And this is what it saw.
+
+110
+00:06:52,520 --> 00:06:54,460
+Parker can't look straight at our star.
+
+111
+00:06:54,260 --> 00:06:58,140
+Its camera looks sideways past the edge of its shield.
+
+112
+00:06:58,640 --> 00:07:03,160
+What you're seeing is the solar wind streaming past from inside the corona.
+
+113
+00:07:03,580 --> 00:07:07,320
+Those bright clouds are eruptions from the solar surface.
+
+114
+00:07:07,780 --> 00:07:12,660
+For the first time, a camera this close caught several of them crashing into each other,
+
+115
+00:07:12,800 --> 00:07:14,660
+piling up on top of one another.
+
+116
+00:07:15,040 --> 00:07:20,360
+The images also show the boundary where the Sun's magnetic field flips from north to south.
+
+117
+00:07:21,220 --> 00:07:23,840
+So, did Parker solve the mystery?
+
+118
+00:07:23,640 --> 00:07:27,740
+Not completely, but it found the best clue yet.
+
+119
+00:07:28,380 --> 00:07:31,740
+Those switchback waves, rippling along the magnetic field,
+
+120
+00:07:32,000 --> 00:07:36,720
+seem to carry enough energy to heat up the solar wind and push it out into space.
+
+121
+00:07:37,300 --> 00:07:42,780
+Why the corona itself is so much hotter than the surface, scientists are still arguing about.
+
+122
+00:07:43,240 --> 00:07:46,220
+Parker is still collecting the data to settle it.
+
+123
+00:07:48,180 --> 00:07:52,060
+Eugene Parker died in 2022 at the age of 94.
+
+124
+00:07:51,860 --> 00:07:57,680
+He lived to see the spacecraft with his name fly into the corona he wrote about in 1958.
+
+125
+00:07:58,800 --> 00:08:02,720
+Parker is still out there, diving past the Sun about every three months.
+
+126
+00:08:03,280 --> 00:08:08,920
+And in 2025, Europe's Solar Orbiter gave us the first ever look at the Sun's south pole.
+
+127
+00:08:09,780 --> 00:08:14,860
+Next time, a spacecraft that ended its mission by diving into Saturn, on purpose.
+
+128
+00:08:15,580 --> 00:08:16,100
+Cassini.
