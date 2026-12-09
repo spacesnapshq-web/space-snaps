@@ -7,7 +7,7 @@ import subprocess, os, sys, json
 W = os.path.dirname(os.path.abspath(__file__)); os.chdir(W)
 C = f"{W}/clips"
 MP3 = sys.argv[1]
-SRC = {"pbd": f"{C}/PIA23645.jpg", "orig": f"{C}/PIA00452.jpg", "family": f"{C}/PIA00451.jpg", "earthmoon": f"{C}/PIA00013.jpg",
+SRC = {"pbd": f"{C}/PIA23645.jpg", "orig": f"{C}/PIA00452.jpg", "family": f"{C}/PIA00451.jpg", "earthmoon": f"{C}/PIA00013.jpg", "bluemarble": f"{C}/bluemarble_916.jpg",
        "dsn": f"{C}/PIA23682.jpg", "orbit": f"{C}/15120_VoyagerLightDay_02_Orbit_Exit_1080.mp4",
        "far": f"{C}/15120_VoyagerBeauty_S01_1080.mp4", "record": f"{C}/15120_VoyagerBeauty_S03_1080.mp4"}
 DX, DY = 0.5946, 0.5196   # the Earth pixel in PIA23645
@@ -29,7 +29,7 @@ SHOTS = [
     ( 5,  "pbd",    "crop", .52, .56, .50, 1.00, 1.08),  # the beam = scattered sunlight (wide)
     ( 8,  "family", "crop", .15, .45, .45, 1.00, 1.00),  # Sagan: turn the camera around (Family Portrait pan)
     ( 9, "orig",   "crop", .50, .50, .50, 1.00, 1.08),  # 34 minutes later (original 1990 frame)
-    (11, "earthmoon", "pz", .50, .50, .85, 2.00, 2.30), # everyone you know (Earth and Moon, Voyager 1, 1977)
+    (11, "bluemarble", "pz", .50, .483, .483, 1.20, 1.38), # everyone you know (Blue Marble, Apollo 17, 1972)
     (12, "record", "vid",  0.0, .55, .50, 1.00, 1.06),  # still flying (animation)
     (13, "dsn",    "crop", .42, .45, .50, 1.00, 1.08),  # one light-day (Deep Space Network dish)
     (16, "far",    "vid",  6.0, .50, .50, 1.00, 1.06),  # signal takes a day (animation, tiny probe)

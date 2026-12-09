@@ -51,3 +51,4 @@ Voice: AI voice.
 ## Build v3 (9 dec)
 - Hakkelige stukken opgelost: de zinnen "…turn the camera around for one last look", "Everyone you have ever known lived on that dot" en "Its signal now takes a full day to reach us" opnieuw los ingesproken (zonder pauzetags, ~$0,015) en ingeplakt. Geen knippen meer midden in een zin.
 - 43,6 s, −19,6 LUFS.
+- v4: Voyager Aarde+Maan (PIA00013, vaag) vervangen door de scherpe Blue Marble-foto van Apollo 17 (AS17-148-22727, NASA, publiek domein).

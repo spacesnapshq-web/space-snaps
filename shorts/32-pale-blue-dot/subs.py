@@ -26,7 +26,7 @@ def C(i): return round(segs[i][0] + LEAD - 0.25, 2)   # shot cut times (same as 
 TAG = None
 PBD = "REAL PHOTO · NASA/JPL VOYAGER 1 · 1990"; ANIM = "ANIMATION · NASA"
 TAGS2 = [(PBD, 0.0, C(2)), (ANIM, C(2), C(4)), (PBD, C(4), C(8)), ("REAL PHOTOS · VOYAGER 1 FAMILY PORTRAIT · 1990", C(8), C(9)),
-         ("REAL PHOTO · ORIGINAL 1990 VERSION", C(9), C(11)), ("REAL PHOTO · VOYAGER 1 · EARTH AND MOON 1977", C(11), C(12)),
+         ("REAL PHOTO · ORIGINAL 1990 VERSION", C(9), C(11)), ("REAL PHOTO · NASA APOLLO 17 · 1972", C(11), C(12)),
          (ANIM, C(12), C(13)), ("REAL PHOTO · NASA DEEP SPACE NETWORK", C(13), C(16)), (ANIM, C(16), C(17)), (PBD, C(17), C(19) + 4.5)]
 
 def ts(t):
