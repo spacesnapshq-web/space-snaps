@@ -1,7 +1,9 @@
 # YouTube upload – long video 2 (Sun / Parker)
 
-**File:** `space-snaps-long-02.mp4` (1920×1080, 8:32, -14 LUFS) · **Captions:** `space-snaps-long-02.en.srt` (upload as English captions)
-**Thumbnail:** see `thumb-a.png` / `thumb-b.png` (A/B test via "Test & compare" if available)
+**Status:** approved by Rodney on 10 Dec 2026 (video + thumbnail B).
+
+**File:** `space-snaps-long-02-upload.mp4` (1920×1080, 8:32, -14 LUFS, ~6 Mbit/s; the master `space-snaps-long-02.mp4` stays on disk only) · **Captions:** `space-snaps-long-02.en.srt` (upload as English captions)
+**Thumbnail:** `thumb-b.png` (chosen by Rodney). `thumb-a.png` is only a second variant if you want to use YouTube's "Test & compare".
 
 ## Title
 **NASA Flew Into the Sun. These Are the Images (Real Footage)**
@@ -56,6 +58,15 @@ The part that still gets me: Eugene Parker was 31 when reviewers called his idea
 - Playlist: "Long videos – Real Space".
 
 ## Checks before upload (✋ Rodney)
-- [ ] Watch the full video once with sound
-- [ ] Choose thumbnail A or B
-- [ ] Title OK
+- [x] Video approved (10 Dec)
+- [x] Thumbnail: B
+- [x] Title: 1
+
+## Upload steps (Rodney, PLAN-LANG step 10–13)
+1. YouTube Studio → Create → Upload video → `space-snaps-long-02-upload.mp4`.
+2. Title, description (copy from above), thumbnail `thumb-b.png`.
+3. Audience: not made for kids. Altered or synthetic content: see "Settings" above.
+4. More options: category **Science & Technology** (28), language English, captions → upload `space-snaps-long-02.en.srt`.
+5. End screen: subscribe + a recent Short (playlist "Real Footage Explained" once it exists).
+6. Visibility: **Schedule** between 19:00–20:00 US Eastern (01:00–02:00 Dutch time).
+7. After publishing: post the pinned comment and pin it; for Short 21 (closest pass) set **Related video** = this video.
