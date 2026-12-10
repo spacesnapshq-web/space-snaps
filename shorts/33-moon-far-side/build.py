@@ -23,7 +23,7 @@ def run(cmd):
 
 # still: (seg, src, "crop", cx0, cx1, cy, z0, z1)   video: (seg, src, "vid", source start, cx, cy, z0, z1)
 SHOTS = [
-    ( 0,  "epic16",  "vfit", 0.6, None, 1.0, 1.00, 1.10),  # hook: the far side crossing in front of Earth (DSCOVR 2016)
+    ( 0,  "epic16",  "vfit", 0.6, None, 1.0, 1.06, 1.06),  # hook: the far side crossing in front of Earth (DSCOVR 2016)
     ( 2,  "epic15",  "vid",  8.0, .50, .50, 1.00, 1.08),   # a million miles away (DSCOVR 2015)
     ( 4,  "spin",    "vfit", 2.0, None, 1.0, 1.55, 1.65),  # spins once per orbit (NASA visualization)
     ( 5,  "near",    "fit",  .50, .50, .50, 0.88, 0.95),   # always the same face (LRO near side)
@@ -99,7 +99,7 @@ for i, (si, src, mode, a, b, c, z0, z1) in enumerate(SHOTS):
     files.append(out)
 D = round(END - V[-1], 3)   # end card: Earth and the far side, wide
 if not (os.environ.get("REUSE") and os.path.exists("send.mp4")):
-    video("send.mp4", "epic16", "vfit", 3.2, None, 1.0, 1.00, 1.05, D)
+    video("send.mp4", "epic16", "vfit", 3.2, None, 1.0, 1.03, 1.03, D)
 files.append("send.mp4")
 
 inp = []

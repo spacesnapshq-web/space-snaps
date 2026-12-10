@@ -50,3 +50,8 @@ smooth_epic.py: the Moon moves in a straight line at constant speed, so its real
 the Earth behind it cross-fades between the real frames (the spot behind the Moon is filled from the nearest real frame where it is uncovered,
 42 px margin so EPIC's colour fringes disappear). Machine interpolation (minterpolate) was rejected: it gave a double Moon.
 Used for the hook, the "fully lit" zoom (camera follows the Moon) and the end card.
+
+## Build v3 (10 Dec): Earth turns smoothly too
+Rodney: "nu doet de aarde wat de maan eerst deed". smooth_epic.py now also rotates each real frame on the globe towards the in-between moment
+(orthographic projection; centre, radius, viewing latitude and 4.72° of rotation per real frame fitted on real frame pairs, which matches
+Earth's real rotation in ~18 min) and blends the two neighbouring real frames. The slow zoom on the EPIC shots was removed (it moved in 2-pixel steps).
