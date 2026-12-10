@@ -1,13 +1,13 @@
 # Space Snaps Short 33: The Side of the Moon You Never See  (based on Short 32 build.py, original formula)
 # usage: python3 build.py voice.mp3      (REUSE=1 keeps rendered shots and only redoes the mix)
-# needs clips/: DSCOVR EPIC lunar transits (epic.gsfc.nasa.gov galleries 2015 + 2016; epic2016_slow.mp4 = the real 2016 frames
-#               held with short dissolves), NASA SVS 4709 "The Moon's Rotation", LRO near side (GSFC e001861) and far side (e001939),
+# needs clips/: DSCOVR EPIC lunar transits (epic.gsfc.nasa.gov galleries 2015 + 2016; epic2016_smooth.mp4 (smooth_epic.py) = the real 2016 frames,
+#               Moon moved smoothly between its real positions), NASA SVS 4709 "The Moon's Rotation", LRO near side (GSFC e001861) and far side (e001939),
 #               compare.png (made from those two), Apollo 8 AS08-14-2383 / AS08-12-2209 / AS08-17-2670, Artemis II art002e012632 / art002e012216
 import subprocess, os, sys, json
 W = os.path.dirname(os.path.abspath(__file__)); os.chdir(W)
 C = f"{W}/clips"
 MP3 = sys.argv[1]
-SRC = {"epic16": f"{C}/epic2016_slow.mp4", "epic15": f"{C}/epic2015.mp4", "spin": f"{C}/svs4709_orbit.mp4",
+SRC = {"epic16": f"{C}/epic2016_smooth.mp4", "epic15": f"{C}/epic2015.mp4", "spin": f"{C}/svs4709_orbit.mp4",
        "near": f"{C}/GSFC_20171208_Archive_e001861.jpg", "far": f"{C}/GSFC_20171208_Archive_e001939.jpg", "cmp": f"{C}/compare.png",
        "rise": f"{C}/as08-14-2383.jpg", "a8far": f"{C}/as08-12-2209.jpg", "craters": f"{C}/as08-17-2670.jpg",
        "cres": f"{C}/art002e012632.jpg", "sunlit": f"{C}/art002e012216.jpg"}
@@ -23,7 +23,7 @@ def run(cmd):
 
 # still: (seg, src, "crop", cx0, cx1, cy, z0, z1)   video: (seg, src, "vid", source start, cx, cy, z0, z1)
 SHOTS = [
-    ( 0,  "epic16",  "vfit", 1.5, None, 1.0, 1.00, 1.10),  # hook: the far side crossing in front of Earth (DSCOVR 2016)
+    ( 0,  "epic16",  "vfit", 0.6, None, 1.0, 1.00, 1.10),  # hook: the far side crossing in front of Earth (DSCOVR 2016)
     ( 2,  "epic15",  "vid",  8.0, .50, .50, 1.00, 1.08),   # a million miles away (DSCOVR 2015)
     ( 4,  "spin",    "vfit", 2.0, None, 1.0, 1.55, 1.65),  # spins once per orbit (NASA visualization)
     ( 5,  "near",    "fit",  .50, .50, .50, 0.88, 0.95),   # always the same face (LRO near side)
@@ -34,7 +34,7 @@ SHOTS = [
     (14,  "craters", "crop", .50, .50, .45, 1.00, 1.15),   # craters on craters (Apollo 8)
     (15,  "cres",    "fit",  .50, .50, .50, 1.30, 1.42),   # not the dark side (Artemis II)
     (16,  "sunlit",  "crop", .45, .55, .50, 1.00, 1.06),   # same sunlight (Artemis II)
-    (18,  "epic16",  "vid",  3.5, (.40, .64), .70, 1.70, 1.85),  # fully lit (zoom on the Moon, DSCOVR 2016)
+    (18,  "epic16",  "vid",  4.0, (.335, .84), .77, 1.75, 1.75),  # fully lit (zoom on the Moon, DSCOVR 2016)
 ]
 V = [0.0] + [CUT(s[0]) for s in SHOTS[1:]] + [CUT(20)]
 END = round(segs[-1][1] + LEAD + 0.6, 2)
@@ -99,7 +99,7 @@ for i, (si, src, mode, a, b, c, z0, z1) in enumerate(SHOTS):
     files.append(out)
 D = round(END - V[-1], 3)   # end card: Earth and the far side, wide
 if not (os.environ.get("REUSE") and os.path.exists("send.mp4")):
-    video("send.mp4", "epic16", "vfit", 3.0, None, 1.0, 1.00, 1.05, D)
+    video("send.mp4", "epic16", "vfit", 3.2, None, 1.0, 1.00, 1.05, D)
 files.append("send.mp4")
 
 inp = []

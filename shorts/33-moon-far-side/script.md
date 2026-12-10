@@ -43,3 +43,10 @@ Voice: AI voice.
 #space #moon #farsideofthemoon #nasa #apollo8 #astronomy #shorts
 
 Pinned comment: Did you know the far side isn't actually dark? 🌕 It gets just as much sunlight as our side.
+
+## Build v2 (10 Dec): smoother DSCOVR footage
+Rodney: "Kan je die beelden in het begin niet vloeiender maken". EPIC only took one image every ~18 min (15 real frames from epic.gsfc.nasa.gov).
+smooth_epic.py: the Moon moves in a straight line at constant speed, so its real image (frame 7) is placed at the in-between positions;
+the Earth behind it cross-fades between the real frames (the spot behind the Moon is filled from the nearest real frame where it is uncovered,
+42 px margin so EPIC's colour fringes disappear). Machine interpolation (minterpolate) was rejected: it gave a double Moon.
+Used for the hook, the "fully lit" zoom (camera follows the Moon) and the end card.
