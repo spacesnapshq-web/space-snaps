@@ -15,7 +15,7 @@ Rodney praat Nederlands; schrijf je eindverslag in het Nederlands. Alle video-in
    `git log --all -3 --format='%ci %D %s' -- channel/KANAALPLAN.md` – lees de nieuwste.
 
 ## 1. Mag ik nu plaatsen? (stoppen = geen fout, gewoon melden)
-- **Tijdvenster:** plaats alleen tussen 15 min vóór en 90 min na het slot (21:30 of 01:30 NL). Te laat (bijv. sessie uren later gestart)? **Niet plaatsen**, alleen melden. (Les 5 dec: een vertraagde post ging 3 dagen te laat online.)
+- **Tijdvenster:** plaats alleen tussen 45 min vóór en 90 min na het slot (21:30 of 01:30 NL). **Slot 01:30: plaats zodra de video klaar is (rond 01:05–01:15), niet wachten tot 01:25.** (Les 9 en 11 dec: twee keer herstartte de sessie rond 01:25 NL precies tijdens de plaatsingsopdracht, waardoor de Reel pas om 08:19 en 07:04 online kwam.) Te laat (bijv. sessie uren later gestart)? **Niet plaatsen**, alleen melden. (Les 5 dec: een vertraagde post ging 3 dagen te laat online.)
 - **Max 2 per dag, ≥ 3 uur ertussen:** haal via Windsor `get_data` (connector `instagram`, fields `timestamp, media_caption, media_permalink`, `date_preset last_3dT`) de laatste posts op. Staat er al een post van < 3 uur geleden, of al 2 in de afgelopen 20 uur: niet plaatsen.
 - **Niet dubbel:** staat de eerste zin van de caption die je wilt plaatsen al op Instagram, kies dan de volgende Short.
 
