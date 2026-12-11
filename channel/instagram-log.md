@@ -14,3 +14,6 @@ Kosten = treg-kosten van die run (budget autopilot: max $5 per kalendermaand).
 | 8 dec 2026 21:52 | 16-black-holes-collide | https://www.instagram.com/reel/Dgs537rqPEm/ | $0 | autopilot; Hanford/Livingston-luchtfoto's van LIGO-galerij (avm_image_sqls 32 en 30), stonden nog niet in script.md |
 | 9 dec 2026 08:19 | 18-titan-huygens | https://www.instagram.com/reel/DguBpyJoAba/ | $0 | autopilot; bedoeld voor 01:25, maar de sessie herstartte tijdens de plaatsingsopdracht en die werd pas 7 uur later uitgevoerd. 17-olympus-mons overgeslagen (eigen tekening, §3 regel 6) |
 | 9 dec 2026 21:26 | 19-space-body | media id 17919514023555740 (link volgt in Instagram) | $0 | autopilot |
+| 10 dec 2026 21:26 | 20-dart-asteroid | media id 18174631399473955 | $0 | autopilot. 9 dec 01:30 overgeslagen (al 2 posts in 20 uur door de late Titan-Reel) |
+| 11 dec 2026 07:04 | 21-closest-sun | https://www.instagram.com/reel/DgzCn19t9lu/ | $0 | autopilot; bedoeld voor 01:25, sessie herstartte tijdens de plaatsingsopdracht (2e keer, zelfde tijdstip) → slot 01:30 plaatst voortaan direct als de video klaar is |
+| 11 dec 2026 21:36 | 22-spacewalk | media id 18139089733707122 | $0 | autopilot; opdracht van 21:25 bleef ~11 min hangen door een herstart, kwam om 21:36 aan (Windsor blokkeerde de herhaling als dubbel) |
