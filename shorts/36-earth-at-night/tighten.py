@@ -11,8 +11,8 @@ TEXT = ["This", "is Earth at night,", "filmed from", "the space station.", "Ever
         "This thin line of light is the Nile.", "Almost everyone in Egypt lives right along this river.", "So,", "from space,",
         "the whole country looks like one glowing ribbon.", "And that green glow?", "It's an", "aurora,", "seen from above.",
         "The astronauts get a night like this 16 times a day.", "Follow Space Snaps", "for a new space", "fact every day."]
-KIND = "MCMSSSSCCSSMCSKKK"   # per gap: S sentence, C comma, M mid-phrase, K keep (outro)
-TGT = {"S": 0.30, "C": 0.20}
+KIND = "MCMSSSSCCSSTCSKKK"   # per gap: S sentence, C comma, M mid-phrase, K keep (outro)
+TGT = {"S": 0.30, "C": 0.20, "T": 0.03}   # T = tight: words that belong together ("an aurora")
 pieces, t = [], 0.0
 segs = []
 starts = [skip] + [b for a, b in gaps]; ends = [a for a, b in gaps] + [dur]
@@ -25,7 +25,7 @@ for i, (s, e) in enumerate(zip(starts, ends)):
     cur += e - s
     if i < len(KIND):
         g = gaps[i][1] - gaps[i][0]; k = KIND[i]
-        ng = g if k == "K" else (min(g, 0.18) if k == "M" else TGT[k])
+        ng = g if k == "K" else (min(g, 0.18) if k == "M" else (min(g, TGT[k]) if k == "T" else TGT[k]))
         filt.append(f"anullsrc=r=44100:cl=mono,atrim=0:{ng:.3f}[g{i}]"); cur += ng
 n = len(starts)
 chain = "".join(f"[p{i}]" + (f"[g{i}]" if i < len(KIND) else "") for i in range(n))
