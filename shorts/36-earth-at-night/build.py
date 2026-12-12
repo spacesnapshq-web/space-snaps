@@ -21,7 +21,7 @@ def run(cmd):
 SHOTS = [
     ( 0, "c2855", "vid",  6.0, .50, .30, 1.45, 1.45),   # hook: the brightest city lights
     ( 4, "c2195", "vid",  4.0, .55, .32, 1.45, 1.45),   # every light is a city (a lit-up coastline)
-    ( 5, "nile",  "vid",  0.0, .50, .50, 1.00, 1.00),   # the Nile and Cairo (2x slower, interpolated)
+    ( 5, "nile",  "vid",  0.0, .50, .50, 1.00, 1.00),   # the Nile and Cairo (3.8x slower, interpolated)
     (10, "a1948", "vid",  6.0, .50, .55, 1.20, 1.20),   # aurora from above
     (11, "c2535", "vid",  7.0, .50, .40, 1.25, 1.25),   # night after night: cities under a green glow
 ]

@@ -20,7 +20,7 @@ LEAD = 0.0
 def C(i): return round(segs[i][0] + LEAD - 0.25, 2)   # shot cut times (same as build.py)
 TAG = None
 TL = "REAL FOOTAGE · NASA ISS · TIME-LAPSE"
-TAGS2 = [(TL, 0.0, C(5)), (TL + " · SLOWED 2×", C(5), C(10)), (TL, C(10), C(12) + 4.5)]
+TAGS2 = [(TL, 0.0, C(5)), ("REAL FOOTAGE · NASA ISS · SLOWED DOWN", C(5), C(10)), (TL, C(10), C(12) + 4.5)]
 
 def ts(t):
     t = max(t, 0); h = int(t // 3600); m = int(t % 3600 // 60); s = t % 60

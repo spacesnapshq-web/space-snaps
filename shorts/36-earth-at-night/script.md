@@ -19,7 +19,7 @@ That green glow is an aurora, seen from above. The astronauts get a night like t
 
 ## Footage
 NASA JSC "Earth in 4K – Space Station Expedition 67-68 Edition" (jsc2023m000111, 2023), 4176×2784 time-lapses.
-Clips are named by their start second in that video: c2855, c2195, n2908 (Nile + Cairo, slowed 2× with motion interpolation in prerender.py), a1948 (aurora), c2535.
+Clips are named by their start second in that video: c2855, c2195, n2908 (Nile + Cairo, slowed 3.8× with motion interpolation in prerender.py, so the river is in frame when the voice names it), a1948 (aurora), c2535.
 
 ## Upload texts
 **Title:** Earth at Night, Filmed From the Space Station 🌍✨ #shorts
@@ -28,7 +28,7 @@ Clips are named by their start second in that video: c2855, c2195, n2908 (Nile +
 This is Earth at night, filmed from the International Space Station, 250 miles up. 🌍✨
 Every light is a city. The thin glowing line is the Nile: about 95% of Egypt's people live right along the river, so from space the whole country looks like one ribbon of light. The green glow is an aurora, seen from above. The station circles Earth every 90 minutes, so the crew gets about 16 nights a day.
 
-Footage: NASA Johnson Space Center, "Earth in 4K – Space Station Expedition 67-68 Edition" (time-lapse; the Nile part slowed down 2×).
+Footage: NASA Johnson Space Center, "Earth in 4K – Space Station Expedition 67-68 Edition" (time-lapse; the Nile part slowed down).
 Voice: AI voice.
 
 #earth #space #nasa #iss #nile #shorts
