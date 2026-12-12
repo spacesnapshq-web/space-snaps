@@ -99,7 +99,7 @@ Is er een artist's impression gebruikt, voeg dan toe: "(the animation at 0:12 is
 
 | Short | Dag | Tijd (NL) | Vak | Views 48 u | Engaged % |
 |---|---|---|---|---|---|
-| | | | | | |
+| 36 Earth at night | za 12 dec | 18:30 | B (weekend) | | |
 - **Na 2 weken** (rond 16 december) vergelijken in YouTube Studio:
   - views en het percentage "weergegeven tegenover doorgeswiped";
   - met label tegenover zonder (de oude Shorts);
