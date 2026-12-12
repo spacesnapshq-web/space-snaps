@@ -90,7 +90,16 @@ Which planet should we show next?
 Is er een artist's impression gebruikt, voeg dan toe: "(the animation at 0:12 is an artist's impression by ESA)".
 
 ## 7. Ritme en meten
-- **2 à 3 Shorts per dag** (besluit 8 dec), minstens 3–4 uur ertussen, de eerste rond 19:00–20:00 US Eastern (01:00–02:00 NL).
+- **2 à 3 Shorts per dag** (besluit 8 dec), minstens 3–4 uur ertussen.
+- **Uploadtijden zijn een test, geen vaste regel** (Rodney, 12 dec: het kanaal is nog nieuw). Wat YouTube Studio liet zien ("Wanneer je kijkers op YouTube zijn", 28 dagen, NL-tijd): rustig 06:00–12:00 (vooral 08–11), meer vanaf 14:00, druk 18:00–02:00, het drukst za/zo-avond 18:00–24:00. Dat past bij vooral Amerikaanse kijkers.
+  - Test: wissel per Short tussen drie vakken en noteer welk vak het was: **A ≈ 15:00**, **B ≈ 19:00**, **C ≈ 23:00** (NL). Af en toe een Short om ~10:00 als controle (het "rustige" vak).
+  - Sterkste Short af en toe op **za of zo rond 17:00–18:00** zetten en vergelijken met een doordeweekse dag.
+  - Meten na 48 uur: views, "weergegeven tegenover doorgeswiped" (engaged views) en gemiddelde kijkduur. Pas na ±15 Shorts conclusies trekken: het onderwerp en de eerste 2 seconden wegen veel zwaarder dan het tijdstip (YouTube zegt zelf: publicatietijd heeft geen directe invloed op de lange termijn).
+  - Log hieronder bijhouden: Short · dag · tijd (NL) · vak · views na 48 u · engaged %.
+
+| Short | Dag | Tijd (NL) | Vak | Views 48 u | Engaged % |
+|---|---|---|---|---|---|
+| | | | | | |
 - **Na 2 weken** (rond 16 december) vergelijken in YouTube Studio:
   - views en het percentage "weergegeven tegenover doorgeswiped";
   - met label tegenover zonder (de oude Shorts);
