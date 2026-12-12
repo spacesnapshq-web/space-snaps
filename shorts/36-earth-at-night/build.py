@@ -74,8 +74,8 @@ def video(out, src, mode, ss, cx, cy, z0, z1, D):
     if mode == "rot":   # rotated 720p is narrower than 9:16 at height 1920: scale on width instead
         geo = (f"{pre}scale=w='trunc(1080*{zz}/2)*2':h=-2:eval=frame:flags=lanczos,"
                f"crop=1080:1920:x='(iw-1080)/2':y='max(0,min(ih-1920,ih*{cy}-960))'")
-    # NASA's 4K video repeats every 5th frame (24 fps material in 30 fps): drop the copies, then interpolate back to 30 fps
-    pre_fps = "decimate=cycle=5," if src != "nile" else ""
+    # NASA's 4K video repeats frames (every 5th; in c2535 every 4th): drop the copies, then interpolate back to 30 fps
+    pre_fps = f"decimate=cycle={4 if src == 'c2535' else 5}," if src != "nile" else ""
     post = f",minterpolate=fps={FPS}:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1" if src != "nile" else f",fps={FPS}"
     run(["ffmpeg", "-v", "error", "-y", "-ss", str(ss), "-t", str(round(D + 0.5, 3)), "-i", SRC[src], "-vf",
          f"{pre_fps}{geo}{post},setsar=1,{GRADE},unsharp=5:5:0.3", "-t", str(D), "-r", str(FPS)] + ENC + [out])
