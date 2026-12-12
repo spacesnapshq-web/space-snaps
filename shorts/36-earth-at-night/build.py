@@ -23,9 +23,9 @@ SHOTS = [
     ( 4, "c2195", "vid",  4.0, .55, .32, 1.45, 1.45),   # every light is a city (a lit-up coastline)
     ( 5, "nile",  "vid",  0.0, .50, .50, 1.00, 1.00),   # the Nile and Cairo (2x slower, interpolated)
     (10, "a1948", "vid",  6.0, .50, .55, 1.20, 1.20),   # aurora from above
-    (14, "c2535", "vid",  7.0, .50, .40, 1.25, 1.25),   # night after night: cities under a green glow
+    (11, "c2535", "vid",  7.0, .50, .40, 1.25, 1.25),   # night after night: cities under a green glow
 ]
-V = [0.0] + [CUT(s[0]) for s in SHOTS[1:]] + [CUT(15)]
+V = [0.0] + [CUT(s[0]) for s in SHOTS[1:]] + [CUT(12)]
 END = round(segs[-1][1] + LEAD + 0.6, 2)
 
 def still(out, src, cx0, cx1, cy, z0, z1, D, mode="crop"):

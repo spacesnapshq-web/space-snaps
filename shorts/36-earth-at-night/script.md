@@ -4,12 +4,14 @@ New recipe: voice at 0 s, strongest moving shot first, ~29 s.
 Research 11 Dec: "NASA's Closest View of Earth From the ISS" 2.3M in 1 month; "Earth at night from space" hits 4.3M / 4.4M.
 
 ## Voice (MiniMax speech-2-8-hd, English_ManWithDeepVoice)
-Call 01a2678e34dd7ddaaa6ba7150aa70218 ($0.0411) + re-recorded "And that green glow? It's an aurora, seen from above."
-(call 01a2678f38cf748e937180cc1a314a53, $0.006): NASA's 4K video does not say which hemisphere, so not "northern lights".
+Call 01a2678e34dd7ddaaa6ba7150aa70218 ($0.0411). NASA's 4K video does not say which hemisphere, so not "northern lights":
+first re-take "That green glow is an aurora, seen from above." ($0.006) had a stumble inside "It's an | aurora";
+final re-take as one flowing sentence "That green glow is an aurora, seen from above." (call 01a267aca4787c23ae6cb0db7fb4755a, $0.0046),
+spliced in proef/voice-v3.mp3. Total voice $0.052. Video 27.4 s.
 
 This is Earth at night, filmed from the space station. Every one of these lights is a city. This thin line of light is the Nile.
 Almost everyone in Egypt lives right along this river, so from space, the whole country looks like one glowing ribbon.
-And that green glow? It's an aurora, seen from above. The astronauts get a night like this sixteen times a day.
+That green glow is an aurora, seen from above. The astronauts get a night like this sixteen times a day.
 
 ## Facts
 - ISS altitude ≈ 250 mi; one orbit ≈ 90 min, ~16 orbits (16 nights) a day (NASA)

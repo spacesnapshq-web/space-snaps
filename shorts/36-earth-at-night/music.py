@@ -11,7 +11,7 @@ SR = 44100; n = int(dur * SR); t = np.arange(n) / SR
 rng = np.random.default_rng(12)
 def lp(x, f): return sosfilt(butter(2, f, "low", fs=SR, output="sos"), x)
 def bp(x, a, b): return sosfilt(butter(2, [a, b], "band", fs=SR, output="sos"), x)
-t_deep, t_core, t_lab, t_end = S(2), S(10), S(13), S(13)   # build through the mission, peak on Cernan's last words
+t_deep, t_core, t_lab, t_end = S(2), S(5), S(10), S(11)   # build up to the Nile, peak on the aurora
 build = np.clip((t - t_deep + 4) / (t_core - t_deep + 4), 0, 1) * (t < t_lab) + (t >= t_lab) * 0.25
 drone = (0.30 * np.sin(2 * np.pi * 41.2 * t) * (0.7 + 0.3 * np.sin(2 * np.pi * 0.07 * t))
          + 0.22 * np.sin(2 * np.pi * 82.4 * t) * (0.6 + 0.4 * np.sin(2 * np.pi * 0.05 * t + 1))

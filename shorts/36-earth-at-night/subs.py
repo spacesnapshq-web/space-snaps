@@ -12,15 +12,15 @@ BIG = [  # (voice start, voice end, final text, count-to, unit, small line under
     (S(4), E(4), "EVERY LIGHT = A CITY", None, None, "SEEN FROM 250 MILES UP"),
     (S(5), E(6), "THE NILE", None, None, "A RIVER OF LIGHT IN THE DESERT"),
     (S(7), E(9), "~95% OF EGYPT", None, None, "LIVES ALONG THE NILE"),
-    (S(10), E(13), "AURORA", None, None, "SEEN FROM ABOVE"),
-    (S(14), E(14), "16 NIGHTS A DAY", None, None, "ONE ORBIT EVERY 90 MINUTES"),
+    (S(10), E(10), "AURORA", None, None, "SEEN FROM ABOVE"),
+    (S(11), E(11), "16 NIGHTS A DAY", None, None, "ONE ORBIT EVERY 90 MINUTES"),
 ]
 ACC = "&H00D7FF&"   # yellow (BGR), house style
 LEAD = 0.0
 def C(i): return round(segs[i][0] + LEAD - 0.25, 2)   # shot cut times (same as build.py)
 TAG = None
 TL = "REAL FOOTAGE · NASA ISS · TIME-LAPSE"
-TAGS2 = [(TL, 0.0, C(5)), (TL + " · SLOWED 2×", C(5), C(10)), (TL, C(10), C(15) + 4.5)]
+TAGS2 = [(TL, 0.0, C(5)), (TL + " · SLOWED 2×", C(5), C(10)), (TL, C(10), C(12) + 4.5)]
 
 def ts(t):
     t = max(t, 0); h = int(t // 3600); m = int(t % 3600 // 60); s = t % 60
