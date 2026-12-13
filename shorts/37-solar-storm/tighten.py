@@ -37,7 +37,7 @@ subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", SRC, "-filter_complex", fc,
 segs = [s for s in segs if s[1] - s[0] > 0.1]
 def join(x, y): return [x[0], y[1], x[2] + " " + y[2]]
 g = round(segs[5][0] + GOT, 2)
-segs = (segs[:2] + [join(segs[2], segs[3]), segs[4], [segs[5][0], g, "gold miners in the Rocky Mountains"], [g, segs[5][1], "got up and made breakfast,"]]
+segs = (segs[:2] + [join(segs[2], segs[3]), segs[4], [segs[5][0], round(g - 0.2, 2), "gold miners in the Rocky Mountains"], [g, segs[5][1], "got up and made breakfast,"]]
         + segs[6:11] + [join(segs[11], segs[12]), [segs[13][0], segs[-1][1], "Follow Space Snaps for a new space fact every day."]])
 assert len(segs) == 13
 json.dump(segs, open("segs.json", "w"), indent=0)
