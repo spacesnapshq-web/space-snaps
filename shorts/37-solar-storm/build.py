@@ -2,6 +2,7 @@
 # usage: python3 build.py voice.mp3      (REUSE=1 keeps rendered shots and only redoes the mix)
 # needs clips/ (NASA): flare4k (SDO M6.7 flare 17 Apr 2016, GSFC_20160426_SDO_m12224_SolarFlare_4K), firework (SDO eruption 2014,
 #   GSFC_20140709_SDO_m11605_Firework_Flare), a1948/a2400/c2855 (ISS "Earth in 4K" Exp 67-68, links to ../36-earth-at-night/clips)
+import numpy as np
 import subprocess, os, sys, json
 W = os.path.dirname(os.path.abspath(__file__)); os.chdir(W)
 C = f"{W}/clips"
@@ -20,11 +21,11 @@ def run(cmd):
 # still: (seg, src, "crop", cx0, cx1, cy, z0, z1)   video: (seg, src, "vid", source start, cx, cy, z0, z1)
 SHOTS = [
     ( 0, "flare4k",  "vid", 22.5, .68, .50, 1.00, 1.00),   # hook: SDO flare flashing at the Sun's edge (ultraviolet)
-    ( 2, "firework", "vid", 24.0, .30, .50, 1.00, 1.00),   # sparks / fire: plasma erupting from the limb
+    ( 2, "firework", "vid", 23.2, .49, .50, 1.00, 1.00),   # sparks / fire: plasma erupting from the limb
     ( 3, "a1948",    "vid",  6.0, .50, .55, 1.20, 1.20),   # northern lights so bright (aurora from the ISS)
     ( 5, "a2400",    "vid",  2.0, .50, .55, 1.20, 1.20),   # miners made breakfast at 1 a.m.
     ( 7, "c2855",    "vid",  6.0, .50, .30, 1.45, 1.45),   # today: power grids (city lights from the ISS)
-    ( 9, "firework", "vid", 31.0, .30, .50, 1.00, 1.00),   # 2012: one almost hit us (eruption leaving the Sun)
+    ( 9, "firework", "vid", 30.3, .30, .50, 1.00, 1.00),   # 2012: one almost hit us (eruption leaving the Sun)
 ]
 V = [0.0] + [CUT(s[0]) for s in SHOTS[1:]] + [CUT(12)]
 END = round(segs[-1][1] + LEAD + 0.6, 2)
@@ -60,13 +61,16 @@ def pilzoom(out, src, cx, cy, z0, z1, D):
     p.stdin.close(); p.wait()
 
 DEDUP = {"firework", "a1948", "a2400", "c2855"}   # clips that repeat frames (flare4k does not)
-def unique_rate(path, ss, dur):
-    """unique (non-repeated) frames per second in this part of the clip"""
-    r = subprocess.run(["ffmpeg", "-v", "error", "-ss", str(ss), "-t", str(dur), "-i", path, "-vf",
-                        "scale=320:-2,mpdecimate=hi=200:lo=100:frac=0.5", "-an", "-fps_mode", "passthrough", "-f", "framemd5", "-"],
-                       capture_output=True, text=True).stdout
-    n = sum(1 for l in r.splitlines() if l and not l.startswith("#"))
-    return max(1.0, n / dur)
+def dup_phases(path, ss, dur, cyc=5, ncopy=None):
+    """NASA clips repeat frames in a fixed cycle (ISS time-lapses 1 in 5, SDO 2 in 5): find which positions are copies"""
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", str(ss), "-t", str(dur), "-i", path, "-vf",
+                          "scale=160:90,format=gray", "-fps_mode", "passthrough", "-f", "rawvideo", "-"], capture_output=True).stdout
+    a = np.frombuffer(raw, np.uint8).reshape(-1, 90, 160).astype(np.float32)
+    d = np.abs(np.diff(a, axis=0)).mean(axis=(1, 2))
+    n = len(d) // cyc * cyc
+    med = np.median(d[:n].reshape(-1, cyc), axis=0)
+    if ncopy: return sorted(np.argsort(med)[:ncopy].tolist())   # SDO: copies are not exact (noise), take the ncopy lowest
+    return [r for r in range(cyc) if med[r] < 0.4 * np.median(d)]   # diff k ~0 -> frame k+1 copies frame k
 
 def video(out, src, mode, ss, cx, cy, z0, z1, D):
     zz = f"({z0}+({z1}-{z0})*t/{D})"
@@ -88,9 +92,12 @@ def video(out, src, mode, ss, cx, cy, z0, z1, D):
     # unique frames evenly at their real rate R, then interpolate to FPS -> no hitches
     pre_fps, post = "", f",fps={FPS}"
     if src in DEDUP:
-        R = unique_rate(SRC[src], ss, D + 0.5)
-        pre_fps = f"mpdecimate=hi=200:lo=100:frac=0.5,setpts=N/({R:.3f}*TB),"
+        dup = dup_phases(SRC[src], ss, D + 0.5, ncopy=2 if src == "firework" else None)
+        R = 30000 / 1001 * (5 - len(dup)) / 5
+        drop = "+".join(f"eq(mod(n+4,5),{r})" for r in dup)   # n+4 = n-1 mod 5, safe for n=0
+        pre_fps = f"select='not({drop})',setpts=N/({R:.4f}*TB)," if dup else ""
         post = f",minterpolate=fps={FPS}:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1"
+        print(src, ss, "copies at", dup, "unique fps %.2f" % R)
     run(["ffmpeg", "-v", "error", "-y", "-ss", str(ss), "-t", str(round(D + 0.5, 3)), "-i", SRC[src], "-vf",
          f"{pre_fps}{geo}{post},setsar=1,{GRADE},unsharp=5:5:0.3", "-t", str(D), "-r", str(FPS)] + ENC + [out])
 
