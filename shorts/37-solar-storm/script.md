@@ -25,7 +25,7 @@ could knock out power grids and satellites. And in 2012, one almost hit us. It m
 
 **Description:**
 In 1859, the biggest solar storm ever recorded hit Earth: the Carrington Event. ☀️
-Telegraph wires threw sparks and some caught fire. The aurora was so bright that gold miners in the Rocky Mountains got up and made breakfast at 1 a.m. A storm like that today could knock out power grids and satellites. And in July 2012, one almost hit us: it missed Earth by about a week.
+Telegraph wires threw sparks and some caught fire. The aurora was so bright that gold miners in the Rocky Mountains got up and made breakfast at 1 a.m. A storm like that today could knock out power grids and satellites. And on 23 July 2012, a storm just as strong blasted out of the Sun and crossed Earth's orbit, right where Earth had been about a week earlier. Had it erupted a week sooner, it would have hit us.
 
 Footage: NASA Solar Dynamics Observatory (solar flare, 17 April 2016; eruption, 2014; ultraviolet light shown in colour) · NASA Johnson Space Center, "Earth in 4K – Space Station Expedition 67-68 Edition" (aurora and city lights, time-lapse). The 1859 storm itself was never filmed; these are real recent images of the same kind of events.
 Voice: AI voice.
