@@ -66,7 +66,7 @@ Rodney praat Nederlands; schrijf je eindverslag in het Nederlands. Alle video-in
   - account-handle altijd **@spacessnaps_hq** (niet @spacesnaps of @spacesnapshq);
   - elke hashtag met `#`, geen `#shorts`;
   - credits volledig (zoals in de YouTube-beschrijving), inclusief welke shots een animatie zijn en van wie; "Voice: AI voice (MiniMax)", "Music: Space Snaps".
-- **Time-out of onduidelijk antwoord:** eerst met `get_data` kijken of hij er al staat. Nooit blind opnieuw plaatsen.
+- **Time-out of onduidelijk antwoord: NOOIT opnieuw plaatsen in dezelfde run.** Les 13 dec: de opdracht van 20:07 stond nog niet in `get_action_history`, een herhaling werd 13 min later (buiten Windsor's 10-min-dubbelbescherming) óók uitgevoerd → Short 28 stond er twee keer op. Een time-out betekent meestal dat de opdracht vertraagd tóch aankomt. Wacht, controleer na ≥ 20 min met `get_action_history` én `get_data`, en staat hij er dan nog niet: niet opnieuw plaatsen, alleen melden.
 
 ## 7. Afronden
 1. Voeg een regel toe aan `channel/instagram-log.md` op **main** (`git pull --rebase` eerst, alleen dat bestand wijzigen): datum/tijd NL, short-map, Instagram-link, treg-kosten van deze run, opmerkingen.
