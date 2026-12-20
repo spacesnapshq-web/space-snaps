@@ -29,3 +29,4 @@ Kosten = treg-kosten van die run (budget autopilot: max $5 per kalendermaand).
 | 17 dec 2026 21:30 + 18 dec 01:30 | 32-pale-blue-dot (klaar op reels-branch) | niet geplaatst | $0 | autopilot; nieuwe voorraad 32–37 op main gevonden. Short 32 gebouwd en gecontroleerd, maar de plaatsingsopdracht wacht op goedkeuring en werd gesloten. 01:30 niet opnieuw geprobeerd; wacht op Rodney |
 | 18 dec 2026 21:30 + 19 dec 01:30 | 32-pale-blue-dot (klaar) | niet geplaatst | $0 | autopilot; 21:30 opnieuw geprobeerd, weer gesloten zonder goedkeuring. 01:30 niet geprobeerd |
 | 19 dec 2026 21:30 + 20 dec 01:30 | 32-pale-blue-dot (klaar) | niet geplaatst | $0 | autopilot; 21:30 weer gesloten zonder goedkeuring; 01:30 niet geprobeerd |
+| 20 dec 2026 21:30 + 21 dec 01:30 | 32-pale-blue-dot (klaar) | niet geplaatst | $0 | autopilot; 21:30 weer gesloten zonder goedkeuring; 01:30 niet geprobeerd |
