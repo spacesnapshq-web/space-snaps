@@ -32,3 +32,4 @@ Kosten = treg-kosten van die run (budget autopilot: max $5 per kalendermaand).
 | 20 dec 2026 21:30 + 21 dec 01:30 | 32-pale-blue-dot (klaar) | niet geplaatst | $0 | autopilot; 21:30 weer gesloten zonder goedkeuring; 01:30 niet geprobeerd |
 | 21 dec 2026 21:30 | 32-pale-blue-dot (klaar) | niet geplaatst | $0 | autopilot; niet geprobeerd: 4 avonden op rij gesloten zonder goedkeuring, wacht op antwoord van Rodney |
 | 22 dec 2026 01:30 | 32-pale-blue-dot (klaar) | niet geplaatst | $0 | autopilot; niet geprobeerd, wacht op antwoord van Rodney over goedkeuring |
+| 22 dec 2026 21:30 | 32-pale-blue-dot (klaar) | niet geplaatst | $0 | autopilot; niet geprobeerd, wacht op antwoord van Rodney over goedkeuring |
